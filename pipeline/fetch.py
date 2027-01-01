@@ -6,7 +6,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 R = Path(__file__).resolve().parents[1]; RAW = R/".cache/raw"; RAW.mkdir(parents=True, exist_ok=True)
 E = "https://api.sejm.gov.pl/eli/acts"
-fails, row = [], [0]   # row: nieudane adresy z rzędu
+t0 = time.time(); fails, row = [], [0]   # row: nieudane adresy z rzędu
 def get(u, f, t=60):
     if row[0] >= 6: return None   # źródło nie działa, nie ma sensu czekać dalej
     for i in range(3):
@@ -14,7 +14,7 @@ def get(u, f, t=60):
             b = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "prawnik-aktualizacja/1.0"}), timeout=t).read()
             if f.suffix == ".json": json.loads(b)
             elif not b.startswith(b"%PDF"): raise ValueError("to nie jest PDF")
-            f.write_bytes(b); row[0] = 0; return b
+            f.write_bytes(b); row[0] = 0; print(f"{f.name} {len(b)//1024} KB {time.time()-t0:.0f} s"); return b
         except Exception as e: err = e; time.sleep(2*(i+1))
     fails.append(f"{u}: {err}"); row[0] += 1; return None
 def act(a):
