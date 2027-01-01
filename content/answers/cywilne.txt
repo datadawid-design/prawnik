@@ -1,0 +1,316 @@
+# przedawnienie | P | Po ilu latach przedawnia się dług?
+~ ile lat ma wierzyciel na dochodzenie długu; czy mój dług jest przedawniony; przedawnienie faktury; przedawnienie pożyczki prywatnej; termin przedawnienia roszczeń; stary dług z telefonu
+= Ogólny termin wynosi 6 lat, a 3 lata dla świadczeń okresowych (np. czynsz) i roszczeń związanych z działalnością gospodarczą. Termin kończy się z ostatnim dniem roku kalendarzowego, chyba że jest krótszy niż 2 lata.
+- Dług po terminie nadal istnieje, ale możesz odmówić zapłaty, podnosząc zarzut przedawnienia. Wobec konsumenta sąd bada to z urzędu.
+- Bieg przerywa m.in. pozew i uznanie długu. Po przerwie biegnie od nowa.
+- Roszczenie stwierdzone prawomocnym wyrokiem przedawnia się po 6 latach, a przyszłe świadczenia okresowe po 3 latach.
+> Ustal datę wymagalności i sprawdź, czy nie było pozwu, ugody ani częściowej spłaty. Nie podpisuj uznania długu, zanim tego nie sprawdzisz.
+? Wiele umów ma terminy szczególne, np. sprzedaż przedsiębiorcy i umowa o dzieło 2 lata, przewóz 1 rok.
+@ kc 118 | termin przedawnienia wynosi sześć lat
+@ kc 118 | koniec terminu przedawnienia przypada na ostatni dzień roku kalendarzowego
+@ kc 123 | przez uznanie roszczenia przez osobę, przeciwko której roszczenie przysługuje
+@ kc 125 | przedawnia się z upływem sześciu lat
+
+# zadatek | P | Zadatek czy zaliczka: kiedy odzyskam pieniądze?
+~ wykonawca nie oddał zadatku; zwrot zaliczki; podwójny zadatek; stolarz wziął zadatek i nie zrobił mebli; rezygnacja z umowy a zadatek; firma wzięła pieniądze i zniknęła
+= Jeśli umowy nie wykonała strona, która wzięła zadatek, możesz od umowy odstąpić i żądać dwukrotności zadatku. Zaliczka podlega zwykłemu zwrotowi, gdy umowa upada.
+- Gdy umowy nie wykonał ten, kto dał zadatek, druga strona może go zatrzymać.
+- Przy rozwiązaniu umowy za porozumieniem albo gdy winy nie ponosi nikt lub ponoszą ją obie strony, zadatek wraca w pojedynczej wysokości.
+- O tym, czy to zadatek, decyduje treść umowy. Bez takiego zastrzeżenia wpłatę zwykle traktuje się jak zaliczkę.
+> Złóż pisemne oświadczenie o odstąpieniu z żądaniem zapłaty i terminem, np. 7 dni. Zachowaj dowód nadania.
+? Umowa może uregulować skutki zadatku inaczej.
+@ kc 394 | może żądać sumy dwukrotnie wyższej
+@ kc 394 | W razie rozwiązania umowy zadatek powinien być zwrócony
+@ kc 494 | obowiązana jest zwrócić drugiej stronie wszystko, co otrzymała od niej na mocy umowy
+
+# wykonawca-opoznienie | P | Wykonawca się spóźnia albo robi źle. Czy mogę odstąpić od umowy?
+~ ekipa remontowa nie kończy prac; stolarz nie zrobił mebli na czas; fuszerka remont; opóźnienie umowa o dzieło; firma budowlana zwleka; odstąpienie od umowy z wykonawcą
+= Tak. Przy umowie o dzieło możesz odstąpić nawet przed terminem i bez dodatkowego wezwania, jeśli opóźnienie jest tak duże, że wykonawca prawdopodobnie nie zdąży. Przy wadliwym wykonaniu najpierw wyznacz termin na zmianę sposobu pracy.
+- Po bezskutecznym terminie możesz odstąpić albo zlecić poprawki innej firmie na koszt wykonawcy.
+- Po odstąpieniu strony zwracają sobie świadczenia, a Ty możesz żądać także naprawienia szkody.
+> Zrób zdjęcia i protokół stanu prac, wyślij wezwanie z terminem, a potem oświadczenie o odstąpieniu.
+? Przy robotach budowlanych i umowach mieszanych decyduje treść umowy i to, kto odpowiada za opóźnienie.
+@ kc 635 | może bez wyznaczenia terminu dodatkowego od umowy odstąpić jeszcze przed upływem terminu do wykonania dzieła
+@ kc 636 | zamawiający może wezwać go do zmiany sposobu wykonania i wyznaczyć mu w tym celu odpowiedni termin
+@ kc 494 | na zasadach ogólnych naprawienia szkody
+
+# zwloka-odstapienie | P | Jak odstąpić od umowy, gdy druga strona jej nie wykonuje?
+~ kontrahent nie wywiązuje się z umowy; zerwanie umowy; wyznaczenie dodatkowego terminu; odstąpienie od umowy wzajemnej; druga strona nie wykonuje umowy
+= Gdy druga strona jest w zwłoce, wyznacz jej odpowiedni dodatkowy termin i zagroź odstąpieniem. Po jego bezskutecznym upływie możesz odstąpić od umowy.
+- Od razu, bez dodatkowego terminu, możesz żądać wykonania i naprawienia szkody ze zwłoki.
+- Strony zwracają sobie to, co otrzymały. Możesz też żądać odszkodowania.
+- Zwłoka oznacza opóźnienie z przyczyn, za które druga strona odpowiada.
+> W piśmie podaj umowę, obowiązek, termin i wyraźne zagrożenie odstąpieniem.
+? Umowne prawo odstąpienia wymaga wskazania terminu, w którym można z niego skorzystać.
+@ kc 491 | z zagrożeniem, iż w razie bezskutecznego upływu wyznaczonego terminu będzie uprawniona do odstąpienia od umowy
+@ kc 494 | może żądać nie tylko zwrotu tego, co świadczyła
+
+# wezwanie-pozew | U | Ktoś nie oddaje mi pieniędzy. Jak odzyskać dług krok po kroku?
+~ kolega nie oddał pożyczki; klient nie zapłacił; jak złożyć pozew o zapłatę; windykacja długu samemu; wezwanie do zapłaty; dłużnik mnie unika; jak odzyskać pieniądze
+= Najpierw wyślij wezwanie do zapłaty z terminem, potem złóż pozew o zapłatę. Przy jasnych dowodach sąd może wydać nakaz zapłaty bez rozprawy. Po uprawomocnieniu i uzyskaniu klauzuli wykonalności sprawę przejmuje komornik.
+- Pozew musi zawierać m.in. kwotę, uzasadnienie, dowody, datę wymagalności i informację o próbie ugody.
+- Opłata do 20 000 zł jest stała (30–1000 zł), a powyżej wynosi 5% kwoty.
+- Za opóźnienie należą się odsetki, nawet jeśli umowa o nich milczy.
+> Zbierz umowę, przelewy, wiadomości i wezwanie z dowodem nadania.
+! Pilnuj przedawnienia: zwykle 6 lat, a 3 lata dla roszczeń z działalności gospodarczej
+? O skuteczności decyduje majątek dłużnika. Przed pozwem sprawdź KRS, CEIDG, księgi wieczyste i KRZ.
+@ kpc 187 | oznaczenie daty wymagalności roszczenia
+@ ksc 13 | opłatę stosunkową wynoszącą 5 % tej wartości
+@ kc 481 | wierzyciel może żądać odsetek za czas opóźnienia
+
+# nakaz-zaplaty | P | Dostałem nakaz zapłaty. Ile mam czasu i co robić?
+~ sprzeciw od nakazu zapłaty; nakaz zapłaty z sądu; e-sąd lublin nakaz; zarzuty od nakazu; nie zgadzam się z nakazem zapłaty; sąd kazał mi zapłacić dług
+= Masz zwykle 2 tygodnie od doręczenia na zapłatę albo sprzeciw. Sprzeciw wniesiony w terminie powoduje, że nakaz traci moc w zaskarżonej części.
+- Pismo kierujesz do sądu, który wydał nakaz. Wskaż, czy zaskarżasz całość czy część, i podaj zarzuty, np. przedawnienie lub spłatę.
+- Gdy doręczenie ma nastąpić za granicą w UE, termin wynosi miesiąc.
+- Bez reakcji nakaz się uprawomocnia i może trafić do komornika.
+> Sprawdź w nakazie rodzaj postępowania, termin i pouczenie. Zachowaj kopertę z datą odbioru.
+! 2 tygodnie od doręczenia w kraju
+? W postępowaniu nakazowym obowiązują inne zasady i opłata. Jeśli nakaz wysłano na zły adres, rozważ wniosek o przywrócenie terminu lub zakwestionowanie doręczenia.
+@ kpc 480_2 | dwa tygodnie od dnia doręczenia nakazu w przypadku nakazu zapłaty wydanego w postępowaniu upominawczym
+@ kpc 505 | Nakaz zapłaty traci moc w części zaskarżonej sprzeciwem
+@ kpc 480_3 | powinien wskazać, czy zaskarża nakaz w całości czy w części
+
+# odsetki | P | Ile wynoszą odsetki za opóźnienie?
+~ odsetki ustawowe za opóźnienie 2027; jak naliczyć odsetki; procent za spóźnioną płatność; odsetki od faktury; maksymalne odsetki
+= Odsetki ustawowe za opóźnienie to stopa referencyjna NBP plus 5,5 punktu procentowego. Od 5 marca 2026 r. wynoszą 9,25% rocznie.
+- Zwykłe odsetki ustawowe (kapitałowe) to stopa referencyjna plus 3,5 punktu, czyli 7,25% rocznie.
+- Odsetki maksymalne za opóźnienie nie mogą przekroczyć dwukrotności ustawowych, czyli 18,5% rocznie.
+- W transakcjach handlowych między firmami obowiązują wyższe stawki.
+> Policz kwotę w kalkulatorze odsetek w zakładce Narzędzia.
+? Stawka zmienia się wraz ze stopą NBP. Serwis pokazuje stan z dnia sprawdzenia.
+@ kc 481 | sumie stopy referencyjnej Narodowego Banku Polskiego i 5,5 punktów procentowych
+@ kc 359 | sumie stopy referencyjnej Narodowego Banku Polskiego i 3,5 punktów procentowych
+% M.P. 2026 poz. 367 | https://www.monitorpolski.gov.pl/M2026000036701.pdf
+
+# kara-umowna | P | Czy kara umowna może być obniżona?
+~ zbyt wysoka kara umowna; kara w umowie; miarkowanie kary umownej; kara za opóźnienie; kara umowna bez szkody
+= Tak. Możesz żądać obniżenia kary, gdy zobowiązanie wykonano w znacznej części albo gdy kara jest rażąco wygórowana.
+- Kara należy się bez względu na wysokość szkody, ale tylko za zobowiązanie niepieniężne.
+- Odszkodowania ponad karę można żądać tylko, gdy umowa na to pozwala.
+- Nie wolno zastrzec kary umownej za samo opóźnienie w zapłacie. Od tego są odsetki.
+> Podnieś zarzut miarkowania wyraźnie, najlepiej z porównaniem kary do wartości umowy i faktycznej szkody.
+? Kara należy się co do zasady tylko, gdy dłużnik odpowiada za naruszenie, chyba że umowa stanowi inaczej.
+@ kc 484 | dłużnik może żądać zmniejszenia kary umownej
+@ kc 483 | zobowiązania niepieniężnego
+
+# pozyczka-prywatna | P | Pożyczyłem pieniądze bez umowy. Czy je odzyskam?
+~ pożyczka bez umowy pisemnej; pożyczka na słowo; dowód pożyczki sms; pożyczka rodzinie; pożyczyłem znajomemu przelewem
+= Tak, brak pisemnej umowy nie unieważnia pożyczki. Powyżej 1000 zł ustawa wymaga jednak formy dokumentowej, więc bez wiadomości, e-maila lub przelewu trudniej udowodnić umowę.
+- Forma dokumentowa to także SMS, e-mail lub komunikator, o ile da się ustalić nadawcę.
+- Jeśli nie ustalono terminu zwrotu, dłużnik ma oddać pieniądze w ciągu 6 tygodni od wypowiedzenia pożyczki.
+- Zeznania świadków sąd dopuści m.in. wtedy, gdy umowę uprawdopodobnisz innym dokumentem.
+> Poproś dłużnika o wiadomość potwierdzającą kwotę i termin. To zarówno dowód, jak i uznanie długu.
+? Tytuł przelewu „pożyczka” jest mocnym argumentem, a brak tytułu słabszym.
+@ kc 720 | której wartość przekracza tysiąc złotych, wymaga zachowania formy dokumentowej
+@ kc 77_2 | w sposób umożliwiający ustalenie osoby składającej oświadczenie
+@ kc 723 | w ciągu sześciu tygodni po wypowiedzeniu
+@ kc 74 | fakt dokonania czynności prawnej jest uprawdopodobnion
+
+# odszkodowanie | U | Kiedy należy mi się odszkodowanie za szkodę?
+~ ktoś zniszczył moją rzecz; sąsiad mnie zalał; jak uzyskać odszkodowanie; utracone korzyści; naprawienie szkody; odpowiedzialność za szkodę
+= Gdy ktoś z winy wyrządził Ci szkodę, musi ją naprawić. Obejmuje to straty oraz korzyści, które byś osiągnął, gdyby szkody nie było.
+- Musisz wykazać szkodę, zawinione działanie lub zaniechanie i związek między nimi.
+- Wybierasz między przywróceniem stanu poprzedniego a zapłatą.
+- Jeśli przyczyniłeś się do szkody, odszkodowanie się zmniejsza.
+> Zrób zdjęcia, spisz protokół, zbierz faktury i wyceny, a potem wezwij sprawcę lub jego ubezpieczyciela.
+! 3 lata od dowiedzenia się o szkodzie i sprawcy, najpóźniej 10 lat od zdarzenia
+? Przy szkodzie z przestępstwa termin wynosi 20 lat, a przy szkodzie na osobie obowiązują łagodniejsze zasady.
+@ kc 415 | Kto z winy swej wyrządził drugiemu szkodę, obowiązany jest do jej naprawienia
+@ kc 361 | straty, które poszkodowany poniósł
+@ kc 442_1 | z upływem lat trzech od dnia, w którym poszkodowany dowiedział się
+
+# zadoscuczynienie | O | Kiedy mogę żądać zadośćuczynienia za krzywdę?
+~ pieniądze za ból i cierpienie; zadośćuczynienie za wypadek; odszkodowanie za uszczerbek na zdrowiu; krzywda po wypadku; renta po wypadku
+= Zadośćuczynienia możesz żądać m.in. przy uszkodzeniu ciała, rozstroju zdrowia i naruszeniu dóbr osobistych. Wysokość ocenia sąd według rozmiaru krzywdy.
+- Oprócz niego możesz żądać zwrotu kosztów leczenia, utraconego zarobku i renty.
+- Po śmierci bliskiej osoby zadośćuczynienia i odszkodowania może żądać najbliższa rodzina.
+> Zbieraj dokumentację medyczną, rachunki i zapis przebiegu leczenia.
+? Kwoty w podobnych sprawach mocno się różnią. Serwis nie podaje widełek, bo bez akt byłoby to zgadywanie.
+@ kc 445 | odpowiednią sumę tytułem zadośćuczynienia pieniężnego za doznaną krzywdę
+@ kc 444 | naprawienie szkody obejmuje wszelkie wynikłe z tego powodu koszty
+@ kc 446 | najbliższym członkom rodziny zmarłego
+
+# rekojmia-auto | U | Kupiłem wadliwy samochód od osoby prywatnej. Co mogę zrobić?
+~ auto z ukrytą wadą; cofnięty licznik; sprzedawca zataił wadę samochodu; zwrot używanego auta; rękojmia samochód używany; kupiłem samochód i się zepsuł
+= Sprzedawca prywatny odpowiada z rękojmi za wady, które rzecz miała przy sprzedaży. Możesz żądać naprawy, obniżenia ceny, a przy wadzie istotnej odstąpić od umowy.
+- Odpowiedzialność trwa 2 lata od wydania rzeczy.
+- Strony mogą rękojmię wyłączyć w umowie, ale nie działa to, gdy sprzedawca podstępnie zataił wadę.
+- Gdy wada była Ci znana przy zakupie, rękojmia nie działa.
+> Zleć opinię rzeczoznawcy, wyślij sprzedawcy pisemne żądanie i zachowaj ogłoszenie z opisem auta.
+! 2 lata na ujawnienie wady, 1 rok od stwierdzenia wady na roszczenia
+? Zwykłe zużycie odpowiednie do wieku i przebiegu nie jest wadą. Zakup od firmy przez konsumenta ma korzystniejsze zasady.
+@ kc 556 | Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę
+@ kc 568 | zostanie stwierdzona przed upływem dwóch lat
+@ kc 558 | jeżeli sprzedawca zataił podstępnie wadę przed kupującym
+@ kc 560 | obniżeniu ceny albo odstąpieniu od umowy
+
+# blad-grozba | O | Podpisałem umowę pod wpływem błędu, podstępu albo groźby. Czy da się ją cofnąć?
+~ oszukano mnie przy podpisaniu umowy; uchylenie się od skutków oświadczenia woli; podpisałem pod presją; wprowadzono mnie w błąd; unieważnienie umowy
+= Możesz uchylić się od skutków swojego oświadczenia, składając drugiej stronie pismo. Przy błędzie masz na to rok od jego wykrycia, a przy groźbie rok od ustania stanu obawy.
+- Błąd musi być istotny i dotyczyć treści umowy. Przy podstępie ten wymóg odpada.
+- Gdy drugą stroną jest inna osoba, błąd musiał być przez nią wywołany, znany jej lub łatwy do zauważenia.
+> W piśmie opisz, na czym polegał błąd lub groźba, powołaj dowody i nadaj list polecony.
+! 1 rok od wykrycia błędu lub ustania obawy
+@ kc 84 | W razie błędu co do treści czynności prawnej można uchylić się od skutków prawnych swego oświadczenia woli
+@ kc 86 | Jeżeli błąd wywołała druga strona podstępnie
+@ kc 88 | z upływem roku od jego wykrycia
+
+# najem-wypowiedzenie | P | Jak wypowiedzieć umowę najmu mieszkania?
+~ okres wypowiedzenia najmu; właściciel chce mnie wyrzucić; wypowiedzenie umowy najmu przez najemcę; umowa najmu na czas określony wypowiedzenie; czy właściciel może wypowiedzieć najem
+= Najemca z umową na czas nieokreślony i miesięcznym czynszem wypowiada najem na 3 miesiące naprzód, na koniec miesiąca, chyba że umowa skraca ten termin. Właściciel może wypowiedzieć umowę tylko z przyczyn wskazanych w ustawie, na piśmie i z podaniem przyczyny.
+- Typowe przyczyny to zaległość za co najmniej 3 pełne okresy płatności (po uprzedzeniu i dodatkowym miesiącu), niszczenie lokalu i podnajem bez zgody.
+- Umowę na czas określony można wypowiedzieć tylko w przypadkach zapisanych w umowie lub ustawie.
+> Złóż wypowiedzenie na piśmie i umów protokół zdawczy.
+? Najem okazjonalny i instytucjonalny oraz lokal użytkowy mają odrębne zasady.
+@ kc 688 | najem można wypowiedzieć najpóźniej na trzy miesiące naprzód na koniec miesiąca kalendarzowego
+@ opl 11 | co najmniej za trzy pełne okresy płatności
+@ kc 673 | w wypadkach określonych w umowie
+
+# kaucja | P | Kiedy właściciel musi oddać kaucję?
+~ zwrot kaucji za mieszkanie; właściciel nie oddaje kaucji; potrącenie z kaucji; kaucja po wyprowadzce; ile może wynosić kaucja
+= Kaucję właściciel zwraca w ciągu miesiąca od opróżnienia lokalu, po potrąceniu należności z tytułu najmu. Kaucja nie może przekraczać dwunastokrotności miesięcznego czynszu.
+- Potrącenia muszą dotyczyć konkretnych, udokumentowanych należności. Zwykłe zużycie nie obciąża najemcy.
+- W najmie okazjonalnym kaucja może wynosić do 6-krotności czynszu.
+> Zażądaj rozliczenia na piśmie i dołącz protokół zdawczy oraz zdjęcia.
+! 1 miesiąc od opróżnienia lokalu
+@ opl 6 | Kaucja podlega zwrotowi w ciągu miesiąca od dnia opróżnienia lokalu
+@ kc 675 | nie ponosi odpowiedzialności za zużycie rzeczy
+@ opl 19a | sześciokrotności miesięcznego czynszu
+
+# podwyzka-czynszu | P | Czy właściciel może podnieść czynsz w trakcie umowy?
+~ podwyżka czynszu; właściciel podniósł opłaty; wypowiedzenie wysokości czynszu; czynsz w górę
+= Tak, ale musi na piśmie wypowiedzieć dotychczasową stawkę z co najmniej 3-miesięcznym terminem, liczonym na koniec miesiąca. Podwyżka nie może być częstsza niż co 6 miesięcy.
+- Przy wyższych podwyżkach możesz żądać na piśmie uzasadnienia i kalkulacji. Właściciel ma na nie 14 dni.
+- W ciągu 2 miesięcy od wypowiedzenia możesz odmówić podwyżki i zakończyć najem albo zakwestionować ją w sądzie.
+- Zasady te nie obejmują opłat niezależnych od właściciela, np. za wodę.
+! 2 miesiące na odmowę lub pozew
+? Przy najmie okazjonalnym podwyżka jest możliwa tylko na warunkach z umowy.
+@ opl 8a | Termin wypowiedzenia wysokości czynszu albo innych opłat za używanie lokalu wynosi 3 miesiące
+@ opl 8a | W ciągu 2 miesięcy od dnia wypowiedzenia
+@ opl 9 | częściej niż co 6 miesięcy
+
+# eksmisja | P | Czy właściciel może sam usunąć lokatora z mieszkania?
+~ eksmisja bez wyroku; lokator nie płaci i nie chce się wyprowadzić; wymiana zamków; dziki lokator; jak pozbyć się najemcy; wyrzucenie z mieszkania; eksmisja w zimie
+= Nie. Opróżnienie lokalu wymaga orzeczenia sądu i komornika. Samowolna wymiana zamków lub odcięcie mediów może być przestępstwem.
+- Po ustaniu najmu lokator płaci odszkodowanie za każdy miesiąc zajmowania lokalu.
+- Sąd rozstrzyga o prawie do najmu socjalnego. Przyznanie go wstrzymuje eksmisję do oferty gminy.
+- Od 1 listopada do 31 marca eksmisji zasadniczo się nie wykonuje, gdy lokatorowi nie wskazano innego lokalu.
+> Wypowiedz umowę prawidłowo, wezwij do opróżnienia i złóż pozew o eksmisję oraz zapłatę.
+? Najem okazjonalny z aktem notarialnym pozwala ominąć proces i iść od razu po klauzulę wykonalności.
+@ opl 14 | W wyroku nakazującym opróżnienie lokalu sąd orzeka o uprawnieniu
+@ opl 16 | w okresie od 1 listopada do 31 marca roku następnego włącznie
+@ opl 18 | odszkodowanie
+@ kk 191 | istotnie utrudniający innej osobie korzystanie z zajmowanego lokalu mieszkalnego
+
+# zasiedzenie | O | Po ilu latach można zasiedzieć nieruchomość?
+~ zasiedzenie działki; sąsiad używa mojego gruntu od lat; 30 lat zasiedzenie; przejęcie działki przez zasiedzenie; zasiedzenie w dobrej wierze
+= Po 20 latach nieprzerwanego posiadania samoistnego w dobrej wierze albo po 30 latach w złej wierze. Własność przechodzi z mocy prawa, a sąd to stwierdza.
+- Posiadacz samoistny zachowuje się jak właściciel: grodzi, płaci podatki, decyduje o gruncie. Najemca i dzierżawca nie zasiadują.
+- Można doliczyć czas posiadania poprzednika.
+- Bieg przerywa m.in. pozew właściciela o wydanie nieruchomości.
+> Zbierz dowody: podatki, zdjęcia, mapy, świadków. Wniosek składa się do sądu rejonowego.
+? Większość przypadków sąd kwalifikuje jako złą wiarę, czyli 30 lat.
+@ kc 172 | jeżeli posiada nieruchomość nieprzerwanie od lat dwudziestu jako posiadacz samoistny
+@ kc 172 | Po upływie lat trzydziestu
+@ kc 176 | może doliczyć do czasu, przez który sam posiada, czas posiadania swego poprzednika
+
+# sasiad-immisje | O | Sąsiad hałasuje, dymi lub zalewa moją działkę. Co mogę zrobić?
+~ głośny sąsiad; szczekający pies sąsiada; dym z komina sąsiada; drzewo sąsiada; zakłócanie ciszy nocnej; gałęzie sąsiada
+= Właściciel nie może zakłócać korzystania z sąsiednich nieruchomości ponad przeciętną miarę. Możesz żądać zaprzestania naruszeń, a zakłócanie spokoju lub ciszy nocnej zgłosić jako wykroczenie.
+- Gałęzie i owoce z działki sąsiada możesz obciąć i zachować, ale przy gałęziach najpierw wyznacz mu termin.
+- Pozew o zaniechanie można połączyć z żądaniem odszkodowania.
+> Prowadź dziennik zakłóceń, wezwij sąsiada na piśmie, a przy ciszy nocnej dzwoń na Policję lub Straż Miejską.
+? „Przeciętną miarę” sąd ocenia według okolicy i przeznaczenia nieruchomości.
+@ kc 144 | ponad przeciętną miarę
+@ kc 222 | roszczenie o przywrócenie stanu zgodnego z prawem i o zaniechanie naruszeń
+@ kw 51 | zakłóca spokój, porządek publiczny, spoczynek nocny
+@ kc 150 | odpowiedni termin do ich usunięcia
+
+# cesja | P | Czy wierzyciel może sprzedać mój dług bez mojej zgody?
+~ cesja wierzytelności; firma windykacyjna kupiła dług; przelew wierzytelności; komu płacić po sprzedaży długu; cesja na brata
+= Tak. Wierzytelność można przenieść na inną osobę bez zgody dłużnika, chyba że zakazuje tego ustawa, umowa albo właściwość zobowiązania.
+- Dopóki zbywca nie zawiadomi Cię o cesji, zapłata do rąk dotychczasowego wierzyciela jest skuteczna, chyba że o niej wiedziałeś.
+- Nowemu wierzycielowi możesz przedstawić te same zarzuty co staremu, np. przedawnienie.
+> Zażądaj od nowego wierzyciela dowodu cesji, zanim zapłacisz.
+? Cesja to zmiana wierzyciela. Zmiana dłużnika (przejęcie długu) wymaga zgody wierzyciela.
+@ kc 509 | Wierzyciel może bez zgody dłużnika przenieść wierzytelność na osobę trzecią
+@ kc 512 | Dopóki zbywca nie zawiadomił dłużnika o przelewie
+@ kc 513 | wszelkie zarzuty, które miał przeciwko zbywcy
+
+# skarga-paulianska | O | Dłużnik przepisał majątek na rodzinę. Co mogę zrobić?
+~ dłużnik ukrywa majątek; przepisał dom na żonę; skarga pauliańska; ucieczka z majątkiem przed wierzycielem; darowizna żeby nie płacić długu; dłużnik wyzbywa się majątku
+= Możesz wytoczyć skargę pauliańską, czyli żądać uznania czynności za bezskuteczną wobec Ciebie. Wtedy egzekucja obejmie majątek, który przeszedł na inną osobę.
+- Trzeba wykazać pokrzywdzenie wierzyciela i świadomość dłużnika. Przy bliskiej osobie ustawa domniemywa, że wiedziała.
+- Przy darowiźnie wystarczy pokrzywdzenie i świadomość dłużnika. Wiedza obdarowanego nie ma znaczenia.
+- Pozywasz osobę, która dostała majątek, a nie dłużnika. Udaremnianie egzekucji może być też przestępstwem.
+> Pobierz odpis księgi wieczystej i akt darowizny, a w pozwie wnieś o zabezpieczenie.
+! 5 lat od daty czynności
+@ kc 527 | każdy z wierzycieli może żądać uznania tej czynności za bezskuteczną w stosunku do niego
+@ kc 528 | bezpłatnie
+@ kc 534 | po upływie lat pięciu od daty tej czynności
+@ kk 300 | udaremnia lub uszczupla zaspokojenie swojego wierzyciela
+
+# dobra-osobiste | O | Ktoś mnie oczernia w internecie. Jakie mam prawa?
+~ zniesławienie na facebooku; fałszywa opinia o firmie; hejt w internecie; naruszenie dóbr osobistych; publikacja mojego zdjęcia bez zgody; pomówienie; negatywna opinia google
+= Możesz żądać usunięcia wpisu, przeprosin, zadośćuczynienia lub wpłaty na cel społeczny. Pomówienie i zniewaga to także przestępstwa ścigane z oskarżenia prywatnego.
+- W sprawie cywilnej to naruszający musi wykazać, że działał zgodnie z prawem.
+- Prawdziwa i rzeczowa krytyka zwykle jest dozwolona. Nieprawdziwe zarzuty co do faktów nie są.
+> Zrób zrzuty z adresem i datą (najlepiej protokół notarialny), zgłoś wpis platformie i wezwij autora do usunięcia.
+! 1 rok od poznania sprawcy na prywatny akt oskarżenia, najpóźniej 3 lata od czynu
+? Wynik zależy od treści wpisu, kontekstu i tego, czy jesteś osobą publiczną.
+@ kc 24 | chyba że nie jest ono bezprawne
+@ kc 448 | W razie naruszenia dobra osobistego sąd może przyznać
+@ kk 212 | Kto pomawia inną osobę
+@ kk 101 | z oskarżenia prywatnego ustaje z upływem roku
+
+# oplata-pozew | P | Ile kosztuje złożenie pozwu i kto nie płaci?
+~ opłata sądowa od pozwu; koszty sprawy w sądzie; zwolnienie z kosztów sądowych; nie stać mnie na sąd; ile się płaci za pozew o 10000
+= Do 20 000 zł opłata jest stała: od 30 zł (do 500 zł) do 1000 zł (15 000–20 000 zł). Powyżej wynosi 5% wartości sporu, najwyżej 100 000 zł.
+- Rozwód kosztuje 600 zł, a podział majątku 1000 zł albo 300 zł przy zgodnym projekcie.
+- Kto nie jest w stanie ponieść kosztów bez uszczerbku dla utrzymania rodziny, może żądać zwolnienia.
+- Bez opłaty są m.in. pozwy pracownika oraz strony dochodzącej alimentów.
+> Opłatę policzysz w zakładce Narzędzia. Do wniosku o zwolnienie dołącz oświadczenie o majątku i dochodach.
+@ ksc 13 | ponad 15 000 złotych do 20 000 złotych – w kwocie 1000 złotych
+@ ksc 26 | Opłatę stałą w kwocie 600 złotych pobiera się od pozwu o
+@ ksc 102 | bez uszczerbku utrzymania koniecznego dla siebie i rodziny
+@ ksc 96 | strona dochodząca roszczeń alimentacyjnych
+@ ksc 38 | 300 złotych
+
+# apelacja | P | Przegrałem w sądzie. Jak i kiedy złożyć apelację?
+~ odwołanie od wyroku; termin na apelację; uzasadnienie wyroku; nie zgadzam się z wyrokiem; apelacja cywilna ile czasu
+= Najpierw w ciągu tygodnia od ogłoszenia wyroku złóż wniosek o wyrok z uzasadnieniem. Potem masz 2 tygodnie od jego doręczenia na apelację.
+- Apelację składa się do sądu, który wydał wyrok.
+- Termin wynosi 3 tygodnie, gdy sąd przedłużył czas na sporządzenie uzasadnienia i Cię o tym zawiadomił.
+- Od wniosku o uzasadnienie płaci się 100 zł, zaliczane potem na poczet opłaty od apelacji.
+! 7 dni na wniosek o uzasadnienie
+! 14 dni na apelację
+? Jeśli wyrok doręcza się z urzędu, tydzień liczy się od doręczenia.
+@ kpc 328 | w terminie tygodnia od dnia ogłoszenia wyroku
+@ kpc 369 | w terminie dwutygodniowym od doręczenia stronie skarżącej wyroku z uzasadnieniem
+@ ksc 25b | Opłatę stałą w kwocie 100 złotych
+
+# komornik | P | Komornik zajął moje rzeczy albo konto. Jak się bronić?
+~ skarga na komornika; komornik zajął konto; czego komornik nie może zabrać; komornik pomyłka; egzekucja przedawnionego długu; umorzenie egzekucji; kwota wolna na koncie
+= Na czynność komornika składasz skargę w ciągu tygodnia. Gdy dług nie istnieje, został spłacony lub się przedawnił, potrzebny jest pozew o pozbawienie tytułu wykonawczego wykonalności.
+- Komornik nie może zająć m.in. podstawowego wyposażenia domu, zapasów żywności i większości świadczeń rodzinnych.
+- Na koncie wolna jest kwota 75% minimalnego wynagrodzenia w miesiącu, chyba że chodzi o alimenty.
+> Sprawdź tytuł wykonawczy i datę nakazu. Gdy nic o sprawie nie wiedziałeś, zbadaj, na jaki adres doręczono nakaz.
+! 7 dni na skargę na czynność komornika
+? Skarga usuwa błędy komornika, ale nie służy do podważania samego długu.
+@ kpc 767 | w terminie tygodniowym od dnia dokonania czynności
+@ kpc 840 | Dłużnik może w drodze powództwa żądać pozbawienia tytułu wykonawczego wykonalności
+@ kpc 829 | przedmioty urządzenia domowego niezbędne dla dłużnika
+% Prawo bankowe, art. 54 (kwota wolna na koncie) | https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/prawo-bankowe-16799069/art-54
+
+# terminy-liczenie | P | Jak liczyć terminy, gdy ostatni dzień wypada w weekend?
+~ termin wypada w sobotę; termin w niedzielę; od kiedy liczy się 14 dni; spóźniłem się z terminem; przywrócenie terminu w sądzie; data stempla pocztowego
+= Jeśli ostatni dzień terminu wypada w sobotę lub dzień wolny od pracy, termin upływa następnego dnia, który nie jest dniem wolnym ani sobotą. Dnia zdarzenia, np. doręczenia, nie wlicza się.
+- Termin w tygodniach lub miesiącach kończy się w dniu odpowiadającym nazwą lub datą dniowi początkowemu.
+- W sądzie liczy się też data nadania listem poleconym na poczcie operatora wyznaczonego.
+- Uchybiony termin sąd może przywrócić, jeśli nastąpiło to bez Twojej winy.
+! 7 dni od ustania przeszkody na wniosek o przywrócenie terminu w sądzie cywilnym
+@ kc 115 | na dzień uznany ustawowo za wolny od pracy lub na sobotę
+@ kc 111 | nie uwzględnia się przy obliczaniu terminu dnia, w którym to zdarzenie nastąpiło
+@ kpc 168 | bez swojej winy
+@ kpc 169 | w ciągu tygodnia od czasu ustania przyczyny uchybienia

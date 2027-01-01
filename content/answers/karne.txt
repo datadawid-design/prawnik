@@ -1,0 +1,132 @@
+# zawiadomienie | P | Jak zgłosić przestępstwo?
+~ zawiadomienie o przestępstwie; jak zgłosić na policję; gdzie złożyć zawiadomienie do prokuratury; policja nie chce przyjąć zgłoszenia; czy muszę zgłosić przestępstwo
+= Ustnie do protokołu na Policji lub pisemnie do Policji albo prokuratury. Organ ma obowiązek wydać postanowienie o wszczęciu albo odmowie wszczęcia postępowania.
+- Gdy sprawdza fakty przed decyzją, ma na to najwyżej 30 dni od zawiadomienia.
+- Poproś o potwierdzenie złożenia zawiadomienia.
+> Opisz kto, co, kiedy i gdzie, podaj świadków i dołącz kopie dowodów. Wzór znajdziesz w zakładce Narzędzia.
+? Świadomie fałszywe zawiadomienie samo jest przestępstwem. Pisz o tym, co wiesz, a przypuszczenia oznaczaj.
+@ kpk 304 | ma społeczny obowiązek zawiadomić o tym prokuratora lub Policję
+@ kpk 305 | postanowienie o wszczęciu bądź o odmowie wszczęcia śledztwa
+@ kpk 307 | w terminie 30 dni
+
+# umorzenie-zazalenie | P | Prokuratura umorzyła sprawę. Czy mogę się odwołać?
+~ zażalenie na umorzenie śledztwa; odmowa wszczęcia postępowania; policja umorzyła sprawę; niewykrycie sprawcy; subsydiarny akt oskarżenia; odwołanie od umorzenia dochodzenia
+= Tak. Pokrzywdzony ma 7 dni od doręczenia postanowienia na zażalenie.
+- Możesz przejrzeć akta, zanim napiszesz zażalenie.
+- Jeśli sąd uchyli umorzenie, a prokurator umorzy ponownie, kolejne zażalenie składasz do prokuratora nadrzędnego. Gdy on też odmówi, możesz wnieść własny akt oskarżenia.
+> Wskaż, jakich dowodów nie przeprowadzono i co pominięto w uzasadnieniu.
+! 7 dni od doręczenia postanowienia na zażalenie
+! 1 miesiąc od zawiadomienia na własny akt oskarżenia
+? Wymogi własnego aktu oskarżenia są formalne. Skorzystaj z pomocy adwokata lub radcy prawnego.
+@ kpk 306 | Na postanowienie o umorzeniu śledztwa przysługuje zażalenie
+@ kpk 460 | w terminie 7 dni
+@ kpk 306 | przysługuje prawo przejrzenia akt
+@ kpk 55 | w terminie miesiąca od doręczenia mu zawiadomienia
+
+# przesluchanie | P | Dostałem wezwanie na przesłuchanie. Jakie mam prawa?
+~ wezwanie na policję jako świadek; przesłuchanie podejrzanego; czy muszę zeznawać; odmowa zeznań; prawo do milczenia; zarzuty na policji; kłamanie w zeznaniach
+= Podejrzany może odmówić wyjaśnień i odpowiedzi na pytania bez podania powodu. Świadek musi się stawić i mówić prawdę, ale może odmówić zeznań jako osoba najbliższa oskarżonego i uchylić się od odpowiedzi, która groziłaby odpowiedzialnością karną jemu lub bliskim.
+- Za fałszywe zeznania grozi od 6 miesięcy do 8 lat.
+- Podejrzany ma prawo do obrońcy, a gdy go na to nie stać, może żądać obrońcy z urzędu.
+> Sprawdź na wezwaniu, w jakim charakterze Cię wzywają. Przeczytaj protokół przed podpisem i żądaj poprawek.
+? Jeśli pytania zmierzają do obciążenia Ciebie, poproś o kontakt z adwokatem przed dalszą rozmową.
+@ kpk 175 | odmówić odpowiedzi na poszczególne pytania lub odmówić składania wyjaśnień
+@ kpk 183 | Świadek może uchylić się od odpowiedzi na pytanie
+@ kpk 182 | Osoba najbliższa dla oskarżonego może odmówić zeznań
+@ kpk 78 | aby mu wyznaczono obrońcę z urzędu
+@ kk 233 | od 6 miesięcy do lat 8
+
+# zatrzymanie | P | Jak długo Policja może mnie zatrzymać?
+~ zatrzymanie 48 godzin; areszt na komendzie; prawa zatrzymanego; policja zatrzymała syna; niesłuszne zatrzymanie; kontakt z adwokatem po zatrzymaniu
+= Do 48 godzin. Jeśli w tym czasie nie przekażą Cię do dyspozycji sądu z wnioskiem o areszt, muszą Cię zwolnić. Po przekazaniu sąd ma najwyżej 24 godziny na decyzję.
+- Masz prawo skontaktować się z adwokatem lub radcą prawnym.
+- Na zatrzymanie przysługuje zażalenie do sądu.
+> Żądaj kontaktu z obrońcą i wpisania uwag do protokołu. Nie musisz składać wyjaśnień.
+! 7 dni na zażalenie na zatrzymanie
+@ kpk 248 | w ciągu 48 godzin od chwili zatrzymania
+@ kpk 245 | kontaktu z adwokatem lub radcą prawnym
+@ kpk 246 | Zatrzymanemu przysługuje zażalenie do sądu
+@ kpk 460 | w terminie 7 dni
+
+# obrona-konieczna | O | Kiedy działam w obronie koniecznej?
+~ pobiłem napastnika; włamywacz w domu; obrona własna granice; czy mogę się bronić nożem; przekroczenie obrony koniecznej
+= Gdy odpierasz bezpośredni i bezprawny atak na jakiekolwiek dobro chronione prawem. Obrona musi trwać razem z atakiem, nie po nim.
+- Kto broni się przed wdarciem do domu lub na ogrodzony teren, nie podlega karze nawet przy przekroczeniu granic, chyba że było ono rażące.
+- Nie podlega karze także ten, kto przekroczył granice pod wpływem strachu lub wzburzenia usprawiedliwionych okolicznościami.
+> Wezwij Policję i pogotowie, zabezpiecz monitoring i świadków, a szczegółowe wyjaśnienia złóż po rozmowie z obrońcą.
+? O wyniku decydują szczegóły: czas, przewaga, użyte środki.
+@ kk 25 | odpiera bezpośredni, bezprawny zamach na jakiekolwiek dobro chronione prawem
+@ kk 25 | chyba że przekroczenie granic obrony koniecznej było rażące
+
+# oszustwo | P | Oszukano mnie w internecie. Co zrobić?
+~ oszustwo na blika; fałszywy sklep internetowy; oszustwo olx; ukradli pieniądze z konta; phishing; bank nie chce oddać pieniędzy; oszustwo na wnuczka
+= Natychmiast zastrzeż kartę i zgłoś transakcję w banku, potem złóż zawiadomienie na Policji. Oszustwo to przestępstwo zagrożone karą od 6 miesięcy do 8 lat.
+- W sprawie karnej możesz żądać naprawienia szkody przez sprawcę.
+- Gdy transakcji nie autoryzowałeś, złóż w banku reklamację i żądaj zwrotu. To osobna droga, niezależna od śledztwa.
+> Zachowaj wiadomości, numery kont i zrzuty ekranu. Zastrzeż PESEL i zgłoś incydent na incydent.cert.pl.
+? Sama niedostawa towaru to nie zawsze oszustwo. Trzeba wykazać zamiar już przy zawarciu umowy. Zasady zwrotu przez bank są w ustawie o usługach płatniczych, której ta baza nie obejmuje.
+@ kk 286 | doprowadza inną osobę do niekorzystnego rozporządzenia własnym lub cudzym mieniem
+@ kk 46 | na wniosek pokrzywdzonego
+
+# grozby-stalking | P | Ktoś mi grozi albo mnie nęka. Jakie to przestępstwo?
+~ groźby karalne; stalking; nękanie telefonami; były partner mnie prześladuje; grozi że mnie zabije; podszywanie się pode mnie w internecie; fałszywe konto
+= Groźba karalna (do 3 lat) wymaga, by budziła uzasadnioną obawę spełnienia. Uporczywe nękanie to przestępstwo zagrożone karą od 6 miesięcy do 8 lat. Oba ściga się na wniosek pokrzywdzonego.
+- Podszywanie się pod kogoś z użyciem jego danych lub wizerunku i wyrządzenie mu szkody podlega tej samej karze co nękanie.
+> Nie kasuj wiadomości. Spisz daty, zrób zrzuty ekranu i złóż zawiadomienie z wyraźnym wnioskiem o ściganie.
+? „Uporczywość” ocenia się po liczbie, czasie i sposobie zachowań. W bezpośrednim zagrożeniu dzwoń pod 112.
+@ kk 190 | uzasadnioną obawę, że będzie spełniona
+@ kk 190a | przez uporczywe nękanie innej osoby
+@ kk 190a | podszywając się pod inną osobę
+
+# pobicie | P | Zostałem pobity. Czy Policja zajmie się sprawą z urzędu?
+~ uderzył mnie w twarz; obdukcja; uszkodzenie ciała; naruszenie nietykalności cielesnej; prywatny akt oskarżenia; bójka
+= Zależy od obrażeń. Gdy rozstrój zdrowia trwa dłużej niż 7 dni, sprawę co do zasady ściga się z urzędu. Lżejsze obrażenia i samo uderzenie to zwykle oskarżenie prywatne.
+- Prywatny akt oskarżenia możesz złożyć w sądzie albo zgłosić skargę na Policji, która przekaże ją do sądu.
+- Sąd na Twój wniosek orzeka naprawienie szkody lub zadośćuczynienie.
+> Zrób obdukcję jak najszybciej, sfotografuj obrażenia i ustal świadków oraz monitoring.
+! 1 rok od poznania sprawcy przy przestępstwach prywatnoskargowych, najpóźniej 3 lata od czynu
+? Gdy sprawcą jest wspólnie mieszkająca osoba najbliższa, lżejsze obrażenia też mogą być ścigane z urzędu.
+@ kk 157 | nie trwał dłużej niż 7 dni, odbywa się z oskarżenia prywatnego
+@ kk 217 | Kto uderza człowieka
+@ kpk 488 | Policja na żądanie pokrzywdzonego przyjmuje ustną lub pisemną skargę
+@ kk 101 | z upływem roku od czasu, gdy pokrzywdzony dowiedział się o osobie sprawcy
+
+# kradziez | P | Kiedy kradzież jest wykroczeniem, a kiedy przestępstwem?
+~ kradzież do 800 zł; złapali mnie na kradzieży w sklepie; kradzież sklepowa kara; kradzież roweru; kradzież z włamaniem; przywłaszczenie
+= Do 800 zł to wykroczenie: areszt, ograniczenie wolności albo grzywna. Powyżej to przestępstwo z karą od 3 miesięcy do 5 lat. Kradzież z włamaniem jest przestępstwem z karą od roku do 10 lat.
+- Przy wykroczeniu sąd może zobowiązać do zapłaty równowartości skradzionej rzeczy, jeśli szkody nie naprawiono.
+- Przy mniejszej wadze sprawy i niekaralności możliwe bywa warunkowe umorzenie.
+@ kw 119 | nie przekracza 800 złotych
+@ kk 278 | od 3 miesięcy do lat 5
+@ kk 279 | od roku do lat 10
+@ kk 66 | warunkowo umorzyć postępowanie karne
+
+# wyrok-nakazowy | P | Dostałem wyrok nakazowy. Czy mogę się nie zgodzić?
+~ sprzeciw od wyroku nakazowego; wyrok bez rozprawy; wyrok przyszedł pocztą; kara bez sprawy w sądzie
+= Tak. Masz 7 dni od doręczenia na sprzeciw. Wyrok traci wtedy moc i sprawa trafia na zasady ogólne.
+- Ustawa nie wymaga uzasadnienia sprzeciwu.
+- Sąd nie jest związany wyrokiem nakazowym, więc może orzec łagodniej lub surowiej.
+> Zanotuj datę odbioru. Złóż sprzeciw w sądzie, który wydał wyrok, lub nadaj listem poleconym.
+! 7 dni od doręczenia
+@ kpk 506 | w terminie zawitym 7 dni od doręczenia tego wyroku
+
+# apelacja-karna | P | Jak odwołać się od wyroku karnego?
+~ apelacja karna termin; wyrok skazujący odwołanie; uzasadnienie wyroku karnego; pokrzywdzony apelacja
+= Najpierw w 7 dni od ogłoszenia złóż wniosek o uzasadnienie. Potem masz 14 dni od doręczenia wyroku z uzasadnieniem na apelację.
+- Pokrzywdzony zyskuje rolę strony, gdy przed rozpoczęciem przewodu sądowego oświadczy, że działa jako oskarżyciel posiłkowy.
+! 7 dni na wniosek o uzasadnienie
+! 14 dni na apelację
+? Niektóre apelacje musi sporządzić adwokat lub radca prawny. Sprawdź pouczenie dołączone do wyroku.
+@ kpk 422 | W terminie zawitym 7 dni od daty ogłoszenia wyroku
+@ kpk 445 | Termin do wniesienia apelacji wynosi 14 dni
+@ kpk 54 | aż do czasu rozpoczęcia przewodu sądowego na rozprawie głównej
+
+# zatarcie | P | Kiedy skazanie się zaciera?
+~ zatarcie skazania; kiedy będę niekarany; krk zaświadczenie o niekaralności; wyczyszczenie kartoteki; po ilu latach znika wyrok
+= Zależnie od kary: przy więzieniu po 10 latach od wykonania kary, przy ograniczeniu wolności po 3 latach, a przy grzywnie po roku. Po zatarciu uznaje się skazanie za niebyłe.
+- Przy karze do 3 lat więzienia sąd może na wniosek zatrzeć skazanie już po 5 latach.
+- Przy karze w zawieszeniu następuje to po roku od zakończenia próby, ale nie przed wykonaniem grzywny i środków karnych.
+? Nowe skazanie przed zatarciem może wydłużyć termin do wspólnego zatarcia wyroków.
+@ kk 107 | z upływem 10 lat od wykonania lub darowania kary
+@ kk 106 | uważa się je za niebyłe
+@ kk 76 | z upływem roku od zakończenia okresu próby

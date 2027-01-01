@@ -1,0 +1,77 @@
+# dokumentacja | P | Jak uzyskać swoją dokumentację medyczną?
+~ kopia dokumentacji medycznej; szpital nie chce wydać dokumentacji; ile kosztuje kopia kartoteki; dokumentacja po śmierci matki; przychodnia odmawia wydania wyników; karta leczenia
+= Masz prawo do wglądu, kopii, wyciągu lub wersji elektronicznej. Pierwsza kopia w żądanym zakresie jest bezpłatna.
+- Placówka przechowuje dokumentację co do zasady 20 lat od końca roku ostatniego wpisu.
+- Po śmierci pacjenta dostęp mają osoba upoważniona, przedstawiciel ustawowy i osoba bliska, chyba że sprzeciwi się inna bliska osoba albo sprzeciwił się sam pacjent.
+> Złóż pisemny wniosek z zakresem dat i formą. Przy odmowie żądaj jej na piśmie i zgłoś sprawę Rzecznikowi Praw Pacjenta.
+@ upp 23 | Pacjent ma prawo do dostępu do dokumentacji medycznej
+@ upp 28 | po raz pierwszy w żądanym zakresie
+@ upp 29 | przez okres 20 lat
+@ upp 26 | osobie bliskiej
+
+# zgoda-zabieg | P | Czy lekarz może mnie leczyć bez zgody?
+~ zgoda na operację; odmowa leczenia; zabieg bez zgody pacjenta; zgoda na leczenie dziecka; nastolatek zgoda na badanie; cofnięcie zgody na zabieg
+= Co do zasady nie. Masz prawo wyrazić zgodę lub odmówić po uzyskaniu informacji, a na operację lub metodę podwyższonego ryzyka zgoda musi być pisemna.
+- Za dziecko do 16 lat decyduje przedstawiciel ustawowy. Od 16. roku życia zgodę wyraża także sam pacjent.
+- Wyjątki dotyczą głównie stanów nagłych, gdy nie da się uzyskać zgody, a zwłoka zagraża życiu lub zdrowiu.
+- Zabieg bez zgody jest przestępstwem ściganym na wniosek pokrzywdzonego.
+@ upp 16 | Pacjent ma prawo do wyrażenia zgody na udzielenie określonych świadczeń zdrowotnych lub odmowy takiej zgody
+@ upp 17 | małoletni, który ukończył 16 lat
+@ uzl 34 | po uzyskaniu jego pisemnej zgody
+@ kk 192 | Kto wykonuje zabieg leczniczy bez zgody pacjenta
+
+# informacja-tajemnica | P | Kto może dowiedzieć się o moim stanie zdrowia?
+~ tajemnica lekarska; lekarz powiedział rodzinie; czy lekarz może poinformować żonę; upoważnienie do informacji o zdrowiu; prawo do informacji pacjenta
+= Ty, a inne osoby tylko za Twoją zgodą lub gdy pozwala na to ustawa. Masz prawo do przystępnej informacji o stanie zdrowia, rozpoznaniu i możliwych metodach leczenia.
+- Możesz upoważnić dowolną osobę do informacji i dokumentacji.
+- Za zawinione naruszenie praw pacjenta sąd może przyznać zadośćuczynienie.
+@ upp 9 | przystępnej informacji o stanie zdrowia pacjenta
+@ upp 13 | do zachowania w tajemnicy
+@ upp 4 | W razie zawinionego naruszenia praw pacjenta sąd może przyznać
+
+# blad-medyczny | U | Podejrzewam błąd medyczny. Jakie mam możliwości?
+~ błąd lekarza; zakażenie szpitalne odszkodowanie; fundusz kompensacyjny zdarzeń medycznych; zła diagnoza; powikłania po operacji; pozew przeciw szpitalowi; odszkodowanie za błąd lekarski
+= Masz trzy drogi: wniosek do Rzecznika Praw Pacjenta o świadczenie kompensacyjne (bez sądu), pozew przeciw placówce oraz zawiadomienie prokuratury lub rzecznika odpowiedzialności zawodowej.
+- Świadczenie dotyczy leczenia szpitalnego ze środków publicznych. Wynosi od 2393 do 239 131 zł, a po śmierci pacjenta od 23 914 do 119 566 zł (stawki od 6 września 2026 r.). Opłata od wniosku to 300 zł.
+- Przyjęcie świadczenia oznacza zrzeczenie się roszczeń cywilnych za szkody ujawnione do dnia wniosku.
+- W procesie o odszkodowanie zwykle potrzebna jest opinia biegłego.
+> Najpierw zdobądź pełną dokumentację medyczną. Potem wybierz drogę, bo toczący się proces wyklucza wniosek do Funduszu.
+! 1 rok od dowiedzenia się na wniosek do Funduszu, najpóźniej 3 lata od zdarzenia
+! 3 lata od poznania szkody i sprawcy na pozew
+? Powikłanie nie zawsze jest błędem. Ocena wymaga wiedzy medycznej.
+@ upp 67t | w terminie roku od dnia, w którym wnioskodawca dowiedział się
+@ upp 67q | w szpitalu
+@ upp 67v | toczy się postępowanie cywilne
+@ upp 67zc | jest równoznaczne ze zrzeczeniem się przez wnioskodawcę wszelkich roszczeń o odszkodowanie
+@ kc 442_1 | z upływem lat trzech
+% Rzecznik Praw Pacjenta: wysokość świadczenia | https://www.gov.pl/web/rpp/wysokosc-swiadczenia-kompensacyjnego
+
+# odmowa-pomocy | P | Czy szpital lub lekarz może odmówić przyjęcia?
+~ SOR odmówił pomocy; szpital nie przyjął pacjenta; lekarz odmawia leczenia; brak miejsc w szpitalu; odesłali mnie z izby przyjęć
+= Nie, gdy potrzebujesz natychmiastowej pomocy ze względu na zagrożenie życia lub zdrowia. W innych sytuacjach lekarz może odstąpić od leczenia, ale musi uprzedzić i wskazać realną możliwość uzyskania świadczenia.
+- Możesz żądać, by lekarz zasięgnął opinii innego lekarza lub zwołał konsylium.
+> Poproś o pisemną odmowę z uzasadnieniem. W nagłej sytuacji dzwoń pod 112 lub 999. Infolinia Rzecznika Praw Pacjenta: 800 190 590.
+@ udl 15 | nie może odmówić udzielenia świadczenia zdrowotnego osobie, która potrzebuje natychmiastowego udzielenia
+@ uzl 30 | Lekarz ma obowiązek udzielać pomocy lekarskiej w każdym przypadku
+@ uzl 38 | dostatecznie wcześnie uprzedzić
+@ upp 6 | lekarz zasięgnął opinii innego lekarza
+% Telefoniczna Informacja Pacjenta | https://www.gov.pl/web/rpp/telefoniczna-informacja-pacjenta
+
+# bliska-osoba | P | Czy ktoś bliski może być przy mnie podczas badania lub porodu?
+~ rodzic przy dziecku w szpitalu; obecność męża przy porodzie; odwiedziny w szpitalu; osoba bliska przy badaniu
+= Tak, na Twoje życzenie. Personel może odmówić tylko z powodu prawdopodobnego zagrożenia epidemicznego lub Twojego bezpieczeństwa zdrowotnego, a odmowę odnotowuje w dokumentacji.
+- Masz też prawo do poszanowania intymności i godności.
+- W placówce całodobowej masz prawo do dodatkowej opieki pielęgnacyjnej. Dotyczy to także rodzica przy dziecku.
+@ upp 21 | Na życzenie pacjenta przy udzielaniu świadczeń zdrowotnych może być obecna osoba bliska
+@ upp 20 | poszanowania intymności i godności
+@ upp 34 | dodatkowej opieki pielęgnacyjnej
+
+# sprzeciw-orzeczenie | P | Nie zgadzam się z orzeczeniem lekarza. Co mogę zrobić?
+~ odwołanie od orzeczenia lekarskiego; lekarz medycyny pracy niezdolny; sprzeciw wobec opinii lekarza; komisja lekarska rzecznik praw pacjenta; negatywne badania do pracy
+= Jeśli orzeczenie wpływa na Twoje prawa lub obowiązki, możesz wnieść sprzeciw do Komisji Lekarskiej przy Rzeczniku Praw Pacjenta. Masz 30 dni od wydania orzeczenia.
+- Sprzeciw wymaga uzasadnienia i wskazania przepisu, z którego wynikają te prawa lub obowiązki.
+- Komisja powinna wydać orzeczenie w ciągu 30 dni od wniesienia sprzeciwu.
+! 30 dni od wydania orzeczenia
+? Gdy inny przepis przewiduje odrębne odwołanie, np. przy badaniach do pracy, orzeczeniach ZUS lub prawie jazdy, skorzystaj z tamtej drogi i jej terminu.
+@ upp 31 | w terminie 30 dni od dnia wydania opinii albo orzeczenia
+@ upp 31 | ma wpływ na prawa lub obowiązki pacjenta

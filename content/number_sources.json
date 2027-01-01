@@ -1,0 +1,109 @@
+{
+ "praca/mobbing": {
+  "29700": "6 × 4950"
+ },
+ "praca/placa-minimalna": {
+  "4950": "minimalne wynagrodzenie 2027: 4950 zł i 32,30 zł, Dz.U. 2026 poz. 1213",
+  "32,30": "minimalne wynagrodzenie 2027: 4950 zł i 32,30 zł, Dz.U. 2026 poz. 1213"
+ },
+ "praca/odprawa": {
+  "74250": "15 × 4950"
+ },
+ "praca/potracenia": {
+  "4950": "minimalne wynagrodzenie 2027: 4950 zł i 32,30 zł, Dz.U. 2026 poz. 1213"
+ },
+ "praca/jawnosc-plac": {
+  "127": "numer projektu UC127"
+ },
+ "cywilne/zadatek": {
+  "7": "przykładowy termin w piśmie"
+ },
+ "cywilne/odsetki": {
+  "9,25": "M.P. 2026 poz. 367",
+  "7,25": "M.P. 2026 poz. 368",
+  "18,5": "2 × 9,25"
+ },
+ "cywilne/apelacja": {
+  "7": "tydzień z art. 328 k.p.c."
+ },
+ "cywilne/komornik": {
+  "75": "art. 54 Prawa bankowego"
+ },
+ "cywilne/terminy-liczenie": {
+  "7": "tydzień z art. 169 k.p.c."
+ },
+ "drogowe/mandat-predkosc": {
+  "50": "taryfikator, źródło podane przy odpowiedzi",
+  "10": "taryfikator, źródło podane przy odpowiedzi",
+  "2500": "taryfikator, źródło podane przy odpowiedzi",
+  "70": "taryfikator, źródło podane przy odpowiedzi",
+  "31": "taryfikator, źródło podane przy odpowiedzi",
+  "40": "taryfikator, źródło podane przy odpowiedzi",
+  "9": "taryfikator, źródło podane przy odpowiedzi",
+  "41": "taryfikator, źródło podane przy odpowiedzi",
+  "1000": "taryfikator, źródło podane przy odpowiedzi",
+  "11": "taryfikator, źródło podane przy odpowiedzi",
+  "51": "taryfikator, źródło podane przy odpowiedzi",
+  "60": "taryfikator, źródło podane przy odpowiedzi",
+  "1500": "taryfikator, źródło podane przy odpowiedzi",
+  "13": "taryfikator, źródło podane przy odpowiedzi",
+  "61": "taryfikator, źródło podane przy odpowiedzi",
+  "14": "taryfikator, źródło podane przy odpowiedzi",
+  "15": "taryfikator, źródło podane przy odpowiedzi",
+  "2000": "taryfikator, źródło podane przy odpowiedzi"
+ },
+ "drogowe/punkty": {
+  "30": "komunikat MSWiA z 3.06.2026"
+ },
+ "drogowe/alkohol": {
+  "0,2": "art. 46 ustawy o wychowaniu w trzeźwości"
+ },
+ "drogowe/oc-brak": {
+  "1980": "20% z 9900",
+  "4950": "50% z 9900",
+  "9900": "2 × 4950"
+ },
+ "rodzinne/przemoc": {
+  "112": "numer alarmowy",
+  "800120002": "niebieskalinia.info, sprawdzono 2027-01-01"
+ },
+ "gospodarcze/ksef": {
+  "10000": "komunikat MF z 17.11.2026",
+  "450": "komunikat MF z 17.11.2026",
+  "22330": "infolinia KAS z komunikatu MF",
+  "03": "infolinia KAS",
+  "30": "infolinia KAS"
+ },
+ "gospodarcze/termin-platnosci": {
+  "13,75": "M.P. 2026 poz. 1231"
+ },
+ "gospodarcze/start-zus": {
+  "1485": "30% z 4950",
+  "11137,50": "225% z 4950",
+  "2052,15": "Bankier.pl, 3.12.2026"
+ },
+ "medyczne/blad-medyczny": {
+  "2393": "komunikat Rzecznika Praw Pacjenta",
+  "239131": "komunikat Rzecznika Praw Pacjenta",
+  "23914": "komunikat Rzecznika Praw Pacjenta",
+  "119566": "komunikat Rzecznika Praw Pacjenta"
+ },
+ "medyczne/odmowa-pomocy": {
+  "112": "numer alarmowy",
+  "999": "numer pogotowia",
+  "800190590": "gov.pl/rpp, sprawdzono 2027-01-01"
+ },
+ "konsumenckie/dostawa-opozniona": {
+  "7": "przykładowy termin w piśmie"
+ },
+ "karne/grozby-stalking": {
+  "112": "numer alarmowy"
+ },
+ "administracyjne/odwolanie": {
+  "30": "art. 53 p.p.s.a."
+ },
+ "administracyjne/rodo": {
+  "2": "art. 12 ust. 3 RODO",
+  "1": "art. 12 ust. 3 RODO"
+ }
+}

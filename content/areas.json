@@ -1,0 +1,13 @@
+[
+ {"id":"praca","name":"Prawo pracy","lead":"Umowy, zwolnienia, urlopy, L4, mobbing, B2B"},
+ {"id":"cywilne","name":"Prawo cywilne","lead":"Umowy, długi, szkody, najem, sąd i komornik"},
+ {"id":"drogowe","name":"Ruch drogowy","lead":"Mandaty, punkty, prawo jazdy, kolizje, OC"},
+ {"id":"majatek","name":"Rozdzielność majątkowa","lead":"Intercyza, majątek wspólny, długi małżonka, podział"},
+ {"id":"rodzinne","name":"Prawo rodzinne","lead":"Rozwód, alimenty, kontakty, władza rodzicielska"},
+ {"id":"spadkowe","name":"Prawo spadkowe","lead":"Testament, zachowek, długi spadkowe, podatek"},
+ {"id":"gospodarcze","name":"Prawo gospodarcze","lead":"Działalność, spółki, faktury, B2B, upadłość"},
+ {"id":"medyczne","name":"Prawo medyczne","lead":"Prawa pacjenta, zgoda, dokumentacja, błąd medyczny"},
+ {"id":"konsumenckie","name":"Prawa konsumenta","lead":"Zwroty, reklamacje, zakupy przez internet"},
+ {"id":"karne","name":"Prawo karne","lead":"Zawiadomienie, pokrzywdzony, zażalenie, zatrzymanie"},
+ {"id":"administracyjne","name":"Urzędy i dane","lead":"Decyzje, odwołania, doręczenia, RODO, bezpłatna pomoc"}
+]

@@ -1,0 +1,314 @@
+# wypowiedzenie-okres | P | Ile wynosi okres wypowiedzenia umowy o pracę?
+~ jaki mam okres wypowiedzenia; zwalniam się kiedy kończę pracę; ile trwa wypowiedzenie po 3 latach pracy; okres wypowiedzenia na okresie próbnym; złożyłem wypowiedzenie ile muszę jeszcze pracować
+= Przy umowie na czas określony i nieokreślony okres wypowiedzenia zależy od stażu u danego pracodawcy: 2 tygodnie (poniżej 6 miesięcy), 1 miesiąc (od 6 miesięcy) albo 3 miesiące (od 3 lat).
+- Na okresie próbnym: 3 dni robocze (próba do 2 tygodni), 1 tydzień (dłuższa niż 2 tygodnie) albo 2 tygodnie (próba 3-miesięczna).
+- Okres liczony w tygodniach kończy się w sobotę, a liczony w miesiącach w ostatnim dniu miesiąca.
+- Strony mogą uzgodnić wcześniejszą datę rozwiązania umowy już po złożeniu wypowiedzenia.
+> Złóż wypowiedzenie na piśmie i zachowaj potwierdzenie daty doręczenia, bo od niej zależy bieg okresu.
+? Staż u poprzedniego pracodawcy liczy się, gdy doszło do przejęcia zakładu pracy.
+? Umowa może wydłużać okres przy stanowisku z odpowiedzialnością materialną.
+@ kp 36 | 3 miesiące, jeżeli pracownik był zatrudniony co najmniej 3 lata
+@ kp 34 | Okres wypowiedzenia umowy o pracę zawartej na okres próbny wynosi
+@ kp 30 | kończy się odpowiednio w sobotę lub w ostatnim dniu miesiąca
+
+# wypowiedzenie-odwolanie | P | Jak i w jakim terminie odwołać się od wypowiedzenia umowy o pracę?
+~ szef mnie zwolnił bez powodu co mogę zrobić; ile mam czasu na odwołanie do sądu pracy; niesłuszne zwolnienie z pracy; dostałem wypowiedzenie i się nie zgadzam; przywrócenie do pracy
+= Odwołanie wnosi się do sądu pracy w ciągu 21 dni od doręczenia wypowiedzenia. Możesz żądać uznania wypowiedzenia za bezskuteczne, przywrócenia do pracy albo odszkodowania.
+- Odszkodowanie wynosi zwykle od wynagrodzenia za 2 tygodnie do 3 miesięcy, nie mniej niż za okres wypowiedzenia.
+- Przy umowie na czas określony i nieokreślony pracodawca musi podać przyczynę wypowiedzenia.
+- Spóźniony termin można przywrócić, jeśli uchybienie nastąpiło bez Twojej winy. Wniosek składa się w 7 dni od ustania przeszkody.
+> Zanotuj datę doręczenia, zbierz dowody (e-maile, oceny, świadkowie) i złóż pozew w sądzie pracy.
+! 21 dni od doręczenia pisma
+! 7 dni na wniosek o przywrócenie terminu
+? Umowa na okres próbny: przysługuje wyłącznie odszkodowanie.
+@ kp 264 | w ciągu 21 dni od dnia doręczenia pisma wypowiadającego umowę o pracę
+@ kp 45 | sąd pracy – stosownie do żądania pracownika – orzeka o bezskuteczności wypowiedzenia
+@ kp 47_1 | wynagrodzenia za okres od 2 tygodni do 3 miesięcy
+@ kp 265 | w ciągu 7 dni od dnia ustania przyczyny uchybienia terminu
+
+# dyscyplinarka | O | Kiedy pracodawca może zwolnić dyscyplinarnie i jak się bronić?
+~ zwolnienie dyscyplinarne; artykuł 52; dyscyplinarka za spóźnienia; zwolnili mnie z winy pracownika; natychmiastowe zwolnienie bez wypowiedzenia; zwolnienie za picie w pracy
+= Pracodawca może rozwiązać umowę bez wypowiedzenia z winy pracownika tylko w trzech sytuacjach: ciężkie naruszenie podstawowych obowiązków, oczywiste przestępstwo uniemożliwiające dalszą pracę albo zawiniona utrata uprawnień.
+- Pracodawca ma na to 1 miesiąc od dnia, w którym dowiedział się o przyczynie.
+- Czy naruszenie było „ciężkie”, ocenia sąd: liczy się wina i zagrożenie interesów pracodawcy, a nie sama nazwa przewinienia.
+- Jeśli tryb był wadliwy, możesz żądać przywrócenia do pracy albo odszkodowania w wysokości wynagrodzenia za okres wypowiedzenia.
+> Złóż pozew do sądu pracy i zakwestionuj konkretną przyczynę wskazaną w piśmie.
+! 21 dni od doręczenia zawiadomienia
+? Wynik zależy od stopnia winy, wcześniejszych ostrzeżeń i dowodów.
+@ kp 52 | nie może nastąpić po upływie 1 miesiąca od uzyskania przez pracodawcę wiadomości
+@ kp 56 | przysługuje roszczenie o przywrócenie do pracy na poprzednich warunkach albo o odszkodowanie
+@ kp 264 | w ciągu 21 dni od dnia doręczenia zawiadomienia o rozwiązaniu umowy o pracę bez wypowiedzenia
+
+# b2b-etat | O | Czy moja umowa B2B albo zlecenie może zostać uznana za umowę o pracę?
+~ pracuję na B2B jak na etacie; przekształcenie umowy zlecenia w umowę o pracę; inspekcja pracy a B2B; reforma PIP 2026; fikcyjne samozatrudnienie; kontrakt b2b stałe godziny i szef; ustalenie istnienia stosunku pracy
+= Tak. Liczy się sposób wykonywania pracy, nie nazwa umowy: jeśli pracujesz osobiście, pod kierownictwem, w miejscu i czasie wyznaczonych przez firmę, to jest to stosunek pracy. Od 8 lipca 2026 r. może to stwierdzić decyzją także okręgowy inspektor pracy.
+- Najpierw inspektor wydaje polecenie usunięcia naruszenia, a dopiero po jego niewykonaniu sprawa może skończyć się decyzją.
+- Decyzja działa na przyszłość. Ustalenia za okres wsteczny można dochodzić przed sądem pracy.
+- Inspekcja bierze pod uwagę wolę stron, o ile nie służy ona obejściu prawa.
+- Firmie grozi grzywna za zawarcie umowy cywilnoprawnej w warunkach stosunku pracy.
+> Spisz, kto wyznacza zadania, godziny i miejsce, czy możesz wysłać zastępcę i ilu masz klientów. To kluczowe dowody.
+? Za samodzielnością przemawiają: swoboda godzin, kilku klientów, własne ryzyko gospodarcze, możliwość zastępstwa.
+@ kp 22 | bez względu na nazwę zawartej przez strony umowy
+@ pip 11 | istnieni
+@ pip 33a | uwzględnia się wolę stron o ile nie jest ona sprzeczna z prawem
+% Ministerstwo Rodziny: reforma PIP | https://www.gov.pl/web/rodzina/reforma-panstwowej-inspekcji-pracy
+% PIP Białystok: nowe uprawnienia | https://bialystok.pip.gov.pl/aktualnosci/nowe-obowiazki-i-uprawnienia-organow-panstwowej-inspekcji-pracy-wynikajace-ze-zmiany-ustawy-o-pip
+
+# urlop-wymiar | P | Ile dni urlopu wypoczynkowego mi przysługuje?
+~ 20 czy 26 dni urlopu; ile mam urlopu po studiach; wymiar urlopu na pół etatu; urlop wypoczynkowy staż; czy studia wliczają się do urlopu
+= 20 dni, jeśli Twój staż pracy jest krótszy niż 10 lat, albo 26 dni, jeśli wynosi co najmniej 10 lat. Do stażu dolicza się ukończoną szkołę, a studia wyższe dają 8 lat.
+- Na część etatu wymiar liczy się proporcjonalnie, a niepełny dzień zaokrągla w górę.
+- Lata nauki nie sumują się: liczy się najwyższe ukończone wykształcenie.
+- Do stażu wlicza się też opłacone składkami okresy działalności gospodarczej i zlecenia.
+> Poproś kadry o wyliczenie stażu i dołącz dyplom oraz zaświadczenie ZUS o okresach działalności lub zlecenia.
+@ kp 154 | 26 dni – jeżeli pracownik jest zatrudniony co najmniej 10 lat
+@ kp 155 | szkoły wyższej – 8 lat
+@ kp 302_1 | Do okresu zatrudnienia wlicza się okresy prowadzenia przez osobę fizyczną pozarolniczej działalności
+
+# staz-jdg | P | Czy działalność gospodarcza i zlecenie liczą się do stażu pracy?
+~ staż pracy z JDG; wliczenie zleceń do stażu; zaświadczenie z ZUS do stażu pracy; czy lata na B2B liczą się do urlopu; nowe zasady stażu pracy
+= Tak. Do okresu zatrudnienia wlicza się okresy pozarolniczej działalności, za które opłacono składki emerytalne, rentowe lub wypadkowe, a także okresy zlecenia, umów agencyjnych i współpracy.
+- Wpływa to na uprawnienia zależne od stażu ogólnego, np. wymiar urlopu. Na okres wypowiedzenia wpływa tylko wtedy, gdy usługi świadczyłeś na rzecz tego samego pracodawcy.
+- Podstawowym dowodem jest zaświadczenie z ZUS, o które wnioskujesz elektronicznie.
+> Złóż wniosek o zaświadczenie na swoim profilu w ZUS i przekaż je pracodawcy.
+? Okresy bez składek wymagają osobnego sprawdzenia i innych dowodów.
+@ kp 302_1 | za które zostały opłacone składki na ubezpieczenia emerytalne, rentowe lub wypadkowe
+@ kp 302_2 | w postaci elektronicznej za pomocą profilu informacyjnego
+
+# urlop-zalegly | P | Co z zaległym urlopem i ekwiwalentem za niewykorzystany urlop?
+~ niewykorzystany urlop z zeszłego roku; do kiedy wykorzystać zaległy urlop; ekwiwalent za urlop po zwolnieniu; czy urlop przepada; wypłata za niewykorzystany urlop
+= Zaległy urlop pracodawca musi udzielić najpóźniej do 30 września następnego roku. Ekwiwalent pieniężny należy się dopiero przy zakończeniu stosunku pracy, a nie w trakcie zatrudnienia.
+- Urlop nie przepada 30 września. Roszczenie o niego przedawnia się z upływem 3 lat od wymagalności.
+- Ekwiwalentu nie trzeba wypłacać, gdy strony zawierają od razu kolejną umowę i uzgodnią wykorzystanie urlopu w jej trakcie.
+> Złóż wniosek urlopowy na piśmie. Przy odejściu z pracy sprawdź liczbę dni w świadectwie pracy.
+! 30 września na udzielenie zaległego urlopu
+! 3 lata na dochodzenie roszczenia
+@ kp 168 | najpóźniej do dnia 30 września następnego roku kalendarzowego
+@ kp 171 | pracownikowi przysługuje ekwiwalent pieniężny
+@ kp 291 | z upływem 3 lat od dnia, w którym roszczenie stało się wymagalne
+
+# urlop-zadanie | U | Jak działa urlop na żądanie i czy pracodawca może odmówić?
+~ 4 dni na żądanie; urlop na telefon; uż; szef nie dał mi urlopu na żądanie; do kiedy zgłosić urlop na żądanie
+= Masz prawo do 4 dni urlopu na żądanie w roku kalendarzowym. Zgłaszasz go najpóźniej w dniu rozpoczęcia urlopu, zasadniczo przed rozpoczęciem pracy.
+- To część zwykłej puli urlopu, a nie dodatkowe dni.
+- Według orzecznictwa pracodawca może odmówić tylko wyjątkowo, gdy wymaga tego jego szczególny interes. Samowolne niestawienie się mimo odmowy jest ryzykowne.
+> Zgłoś urlop w sposób przyjęty w firmie i zachowaj ślad (SMS, e-mail).
+? Regulamin pracy może określać sposób i porę zgłoszenia.
+@ kp 167_2 | Pracownik zgłasza żądanie udzielenia urlopu najpóźniej w dniu rozpoczęcia urlopu
+
+# nadgodziny | P | Jak powinny być opłacone nadgodziny?
+~ szef nie płaci za nadgodziny; dodatek za nadgodziny 50 czy 100; praca po godzinach; odbiór nadgodzin; praca w niedzielę dodatek
+= Za nadgodziny należy się normalne wynagrodzenie oraz dodatek: 100% za noc, niedziele i święta niebędące dniami pracy oraz dzień wolny za taką pracę, a 50% w pozostałych przypadkach.
+- Zamiast dodatku pracodawca może udzielić czasu wolnego. Na Twój wniosek w stosunku 1:1, bez wniosku o połowę więcej.
+- Roszczenie o zapłatę przedawnia się po 3 latach.
+> Zbieraj dowody: e-maile, logi, grafiki. Następnie wezwij pracodawcę na piśmie do zapłaty.
+? Kadra zarządzająca zakładem i kierownicy komórek mają odrębne, węższe zasady.
+@ kp 151_1 | 100 % wynagrodzenia – za pracę w godzinach nadliczbowych
+@ kp 151_2 | czasu wolnego
+@ kp 291 | z upływem 3 lat od dnia, w którym roszczenie stało się wymagalne
+
+# l4-praca | P | Czy na zwolnieniu lekarskim (L4) mogę pracować w drugiej pracy?
+~ L4 a praca na działalności; dwa etaty zwolnienie tylko w jednym; czy na chorobowym mogę dorabiać; nowe przepisy o L4 2027; kontrola L4 utrata zasiłku; zwolnienie lekarskie i B2B
+= Od 1 stycznia 2027 r. tak, ale tylko jeśli masz co najmniej dwa tytuły do ubezpieczeń, a lekarz na Twoje żądanie nie wystawił zwolnienia z tej drugiej pracy. W pozostałych przypadkach praca zarobkowa na L4 odbiera zasiłek za cały okres zwolnienia.
+- Wyjątkiem są czynności incydentalne, których wymagają istotne okoliczności. Polecenie pracodawcy taką okolicznością nie jest.
+- Zasiłek traci się także za aktywność utrudniającą leczenie. Zwykłe czynności dnia codziennego są dozwolone.
+- O pracy z drugiego tytułu trzeba poinformować płatnika składek.
+> Powiedz lekarzowi o wszystkich tytułach ubezpieczenia przed wystawieniem zwolnienia i zgłoś sytuację płatnikowi.
+? Decyduje rodzaj pracy i to, czy da się ją wykonywać mimo choroby.
+@ zas 17 | na żądanie ubezpieczonego można nie wystawić zwolnienia od pracy z tego tytułu
+@ zas 17 | Ubezpieczony traci prawo do zasiłku chorobowego za cały okres zwolnienia od pracy
+
+# l4-zwolnienie | P | Czy pracodawca może mnie zwolnić na L4?
+~ wypowiedzenie na chorobowym; zwolnienie z pracy w trakcie choroby; jak długo chroni L4; czy można zwolnić pracownika na zwolnieniu lekarskim; długa choroba a utrata pracy
+= W czasie usprawiedliwionej nieobecności, w tym L4, pracodawca nie może wypowiedzieć umowy. Ochrona kończy się, gdy choroba trwa dłużej niż ustawowy okres: wtedy może rozwiązać umowę bez wypowiedzenia.
+- Przy stażu poniżej 6 miesięcy ten okres to 3 miesiące choroby.
+- Przy stażu co najmniej 6 miesięcy to łączny czas pobierania wynagrodzenia chorobowego i zasiłku oraz pierwsze 3 miesiące świadczenia rehabilitacyjnego.
+- Po stawieniu się do pracy w związku z ustaniem przyczyny nieobecności takie rozwiązanie nie jest już możliwe.
+? Ochrona nie działa m.in. przy likwidacji pracodawcy. Wypowiedzenie złożone przed chorobą pozostaje skuteczne.
+@ kp 41 | Pracodawca nie może wypowiedzieć umowy o pracę w czasie urlopu pracownika, a także w czasie innej usprawiedliwionej nieobecności
+@ kp 53 | dłużej niż 3 miesiące – gdy pracownik był zatrudniony u danego pracodawcy krócej niż 6 miesięcy
+@ zas 8 | niedłużej jednak niż przez 182 dni
+
+# zasilek-wysokosc | P | Ile wynosi zasiłek chorobowy i jak długo przysługuje?
+~ 80 procent na chorobowym; ile płacą na L4; ciąża L4 100 procent; jak długo można być na chorobowym; zasiłek chorobowy 182 dni
+= Zasiłek chorobowy wynosi co do zasady 80% podstawy, a 100% m.in. w ciąży. Przysługuje maksymalnie przez 182 dni, a przy gruźlicy lub w ciąży przez 270 dni.
+- Po ustaniu ubezpieczenia zasiłek przysługuje najwyżej przez 91 dni, z wyjątkami m.in. dla ciąży.
+- Za pierwsze 33 dni choroby w roku (14 dni po ukończeniu 50 lat) wynagrodzenie wypłaca pracodawca.
+? Przy przerwie między chorobami liczy się, czy okresy trzeba zsumować.
+@ zas 11 | wynosi 80 % podstawy wymiaru zasiłku
+@ zas 8 | niedłużej jednak niż przez 182 dni
+@ kp 92 | trwającej łącznie do 33 dni w ciągu roku kalendarzowego
+
+# ciaza-ochrona | P | Czy można zwolnić pracownicę w ciąży albo rodzica na urlopie?
+~ zwolnienie w ciąży; umowa na czas określony a ciąża; ochrona na macierzyńskim; zwolnienie ojca na urlopie rodzicielskim; zaszłam w ciążę na okresie próbnym
+= Co do zasady nie. W ciąży oraz od złożenia wniosku o urlop związany z rodzicielstwem do jego końca pracodawca nie może wypowiedzieć ani rozwiązać umowy. Nie może też się do tego przygotowywać.
+- Wyjątki to wina pracownika (ze zgodą związku zawodowego, jeśli reprezentuje pracownika) oraz upadłość lub likwidacja pracodawcy.
+- Umowa na czas określony albo próbna dłuższa niż miesiąc, która skończyłaby się po 3. miesiącu ciąży, przedłuża się do dnia porodu.
+> Przekaż pracodawcy zaświadczenie o ciąży. Jeśli wypowiedzenie już wręczono, powołaj się na ochronę i pilnuj terminu do sądu.
+! 21 dni na odwołanie do sądu pracy
+? Przedłużenie do porodu nie dotyczy umowy na zastępstwo.
+@ kp 177 | wypowiedzieć ani rozwiązać stosunku pracy z tą pracownicą lub tym pracownikiem
+@ kp 177 | ulega przedłużeniu do dnia porodu
+@ kp 264 | w ciągu 21 dni od dnia doręczenia pisma wypowiadającego umowę o pracę
+
+# urlop-rodzicielski | P | Ile trwa urlop macierzyński, ojcowski i rodzicielski?
+~ urlop dla ojca; 9 tygodni dla drugiego rodzica; ile tygodni rodzicielskiego; urlop tacierzyński; do kiedy można wziąć rodzicielski; urlop ojcowski 2 tygodnie
+= Przy jednym dziecku: macierzyński trwa 20 tygodni, rodzicielski do 41 tygodni łącznie dla obojga rodziców, a ojcowski do 2 tygodni.
+- Każdy rodzic ma w rodzicielskim 9 tygodni tylko dla siebie. Nie można ich oddać drugiemu rodzicowi.
+- Rodzicielski można podzielić na maksymalnie 5 części, do końca roku, w którym dziecko kończy 6 lat.
+- Ojcowski trzeba wykorzystać przed ukończeniem przez dziecko 12 miesięcy, w jednej lub dwóch częściach.
+- Zasiłek za okres rodzicielskiego wynosi 70% podstawy albo 81,5% przy wspólnym rozliczeniu z macierzyńskim.
+> Wniosek o ojcowski złóż najpóźniej 7 dni, a o rodzicielski 21 dni przed rozpoczęciem.
+? Przedsiębiorca nie ma „urlopu”, ale z ubezpieczeniem chorobowym może mieć zasiłek za te same okresy.
+@ kp 180 | 20 tygodni – w przypadku urodzenia jednego dziecka przy jednym porodzie
+@ kp 182_1a | 41 tygodni – w przypadku, o którym mowa w art. 180 § 1 pkt 1
+@ kp 182_3 | pracownik – ojciec ma prawo do urlopu ojcowskiego w wymiarze do 2 tygodni
+@ kp 182_1c | dziecko kończy 6 rok życia
+@ zas 31 | 70 % podstawy wymiaru zasiłku
+@ kp 182_1d | 21 dni
+
+# mobbing | O | Co jest mobbingiem i czego mogę żądać?
+~ szef mnie poniża; nękanie w pracy; mobbing odszkodowanie 2027; zadośćuczynienie za mobbing; jak udowodnić mobbing; nowa definicja mobbingu
+= Mobbing to uporczywe, czyli powtarzalne, nawracające lub stałe nękanie pracownika. Ofiara może żądać zadośćuczynienia, którego dolną granicę wyznacza sześciokrotność minimalnego wynagrodzenia, czyli 29 700 zł w 2027 r.
+- Nowa definicja obowiązuje od 5 listopada 2026 r. Rozstrój zdrowia nie jest już warunkiem roszczenia.
+- Mobbingiem nie są zachowania incydentalne, choć mogą naruszać dobra osobiste.
+- Sprawcą może być przełożony, współpracownik, a nawet osoba spoza pracy związana z pracodawcą.
+> Prowadź dziennik zdarzeń (data, świadkowie, treść), zachowuj wiadomości i zgłoś sprawę w procedurze antymobbingowej.
+? O wyniku decyduje obiektywny obraz zachowań i jakość dowodów, a nie samo poczucie krzywdy.
+@ kp 94_3 | Mobbing oznacza zachowania polegające na uporczywym nękaniu pracownika
+@ kp 94_3 | Mobbingiem nie są zachowania incydentalne
+@ kp 94_3 | sześcio
+% Grant Thornton: zmiany od 5.11.2026 | https://grantthornton.pl/publikacja/zmiany-w-prawie-w-2027-r-co-musi-wiedziec-twoja-firma/
+
+# placa-minimalna | P | Ile wynosi płaca minimalna i stawka godzinowa w 2027 roku?
+~ najniższa krajowa 2027; minimalna stawka godzinowa zlecenie; 4950 brutto; minimalne wynagrodzenie; stawka za godzinę na umowie zleceniu
+= Od 1 stycznia 2027 r. płaca minimalna wynosi 4950 zł brutto, a minimalna stawka godzinowa 32,30 zł brutto.
+- Stawka godzinowa dotyczy zleceń i umów o świadczenie usług, także z samozatrudnionymi, którzy nie zatrudniają innych.
+- Nie dotyczy umowy o dzieło ani m.in. osób, które same decydują o miejscu i czasie pracy i mają wyłącznie prowizję.
+> Jeśli dostajesz mniej, wezwij firmę do wyrównania i zgłoś sprawę do PIP.
+@ umw 8a | nie była niższa niż wysokość minimalnej stawki godzinowej
+@ umw 8d | przysługuje mu wyłącznie wynagrodzenie prowizyjne
+% Dz.U. 2026 poz. 1213 | https://dziennikustaw.gov.pl/D2026000121301.pdf
+
+# umowa-okreslony | P | Ile umów na czas określony można ze mną zawrzeć?
+~ trzecia umowa na czas określony; 33 miesiące; kiedy umowa staje się na czas nieokreślony; kolejna umowa terminowa; czwarta umowa
+= Maksymalnie trzy umowy na czas określony i łącznie nie dłużej niż 33 miesiące z tym samym pracodawcą. Po przekroczeniu limitu umowa staje się z mocy prawa umową na czas nieokreślony.
+- Umowy na okres próbny nie wlicza się do tego limitu.
+- Wydłużenie trwającej umowy traktuje się jak zawarcie nowej.
+? Limity nie dotyczą m.in. zastępstwa, pracy sezonowej, kadencji oraz obiektywnych przyczyn po stronie pracodawcy.
+@ kp 25_1 | nie może przekraczać 33 miesięcy, a łączna liczba tych umów nie może przekraczać trzech
+
+# zakaz-konkurencji | P | Czy zakaz konkurencji po odejściu z pracy jest ważny bez odszkodowania?
+~ klauzula konkurencyjna; zakaz pracy u konkurencji; odszkodowanie za zakaz konkurencji; pracodawca nie płaci za zakaz konkurencji; lojalka; zakaz konkurencji po ustaniu umowy o pracę
+= Przy umowie o pracę zakaz po jej ustaniu wymaga odrębnej umowy na piśmie i odszkodowania. Wynosi ono co najmniej 25% wcześniejszego wynagrodzenia za okres równy okresowi zakazu.
+- Zakaz po ustaniu zatrudnienia dotyczy tylko osób z dostępem do szczególnie ważnych informacji.
+- Jeśli pracodawca nie płaci odszkodowania, zakaz przestaje Cię wiązać przed terminem.
+- W trakcie zatrudnienia zakaz może obowiązywać bez dodatkowej zapłaty.
+> Sprawdź w umowie czas trwania, zakres i kwotę. Przy braku wypłaty wezwij pracodawcę na piśmie.
+? Przy B2B te przepisy nie działają wprost. Zobacz osobną odpowiedź o zakazie konkurencji w B2B.
+@ kp 101_2 | 25 % wynagrodzenia
+@ kp 101_2 | Zakaz konkurencji, o którym mowa w § 1, przestaje obowiązywać przed upływem terminu
+@ kp 101_3 | formy pisemnej
+
+# praca-zdalna | P | Kto może żądać pracy zdalnej i na jakich zasadach?
+~ home office prawo; szef nie zgadza się na pracę zdalną; 24 dni pracy zdalnej okazjonalnej; rodzic praca zdalna; cofnięcie pracy zdalnej; zwrot kosztów pracy zdalnej
+= Praca zdalna wymaga uzgodnienia z pracodawcą. Niektórym osobom, m.in. w ciąży i wychowującym dziecko do 4 lat, pracodawca musi ją umożliwić, chyba że nie pozwala na to organizacja lub rodzaj pracy.
+- Praca zdalna okazjonalna to do 24 dni w roku na wniosek pracownika. Pracodawca może odmówić.
+- Przy zwykłej pracy zdalnej pracodawca pokrywa koszty energii i łączności oraz zapewnia narzędzia.
+- Odmowę dla osoby uprzywilejowanej trzeba uzasadnić w ciągu 7 dni roboczych.
+> Złóż wniosek na piśmie lub elektronicznie i wskaż podstawę uprzywilejowania.
+@ kp 67_19 | pracownika wychowującego dziecko do ukończenia przez nie 4. roku życia
+@ kp 67_33 | w wymiarze nieprzekraczającym 24 dni w roku kalendarzowym
+@ kp 67_24 | energii elektrycznej
+
+# swiadectwo-pracy | P | Kiedy pracodawca musi wydać świadectwo pracy i jak je sprostować?
+~ nie dostałem świadectwa pracy; błąd w świadectwie pracy; sprostowanie świadectwa; pracodawca nie chce wydać świadectwa pracy
+= Świadectwo pracy należy się w dniu ustania stosunku pracy. Jeśli to obiektywnie niemożliwe, pracodawca wysyła je w ciągu 7 dni.
+- O sprostowanie wnioskujesz do pracodawcy w ciągu 14 dni od otrzymania. Po odmowie masz 14 dni na żądanie sprostowania w sądzie pracy.
+- Wydania nie można uzależniać od rozliczenia się ze sprzętu.
+- Za szkodę z braku lub błędów w świadectwie przysługuje odszkodowanie do 6 tygodni wynagrodzenia.
+! 14 dni na wniosek o sprostowanie
+? Gdy w ciągu 7 dni zawierasz z tą samą firmą kolejną umowę, świadectwo wydaje się tylko na wniosek.
+@ kp 97 | w dniu, w którym następuje ustanie stosunku pracy
+@ kp 97 | w ciągu 14 dni od otrzymania świadectwa pracy
+@ kp 99 | niedłuższy jednak niż 6 tygodni
+
+# brak-wyplaty | P | Co zrobić, gdy pracodawca nie wypłaca wynagrodzenia?
+~ szef nie płaci; spóźniona wypłata; zaległa pensja; nie dostałem wypłaty; odejście z powodu braku wypłaty; opóźnienie w wypłacie wynagrodzenia
+= Możesz wezwać pracodawcę do zapłaty z odsetkami, złożyć skargę do PIP i pozew do sądu pracy. Przy ciężkim naruszeniu wolno Ci rozwiązać umowę bez wypowiedzenia i żądać odszkodowania.
+- Pensja płatna raz w miesiącu musi wpłynąć najpóźniej do 10. dnia następnego miesiąca.
+- Niewypłacanie wynagrodzenia w terminie jest wykroczeniem.
+- Pozew pracownika jest wolny od opłaty. Opłata może pojawić się dopiero przy apelacji, od nadwyżki ponad 50 000 zł.
+> Wyślij pisemne wezwanie z terminem, zgłoś sprawę do PIP, a potem złóż pozew.
+! 1 miesiąc na rozwiązanie umowy bez wypowiedzenia od dowiedzenia się o naruszeniu
+! 3 lata na dochodzenie zaległości
+? Czy pojedyncze, krótkie opóźnienie jest „ciężkim” naruszeniem, zależy od kwoty i okoliczności.
+@ kp 85 | w ciągu pierwszych 10 dni następnego miesiąca kalendarzowego
+@ kp 55 | pracodawca dopuścił się ciężkiego naruszenia podstawowych obowiązków wobec pracownika
+@ kp 282 | nie wypłaca w ustalonym terminie wynagrodzenia za pracę
+@ ksc 96 | pracownik wnoszący powództwo
+@ kp 291 | z upływem 3 lat
+@ ksc 35 | przewyższa kwotę 50 000 złotych
+
+# odprawa | P | Kiedy należy mi się odprawa przy zwolnieniu?
+~ odprawa pieniężna zwolnienie z przyczyn pracodawcy; likwidacja stanowiska odprawa; zwolnienia grupowe; ile wynosi odprawa; redukcja etatu
+= Odprawa przysługuje, gdy pracodawca zatrudnia co najmniej 20 pracowników i zwalnia z przyczyn niedotyczących pracownika. Wynosi 1, 2 albo 3 miesięczne wynagrodzenia, zależnie od stażu.
+- 1 pensja przy stażu poniżej 2 lat, 2 pensje od 2 do 8 lat, 3 pensje powyżej 8 lat.
+- Przy zwolnieniu indywidualnym przyczyna po stronie pracodawcy musi być wyłącznym powodem.
+- Odprawa nie może przekroczyć 15-krotności płacy minimalnej, czyli 74 250 zł w 2027 r.
+? W firmie poniżej 20 pracowników odprawa należy się tylko, gdy przewiduje ją umowa lub regulamin.
+@ zgr 8 | trzymiesięcznego wynagrodzenia, jeżeli pracownik był zatrudniony u danego pracodawcy ponad 8 lat
+@ zgr 10 | wyłączny powód uzasadniający wypowiedzenie stosunku pracy
+@ zgr 8 | 15-krotnego minimalnego wynagrodzenia
+
+# kara-porzadkowa | P | Jak odwołać się od nagany albo upomnienia?
+~ dostałem naganę w pracy; kara upomnienia; sprzeciw od kary porządkowej; kara pieniężna od pracodawcy; zatarcie nagany
+= Sprzeciw wnosi się do pracodawcy w ciągu 7 dni od zawiadomienia o karze. Jeśli nie odrzuci go w ciągu 14 dni, sprzeciw uważa się za uwzględniony.
+- Po odrzuceniu masz 14 dni na pozew do sądu pracy o uchylenie kary.
+- Kary nie wolno zastosować po 2 tygodniach od powzięcia wiadomości i po 3 miesiącach od naruszenia ani bez wysłuchania pracownika.
+- Po roku nienagannej pracy karę uważa się za niebyłą.
+! 7 dni na sprzeciw
+! 14 dni na pozew po odrzuceniu sprzeciwu
+@ kp 112 | w ciągu 7 dni od dnia zawiadomienia go o ukaraniu wnieść sprzeciw
+@ kp 109 | po uprzednim wysłuchaniu pracownika
+@ kp 113 | po roku nienagannej pracy
+
+# potracenia | P | Ile komornik lub pracodawca może potrącić z pensji?
+~ zajęcie wynagrodzenia przez komornika; kwota wolna od potrąceń 2027; ile zabierze komornik z wypłaty; komornik alimenty 60 procent; potrącenie z pensji bez zgody
+= Przy zwykłych długach można potrącić do połowy wynagrodzenia, ale musi zostać kwota równa minimalnemu wynagrodzeniu netto. Przy alimentach limit wynosi 3/5 i nie ma kwoty wolnej.
+- Kwotę wolną liczy się od płacy minimalnej 4950 zł brutto w 2027 r., proporcjonalnie do etatu.
+- Inne należności niż wymienione w ustawie pracodawca może potrącić tylko za Twoją pisemną zgodą.
+? Zlecenie, które jest stałym i jedynym źródłem utrzymania, korzysta z podobnej ochrony.
+@ kp 87 | do wysokości trzech piątych wynagrodzenia
+@ kp 87_1 | minimalnego wynagrodzenia za pracę, ustalanego na podstawie odrębnych przepisów
+@ kp 91 | tylko za jego zgodą wyrażoną na piśmie
+
+# przedawnienie-pracownicze | P | Kiedy przedawniają się roszczenia pracownicze?
+~ ile lat na dochodzenie zaległej pensji; przedawnienie nadgodzin; czy po 3 latach mogę żądać od pracodawcy; przedawnienie szkody pracownika
+= Roszczenia ze stosunku pracy przedawniają się z upływem 3 lat od dnia wymagalności.
+- Roszczenia pracodawcy o naprawienie szkody przedawniają się po 1 roku od dowiedzenia się o szkodzie, najpóźniej po 3 latach od jej wyrządzenia.
+- Zasądzone roszczenia przedawniają się po 10 latach.
+- Bieg przerywa m.in. czynność przed sądem oraz uznanie roszczenia.
+! 3 lata od wymagalności
+@ kp 291 | Roszczenia ze stosunku pracy ulegają przedawnieniu z upływem 3 lat
+@ kp 295 | przez uznanie roszczenia
+
+# jawnosc-plac | P | Czy pracodawca musi podać wynagrodzenie w rekrutacji?
+~ widełki płacowe w ogłoszeniu; jawność wynagrodzeń 2026; czy mogą pytać ile zarabiałem; dyrektywa o jawności płac; pytanie o poprzednie zarobki
+= Tak. Kandydat musi dostać informację o wynagrodzeniu lub jego przedziale: w ogłoszeniu, przed rozmową albo najpóźniej przed nawiązaniem stosunku pracy. Pracodawca nie może pytać o obecne ani poprzednie zarobki.
+- Dalsze obowiązki, m.in. raporty o luce płacowej i prawo do informacji o średnich płacach, są nadal projektem (UC127, stan na koniec grudnia 2026 r.).
+- Ogłoszenia o pracę i nazwy stanowisk muszą być neutralne płciowo.
+? Przepis dotyczy zatrudnienia na umowę o pracę, a nie wprost ofert B2B.
+@ kp 18_3ca | Osoba ubiegająca się o zatrudnienie na danym stanowisku otrzymuje od pracodawcy informację o
+@ kp 22_1 | z wyłączeniem informacji o wynagrodzeniu w obecnym stosunku pracy oraz w poprzednich stosunkach pracy
+% Stan prac nad projektem UC127 | https://altoadvisory.pl/baza-wiedzy/jawnosc-wynagrodzen/
+
+# monitoring-pracy | P | Czy pracodawca może monitorować pracownika i jego pocztę?
+~ kamery w pracy; czytanie maili przez szefa; monitoring komputera; gps w samochodzie służbowym; czy szef może mnie podglądać
+= Może, jeśli jest to niezbędne do wskazanych w ustawie celów, a cele, zakres i sposób monitoringu określa regulamin lub obwieszczenie. Pracowników trzeba uprzedzić najpóźniej 2 tygodnie przed uruchomieniem.
+- Kamer nie wolno umieszczać w sanitariatach, szatniach, stołówkach i palarniach, z wąskimi wyjątkami.
+- Nagrania przechowuje się co do zasady do 3 miesięcy.
+- Kontrola poczty nie może naruszać tajemnicy korespondencji ani dóbr osobistych.
+> Poproś o regulamin i klauzulę informacyjną. Przy naruszeniu możesz złożyć skargę do UODO lub zawiadomić PIP.
+@ kp 22_2 | niepóźniej niż 2 tygodnie przed jego uruchomieniem
+@ kp 22_3 | tajemnicy korespondencji

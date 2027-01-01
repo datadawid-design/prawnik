@@ -1,0 +1,127 @@
+# odwolanie | P | Nie zgadzam się z decyzją urzędu. Jak się odwołać?
+~ odwołanie od decyzji administracyjnej; decyzja gminy odwołanie; SKO; termin na odwołanie 14 dni; urząd odmówił; odwołanie od decyzji starosty; skarga do WSA
+= Masz 14 dni od doręczenia decyzji. Odwołanie składasz do organu wyższego stopnia za pośrednictwem urzędu, który wydał decyzję. Nie wymaga szczegółowego uzasadnienia.
+- Wystarczy, że z pisma wynika niezadowolenie z decyzji, chyba że przepis szczególny stawia inne wymogi.
+- Odwołanie złożone w terminie co do zasady wstrzymuje wykonanie decyzji.
+- Od decyzji drugiej instancji przysługuje skarga do sądu administracyjnego w ciągu 30 dni.
+> Sprawdź pouczenie na końcu decyzji, tam są organ i termin. Nadaj list polecony lub e-Doręczenie i zachowaj dowód.
+! 14 dni od doręczenia decyzji
+? Gdy decyzja ma rygor natychmiastowej wykonalności, trzeba ją wykonać mimo odwołania.
+@ kpa 129 | w terminie czternastu dni od dnia doręczenia decyzji stronie
+@ kpa 128 | Odwołanie nie wymaga szczegółowego uzasadnienia
+@ kpa 130 | Wniesienie odwołania w terminie wstrzymuje wykonanie decyzji
+% Prawo o postępowaniu przed sądami administracyjnymi, art. 53 | https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/prawo-o-postepowaniu-przed-sadami-administracyjnymi-16982717/art-53
+
+# bezczynnosc | P | Urząd nie odpowiada. Co mogę zrobić?
+~ ponaglenie; urząd zwleka z decyzją; ile urząd ma czasu na odpowiedź; bezczynność organu; przewlekłość postępowania; brak odpowiedzi z gminy
+= Zwykła sprawa powinna być załatwiona w ciągu miesiąca, a szczególnie skomplikowana w ciągu 2 miesięcy. Po terminie złóż ponaglenie z uzasadnieniem.
+- O opóźnieniu urząd musi Cię zawiadomić, podać przyczynę i nowy termin.
+- Ponaglenie kierujesz do organu wyższego stopnia za pośrednictwem urzędu prowadzącego sprawę.
+- Po ponagleniu możesz skarżyć bezczynność do sądu administracyjnego.
+> Podaj numer sprawy, datę złożenia wniosku i termin, który minął.
+? Ponaglenie złożone przed upływem terminu pozostaje bez rozpoznania. Niektóre sprawy mają własne terminy.
+@ kpa 35 | nie później niż w ciągu miesiąca
+@ kpa 37 | Stronie służy prawo do wniesienia ponaglenia
+@ kpa 36 | O każdym przypadku niezałatwienia sprawy w terminie
+
+# doreczenie | P | Nie odebrałem listu poleconego z urzędu. Co teraz?
+~ awizo; fikcja doręczenia; nieodebrany list z urzędu; kiedy list jest doręczony; list odebrał sąsiad; stary adres doręczenie; nie odebrałem awizo
+= Po 14 dniach od złożenia pisma na poczcie lub w urzędzie gminy uznaje się je za doręczone. Od następnego dnia biegną terminy, np. na odwołanie.
+- Zawiadomienie zostawia się dwukrotnie.
+- List może odebrać dorosły domownik, a w sprawach administracyjnych także sąsiad lub dozorca, jeśli zobowiąże się go oddać.
+- Gdy bez winy nie mogłeś zareagować, złóż prośbę o przywrócenie terminu w ciągu 7 dni od ustania przeszkody i od razu dokonaj spóźnionej czynności.
+> Ustal w urzędzie datę doręczenia i adres. Zły adres to często najsilniejszy argument.
+! 7 dni od ustania przeszkody na wniosek o przywrócenie terminu
+? W sądzie cywilnym i w e-Doręczeniach zasady są podobne, ale nie identyczne.
+@ kpa 44 | przez okres 14 dni w swojej placówce pocztowej
+@ kpa 44 | Doręczenie uważa się za dokonane z upływem ostatniego dnia okresu
+@ kpa 43 | dorosłemu domownikowi, sąsiadowi lub dozorcy domu
+@ kpa 58 | w ciągu siedmiu dni od dnia ustania przyczyny uchybienia terminu
+
+# wznowienie | O | Termin na odwołanie minął. Czy decyzję można jeszcze zmienić?
+~ wznowienie postępowania; stwierdzenie nieważności decyzji; decyzja ostateczna zmiana; nowe dowody w sprawie urzędowej; uchylenie ostatecznej decyzji
+= Tylko w trybach nadzwyczajnych: wznowienie, np. gdy bez winy nie brałeś udziału w sprawie lub wyszły na jaw nowe dowody, albo stwierdzenie nieważności przy rażącym naruszeniu prawa.
+- Na wniosek o wznowienie masz miesiąc od dowiedzenia się o przyczynie.
+- Urząd może też zmienić decyzję ostateczną za Twoją zgodą, gdy przemawia za tym interes społeczny lub Twój słuszny interes.
+! 1 miesiąc od dowiedzenia się o podstawie wznowienia
+? To wyjątki. Zwykły błąd urzędu może nie wystarczyć.
+@ kpa 145 | strona bez własnej winy nie brała udziału w postępowaniu
+@ kpa 148 | w terminie jednego miesiąca
+@ kpa 156 | z rażącym naruszeniem prawa
+@ kpa 155 | za zgodą strony
+
+# kara-administracyjna | O | Dostałem karę administracyjną. Czy można jej uniknąć?
+~ kara pieniężna z urzędu; odstąpienie od nałożenia kary; umorzenie kary administracyjnej; raty kary; przedawnienie kary administracyjnej
+= Urząd odstępuje od kary i poprzestaje na pouczeniu m.in. wtedy, gdy waga naruszenia jest znikoma, a Ty przestałeś naruszać prawo. Możesz też prosić o raty, odroczenie lub umorzenie.
+- Kary nie można nałożyć po 5 latach od naruszenia, chyba że przepis szczególny stanowi inaczej.
+- Przy wymiarze kary liczą się m.in. waga, okoliczności i wcześniejsze naruszenia.
+> W odwołaniu opisz naprawienie skutków i dołącz dowody sytuacji finansowej.
+! 14 dni na odwołanie od decyzji o karze
+? Wiele ustaw, np. o ruchu drogowym lub podatkach, ma własne zasady i te ogólne mogą nie działać.
+@ kpa 189f | waga naruszenia prawa jest znikoma, a strona zaprzestała naruszania prawa
+@ kpa 189g | jeżeli upłynęło pięć lat od dnia naruszenia prawa
+@ kpa 189k | udzielić ulg w wykonaniu administracyjnej kary pieniężnej
+@ kpa 129 | w terminie czternastu dni
+
+# podatek-zaleglosc | P | Mam zaległość w urzędzie skarbowym. Jakie są możliwości?
+~ raty podatku; umorzenie podatku; przedawnienie podatku; korekta deklaracji; odwołanie od decyzji skarbówki; nadpłata podatku; dług w skarbówce
+= Możesz wnioskować o odroczenie, raty lub umorzenie, gdy przemawia za tym Twój ważny interes lub interes publiczny. Podatek przedawnia się po 5 latach od końca roku, w którym minął termin płatności.
+- Deklarację możesz skorygować, jeśli przepisy nie stanowią inaczej.
+- Od decyzji urzędu skarbowego odwołasz się w ciągu 14 dni.
+- Bieg przedawnienia bywa zawieszany lub przerywany, np. przez egzekucję.
+> Złóż wniosek z opisem sytuacji i dokumentami, zanim ruszy egzekucja.
+! 14 dni na odwołanie od decyzji
+? Raty to co do zasady opłata prolongacyjna, a dla firm pomoc może być pomocą publiczną.
+@ op 67a | w przypadkach uzasadnionych ważnym interesem podatnika lub interesem publicznym
+@ op 70 | z upływem 5 lat, licząc od końca roku kalendarzowego
+@ op 223 | w terminie 14 dni
+@ op 81 | skorygować uprzednio złożoną deklarację
+
+# zus-decyzja | P | Jak odwołać się od decyzji ZUS?
+~ odwołanie od decyzji zus; zus odmówił zasiłku; zus odmówił renty; raty w zus; przedawnienie składek zus; sprzeciw lekarz orzecznik; umorzenie składek
+= Odwołanie wnosisz do sądu w ciągu miesiąca od doręczenia decyzji, ale składasz je w ZUS, który ją wydał. Nie płacisz opłaty od odwołania.
+- Gdy ZUS nie wyda decyzji w 2 miesiące od wniosku o świadczenie, też możesz iść do sądu.
+- Składki przedawniają się po 5 latach od wymagalności, z wyjątkami.
+- O raty lub odroczenie składek możesz wnioskować bez sporu z ZUS.
+> W odwołaniu wskaż numer decyzji, czego się domagasz i dowody, np. dokumentację medyczną.
+! 1 miesiąc od doręczenia decyzji
+? Przy orzeczeniu o niezdolności do pracy najpierw trzeba skorzystać ze sprzeciwu lub innej drogi z pouczenia, bo inaczej sąd może odrzucić odwołanie. Zasady orzecznictwa ZUS zmieniają się od 2027 r.
+@ kpc 477_9 | w terminie miesiąca od dnia doręczenia decyzji lub orzeczenia
+@ sus 83 | Od decyzji Zakładu przysługuje odwołanie do właściwego sądu
+@ sus 24 | ulegają przedawnieniu po upływie 5 lat
+@ ksc 96 | odwołanie do sądu pracy i ubezpieczeń społecznych
+
+# rodo | U | Ktoś bezprawnie używa moich danych. Jakie mam prawa?
+~ skarga do uodo; wyciek danych osobowych; usunięcie danych; prawo do bycia zapomnianym; firma nie chce usunąć moich danych; marketing bez zgody; odszkodowanie rodo
+= Możesz żądać od administratora dostępu do danych, sprostowania, usunięcia lub zaprzestania marketingu. Ma na odpowiedź miesiąc. Skargę składasz do Prezesa UODO, a odszkodowania dochodzisz w sądzie.
+- Termin na odpowiedź można przedłużyć o 2 miesiące, ale trzeba Cię o tym powiadomić w pierwszym miesiącu.
+- Prawo do usunięcia nie działa, gdy dane są potrzebne np. do obowiązku prawnego lub obrony roszczeń.
+> Wyślij żądanie e-mailem i zachowaj kopię. Przy wycieku zastrzeż PESEL i zmień hasła.
+! 1 miesiąc na odpowiedź administratora
+@ uodo 60 | jest prowadzone przez Prezesa Urzędu
+@ uodo 92 | do roszczeń z tytułu naruszenia przepisów o ochronie danych osobowych
+% RODO, art. 12–21, 77 i 82 (EUR-Lex) | https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32016R0679
+
+# wspolnota | P | Jak zaskarżyć uchwałę wspólnoty mieszkaniowej?
+~ uchwała wspólnoty; wspólnota mieszkaniowa podwyżka; nie zgadzam się z uchwałą; zarząd wspólnoty nadużycia; termin na zaskarżenie uchwały; fundusz remontowy wspólnota
+= Masz 6 tygodni na pozew przeciwko wspólnocie: od podjęcia uchwały na zebraniu albo od powiadomienia o treści uchwały zebranej indywidualnie.
+- Podstawą jest niezgodność z prawem lub umową właścicieli, naruszenie zasad prawidłowego zarządzania albo Twojego interesu.
+- Uchwała działa mimo pozwu, chyba że sąd wstrzyma jej wykonanie.
+> Dołącz wniosek o wstrzymanie wykonania i dowód daty powiadomienia o uchwale.
+! 6 tygodni od podjęcia uchwały lub powiadomienia
+? Dotyczy wspólnoty, a nie spółdzielni. Od 2028 r. część zasad dotyczących wspólnot się zmieni.
+@ wl 25 | w terminie 6 tygodni od dnia podjęcia uchwały
+@ wl 25 | podlega wykonaniu, chyba że sąd wstrzyma jej wykonanie
+@ wl 14 | wydatki na remonty i bieżącą konserwację
+
+# darmowa-pomoc | P | Gdzie dostanę bezpłatną pomoc prawną?
+~ darmowy prawnik; nieodpłatna pomoc prawna; nie stać mnie na adwokata; porada prawna za darmo; adwokat z urzędu; punkt pomocy prawnej; pomoc prawna dla jdg
+= W punkcie nieodpłatnej pomocy prawnej w swoim powiecie. Wystarczy oświadczenie, że nie stać Cię na płatną pomoc. Skorzysta też jednoosobowa firma, która przez ostatni rok nikogo nie zatrudniała.
+- Prawnik wyjaśni sytuację, wskaże rozwiązanie i przygotuje pismo, ale nie pismo procesowe w toczącej się sprawie sądowej.
+- W trwającej sprawie sądowej możesz wnioskować o adwokata lub radcę prawnego z urzędu.
+> Zapisz się przez zapisy-np.ms.gov.pl lub telefonicznie w starostwie albo urzędzie miasta.
+@ npp 4 | nie jest w stanie ponieść kosztów odpłatnej pomocy prawnej
+@ npp 3 | sporządzenie projektu pisma
+@ kpc 117 | ustanowienia adwokata lub radcy prawnego
+% Zapisy na nieodpłatną pomoc prawną | https://zapisy-np.ms.gov.pl/
+

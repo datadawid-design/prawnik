@@ -1,0 +1,120 @@
+# dlugi-spadkowe | P | Jak nie odziedziczyć długów?
+~ odrzucenie spadku; spadek z długami; długi po ojcu; ile mam czasu na odrzucenie spadku; przyjęcie z dobrodziejstwem inwentarza; odziedziczyłem kredyt; odrzucenie spadku w imieniu dziecka
+= Masz 6 miesięcy od dowiedzenia się o powołaniu do spadku na jego odrzucenie u notariusza lub w sądzie. Jeśli nic nie zrobisz, przyjmujesz spadek z dobrodziejstwem inwentarza, czyli odpowiadasz do wartości odziedziczonego majątku.
+- Po odrzuceniu udział przechodzi na Twoje dzieci, więc trzeba odrzucić także w ich imieniu.
+- Zgoda sądu nie jest potrzebna, gdy rodzic wcześniej sam odrzucił spadek, a oboje rodzice z władzą rodzicielską działają zgodnie.
+- Do zachowania terminu wystarcza złożenie wniosku do sądu.
+> Zapisz datę, kiedy dowiedziałeś się o śmierci lub o odrzuceniu przez bliższych krewnych. Od niej liczy się termin.
+! 6 miesięcy od dowiedzenia się o tytule powołania
+? Ochrona odpada, gdy spadkobierca podstępnie pominął majątek lub długi w wykazie inwentarza.
+@ kc 1015 | w ciągu sześciu miesięcy od dnia, w którym spadkobierca dowiedział się o tytule swego powołania
+@ kc 1031 | tylko do wartości ustalonego w wykazie inwentarza
+@ kc 1020 | tak jakby nie dożył otwarcia spadku
+@ kro 101 | wskutek uprzedniego odrzucenia spadku przez rodzica
+
+# dziedziczenie-ustawowe | P | Kto dziedziczy, gdy nie ma testamentu?
+~ dziedziczenie ustawowe; ile dziedziczy żona; spadek po bezdzietnym małżeństwie; czy rodzeństwo dziedziczy; konkubina spadek; spadek po ojcu podział
+= Najpierw małżonek i dzieci po równo, przy czym małżonek dostaje co najmniej 1/4. Gdy nie ma dzieci ani wnuków, dziedziczą małżonek i rodzice, a w miejsce zmarłego rodzica rodzeństwo.
+- Małżonek dziedziczący z rodzicami lub rodzeństwem dostaje połowę.
+- Partner bez ślubu nie dziedziczy z ustawy. Potrzebny jest testament.
+- Do spadku nie wchodzi połowa majątku wspólnego, która należy do żyjącego małżonka.
+@ kc 931 | nie może być mniejsza niż jedna czwarta całości spadku
+@ kc 932 | W braku zstępnych spadkodawcy powołani są do spadku z ustawy jego małżonek i rodzice
+@ kc 933 | wynosi połowę spadku
+
+# testament | P | Jak napisać ważny testament?
+~ testament własnoręczny; testament na komputerze ważny; testament u notariusza; wspólny testament małżonków; testament ustny; jak zapisać mieszkanie jednemu dziecku
+= Napisz go w całości odręcznie, podpisz i wpisz datę. Wydruk z podpisem nie jest testamentem własnoręcznym. Małżonkowie nie mogą zrobić jednego wspólnego testamentu.
+- Testament notarialny trudniej podważyć i pozwala na zapis windykacyjny, czyli przekazanie konkretnej rzeczy konkretnej osobie.
+- Testament ustny jest wyjątkiem: obawa rychłej śmierci lub szczególne okoliczności i co najmniej trzech świadków.
+- Nieważny jest testament sporządzony bez świadomości, pod wpływem istotnego błędu lub groźby.
+> Przechowuj go tam, gdzie zostanie znaleziony, albo zarejestruj u notariusza.
+? Testament nie pozbawia najbliższych prawa do zachowku.
+@ kc 949 | napisze go w całości pismem ręcznym, podpisze i opatrzy datą
+@ kc 942 | Testament może zawierać rozrządzenia tylko jednego spadkodawcy
+@ kc 952 | co najmniej trzech świadków
+@ kc 945 | Testament jest nieważny
+
+# zachowek | P | Komu należy się zachowek i ile wynosi?
+~ pominięty w testamencie; zachowek po ojcu; ile wynosi zachowek; darowizna a zachowek; termin na zachowek; rodzice przepisali dom na brata
+= Dzieciom i dalszym zstępnym, małżonkowi i rodzicom, jeśli dziedziczyliby z ustawy. To połowa wartości udziału ustawowego, a 2/3 dla małoletnich zstępnych i trwale niezdolnych do pracy.
+- Do spadku dolicza się darowizny. Te dla osób spoza kręgu spadkobierców i uprawnionych do zachowku pomija się, gdy minęło ponad 10 lat.
+- Zobowiązany może żądać rat, odroczenia lub wyjątkowo obniżenia zachowku.
+> Wezwij spadkobiercę lub obdarowanego do zapłaty i zbierz akty darowizn oraz wyceny.
+! 5 lat od ogłoszenia testamentu, a przy roszczeniu wobec obdarowanego 5 lat od otwarcia spadku
+? Nie przysługuje skutecznie wydziedziczonemu ani temu, kto spadek odrzucił.
+@ kc 991 | połowa wartości tego udziału
+@ kc 994 | przed więcej niż dziesięciu laty
+@ kc 1007 | z upływem lat pięciu od ogłoszenia testamentu
+@ kc 997_1 | rozłożenia go na raty
+
+# wydziedziczenie | O | Jak skutecznie wydziedziczyć dziecko?
+~ pozbawienie zachowku; wydziedziczenie syna; brak kontaktu z dzieckiem; powody wydziedziczenia; czy wnuki dziedziczą po wydziedziczeniu
+= Tylko w testamencie i tylko z przyczyny wskazanej w ustawie: uporczywego łamania zasad współżycia społecznego, określonego umyślnego przestępstwa lub rażącej obrazy czci albo uporczywego niedopełniania obowiązków rodzinnych.
+- Przyczyna musi wynikać z treści testamentu i być prawdziwa. Można ją podważyć w sądzie.
+- Dzieci wydziedziczonego mają prawo do zachowku.
+- Przebaczenie wyklucza wydziedziczenie.
+> Opisz konkretne zdarzenia z datami i zachowaj dowody. Bezpieczniej zrobić to u notariusza.
+? Sam brak kontaktu często nie wystarcza, zwłaszcza gdy przyczyny leżą po obu stronach.
+@ kc 1008 | Spadkodawca może w testamencie pozbawić zstępnych, małżonka i rodziców zachowku
+@ kc 1009 | powinna wynikać z treści testamentu
+@ kc 1010 | jeżeli mu przebaczył
+@ kc 1011 | Zstępni wydziedziczonego zstępnego są uprawnieni do zachowku
+
+# nabycie-spadku | P | Jak formalnie potwierdzić nabycie spadku?
+~ sprawa spadkowa; stwierdzenie nabycia spadku; akt poświadczenia dziedziczenia; notariusz czy sąd spadek; ile kosztuje sprawa spadkowa; gdzie złożyć wniosek o spadek
+= U notariusza, gdy wszyscy zainteresowani stawią się i są zgodni, albo w sądzie ostatniego miejsca zwykłego pobytu zmarłego. W sądzie opłata wynosi 100 zł od wniosku.
+- Bez potwierdzenia trudno sprzedać mieszkanie lub wypłacić pieniądze z banku.
+- Przed upływem 6 miesięcy od śmierci potrzebne są oświadczenia wszystkich znanych spadkobierców.
+> Przygotuj akt zgonu, akty stanu cywilnego spadkobierców i testament, jeśli istnieje.
+@ kc 1025 | sporządza akt poświadczenia dziedziczenia
+@ kc 1026 | nie może nastąpić przed upływem sześciu miesięcy od otwarcia spadku
+@ kpc 628 | sąd ostatniego miejsca zwykłego pobytu spadkodawcy
+@ ksc 49 | Opłatę stałą w kwocie 100 złotych
+
+# dzial-spadku | P | Jak podzielić spadek między rodzeństwo?
+~ dział spadku; współwłasność mieszkania po rodzicach; brat nie chce sprzedać mieszkania; spłata rodzeństwa; zniesienie współwłasności po spadku; darowizny a dział spadku
+= Umową wszystkich spadkobierców, przy nieruchomości u notariusza, albo w sądzie na wniosek jednego z nich. Opłata w sądzie to 500 zł, a przy zgodnym projekcie 300 zł.
+- Gdy trzeba też znieść współwłasność, opłata wynosi 1000 zł, a przy zgodnym projekcie 600 zł.
+- Przy dziedziczeniu z ustawy dzieciom i małżonkowi zalicza się wcześniejsze darowizny, chyba że darczyńca postanowił inaczej.
+- Do działu za długi spadkowe odpowiadacie solidarnie, a potem według udziałów.
+> Ustalcie listę składników, wartości, kto co przejmuje i jakie są spłaty.
+@ kc 1037 | na mocy umowy między wszystkimi spadkobiercami
+@ ksc 51 | Opłatę stałą w kwocie 500 złotych
+@ kc 1039 | zaliczenia na schedę spadkową
+@ kc 1034 | solidarną odpowiedzialność za długi spadkowe
+
+# podatek-spadek | P | Czy od spadku lub darowizny w rodzinie płaci się podatek?
+~ SD-Z2; darowizna od rodziców podatek; zgłoszenie darowizny termin; spadek podatek; kwota wolna darowizna 2027; darowizna gotówką; podatek od spadku po ojcu
+= Najbliższa rodzina nie płaci, jeśli zgłosi nabycie w ciągu 6 miesięcy (formularz SD-Z2). Dotyczy to małżonka, zstępnych, wstępnych, pasierba, rodzeństwa, ojczyma i macochy.
+- Podatek nie dotyczy nabycia do 36 120 zł od jednej osoby w I grupie, liczonego łącznie z ostatnich 5 lat.
+- Darowiznę pieniędzy ponad tę kwotę trzeba udokumentować przelewem lub przekazem. Gotówka do ręki oznacza ryzyko utraty zwolnienia.
+! 6 miesięcy od darowizny, a przy spadku od uprawomocnienia się postanowienia sądu
+? Zięć, synowa i teściowie są w I grupie, ale nie korzystają z pełnego zwolnienia. Przy umowie u notariusza zgłoszenie zwykle nie jest potrzebne.
+@ psd 4a | w terminie 6 miesięcy od dnia powstania obowiązku podatkowego
+@ psd 4a | dowodem przekazania na rachunek płatniczy nabywcy
+@ psd 9 | 36 120 zł
+
+# odwolanie-darowizny | O | Czy mogę odwołać darowiznę?
+~ cofnięcie darowizny; rażąca niewdzięczność; syn mnie źle traktuje po darowiźnie; zwrot darowanego mieszkania; darowizna dla synowej po rozwodzie
+= Tak, także wykonaną, gdy obdarowany dopuścił się rażącej niewdzięczności. Masz na to rok od dowiedzenia się o niej.
+- Chodzi o poważne zachowania, np. przemoc lub porzucenie w chorobie, a nie zwykłe konflikty.
+- Przebaczenie wyklucza odwołanie.
+- Odwołanie składasz na piśmie. Gdy obdarowany nie odda nieruchomości, potrzebny jest pozew.
+! 1 rok od dowiedzenia się o niewdzięczności
+? To, czy niewdzięczność była rażąca, ocenia sąd na tle całej relacji.
+@ kc 898 | rażącej niewdzięczności
+@ kc 899 | po upływie roku od dnia, w którym uprawniony do odwołania dowiedział się o niewdzięczności
+@ kc 900 | przez oświadczenie złożone obdarowanemu na piśmie
+
+# dozywocie | O | Darowizna czy dożywocie: co wybrać?
+~ przepisanie mieszkania za opiekę; umowa dożywocia a zachowek; przepisać dom na dziecko; służebność mieszkania; umowa o dożywocie
+= Dożywocie daje w zamian za nieruchomość utrzymanie i opiekę do śmierci. Nie jest darowizną, więc co do zasady nie dolicza się go do zachowku. Darowizna jest prostsza, ale przy zachowku się liczy.
+- Przy dożywociu nabywca ma obowiązek m.in. zapewnić wyżywienie, mieszkanie i opiekę w chorobie, chyba że umowa stanowi inaczej.
+- Gdy relacje się psują, sąd może zamienić te świadczenia na rentę, a wyjątkowo rozwiązać umowę.
+- Obie umowy dotyczące nieruchomości wymagają aktu notarialnego.
+? Sąd może badać, czy umowa nie była pozorna, np. gdy opieki w ogóle nie planowano. Podatki w obu wariantach są różne, zapytaj o nie notariusza.
+@ kc 908 | zapewnić zbywcy dożywotnie utrzymanie
+@ kc 913 | na dożywotnią rentę
+@ kc 993 | dolicza się do spadku
+@ kc 158 | w formie aktu notarialnego

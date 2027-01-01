@@ -1,0 +1,156 @@
+# ksef | U | Kto musi wystawiać faktury w KSeF i co grozi za błędy?
+~ ksef od 2027; ksef jdg; faktura poza ksef; kary ksef; numer ksef w przelewie; ksef mała firma 10000; czy muszę mieć ksef; e-faktury obowiązek
+= Od 1 stycznia 2027 r. wszyscy przedsiębiorcy, także ci ze sprzedażą do 10 000 zł miesięcznie i zwolnieni z VAT. Kary pieniężne za błędy w KSeF odroczono do końca 2027 r.
+- Przy płatności za fakturę z KSeF czynny podatnik VAT podaje jej numer KSeF lub identyfikator zbiorczy.
+- Paragon z NIP do 450 zł nie zastępuje już faktury.
+- Odroczenie kar nie zwalnia z samego obowiązku. Urzędy będą sprawdzać rzetelność rozliczeń.
+> Nadaj uprawnienia księgowości, wystaw fakturę próbną w bezpłatnym narzędziu i sprawdź, czy bank pozwala wpisać numer KSeF. Infolinia KAS: 22 330 03 30.
+? Są wyjątki, np. faktury konsumenckie i sytuacje awaryjne. Sprawdź je w oficjalnym serwisie KSeF.
+% Ministerstwo Finansów: ostatni etap KSeF | https://podatki.gov.pl/aktualnosci/ostatni-etap-wdrozenia-ksef-zmiany-od-1-stycznia-2027-r
+% Rzeczpospolita: podpis ustawy o odroczeniu kar | https://pro.rp.pl/krajowy-system-e-faktur-ksef/art45649521-prezydent-podpisal-ustawe-kary-za-bledy-w-ksef-odroczone-do-konca-2027-roku
+% KSeF: kto wystawia faktury | https://ksef.podatki.gov.pl/ksef-news/zasady-obowiazywania-ksef-i-przepisy-prawne/
+
+# termin-platnosci | P | Kontrahent nie płaci faktury. Co mi przysługuje?
+~ odsetki handlowe; rekompensata 40 euro; termin płatności 60 dni; firma nie płaci za fakturę; opóźnienie w płatności b2b; klient zalega z fakturą; 90 dni termin płatności
+= Odsetki w transakcjach handlowych należą się bez wezwania, a do tego ryczałt 40, 70 lub 100 euro za koszty odzyskiwania. W pierwszym półroczu 2027 r. odsetki wynoszą 13,75% rocznie.
+- Termin płatności nie powinien przekraczać 60 dni. Dłuższy jest możliwy tylko przy wyraźnym ustaleniu, które nie jest rażąco nieuczciwe.
+- Gdy duża firma płaci mikro-, małej lub średniej, limit 60 dni jest bezwzględny.
+- Ryczałt: 40 euro do 5000 zł, 70 euro powyżej 5000 zł i poniżej 50 000 zł, 100 euro od 50 000 zł.
+> Wyślij wezwanie z notą odsetkową i ryczałtem. Kwotę policzysz w zakładce Narzędzia.
+! Roszczenia ze sprzedaży i usług przedawniają się często po 2 latach, a pozostałe z działalności po 3
+? Warunkiem jest spełnienie Twojego świadczenia i brak zapłaty w terminie.
+@ tzt 7 | wierzycielowi, bez wezwania, przysługują odsetki ustawowe za opóźnienie w transakcjach handlowych
+@ tzt 7 | dłużnikiem zobowiązanym do zapłaty za towary lub usługi jest duży przedsiębiorca
+@ tzt 10 | 40 euro – gdy wartość świadczenia pieniężnego nie przekracza 5000 złotych
+@ kc 118 | prowadzeniem działalności gospodarczej – trzy lata
+@ kc 751 | Z upływem lat dwóch przedawniają się
+% M.P. 2026 poz. 1231: odsetki handlowe I półrocze 2027 | https://monitorpolski.gov.pl/M2026000123101.pdf
+
+# zakaz-b2b | S | Czy zakaz konkurencji w umowie B2B bez wynagrodzenia jest ważny?
+~ zakaz konkurencji b2b; kara umowna za konkurencję; zakaz konkurencji po zakończeniu kontraktu; zakaz pracy dla klienta pośrednika; non compete kontrakt; agencja IT zakaz współpracy z klientem; 100000 kary za zakaz konkurencji
+= Zwykle jest ważny, bo Kodeks pracy i obowiązek odszkodowania nie mają tu zastosowania. Można go jednak podważać, gdy rażąco narusza równowagę stron: jest zbyt szeroki, zbyt długi albo bez żadnej rekompensaty.
+- Granicą jest swoboda umów: treść nie może sprzeciwiać się ustawie, naturze stosunku ani zasadom współżycia społecznego.
+- Karę umowną można obniżyć, gdy jest rażąco wygórowana.
+- Gdy umowa B2B w praktyce jest etatem, można bronić się przepisami prawa pracy.
+> Przed podpisaniem zawęź zakaz: lista klientów, czas, teren, kwota kary i wynagrodzenie za okres zakazu. Po podpisaniu negocjuj pisemne zwolnienie dla konkretnego projektu.
+? Orzecznictwo nie jest jednolite. Liczą się zakres, czas, pozycja stron i to, czy dostajesz coś w zamian.
+@ kc 353_1 | nie sprzeciwiały się właściwości (naturze) stosunku, ustawie ani zasadom współżycia społecznego
+@ kc 58 | sprzeczna z zasadami współżycia społecznego
+@ kc 484 | gdy kara umowna jest rażąco wygórowana
+@ kp 101_2 | Odszkodowanie, o którym mowa w § 1, nie może być niższe od 25 % wynagrodzenia
+
+# b2b-wypowiedzenie | P | Jak zakończyć umowę B2B o świadczenie usług?
+~ wypowiedzenie kontraktu b2b; okres wypowiedzenia b2b; zerwanie umowy zlecenia; rozwiązanie współpracy z klientem; klient wypowiedział umowę bez powodu; umowa b2b bez okresu wypowiedzenia
+= Najpierw stosuj zapis umowy. Gdy umowa milczy, do usług stosuje się przepisy o zleceniu i każda strona może ją wypowiedzieć w każdym czasie.
+- Kto wypowiada odpłatną umowę bez ważnego powodu, odpowiada za szkodę drugiej strony.
+- Zleceniodawca płaci za wykonaną część i zwraca poniesione wydatki.
+- Prawa do wypowiedzenia z ważnych powodów nie można wyłączyć z góry.
+> Wyślij wypowiedzenie w formie z umowy. Ustal datę końcową, rozliczenie i zwrot sprzętu lub danych.
+? Umowa o dzieło ma inne zasady: zamawiający może odstąpić przed ukończeniem, ale płaci umówione wynagrodzenie po odliczeniu oszczędności wykonawcy.
+@ kc 750 | stosuje się odpowiednio przepisy o zleceniu
+@ kc 746 | Dający zlecenie może je wypowiedzieć w każdym czasie
+@ kc 746 | nie można zrzec się z góry uprawnienia do wypowiedzenia zlecenia z ważnych powodów
+@ kc 644 | płacąc umówione wynagrodzenie
+
+# zarzad-odpowiedzialnosc | P | Czy członek zarządu odpowiada za długi spółki z o.o.?
+~ art 299 ksh; prezes zarządu odpowiedzialność; długi spółki zoo; majątek prywatny zarządu; zaległości podatkowe spółki; wspólnik odpowiedzialność za długi; kiedy złożyć wniosek o upadłość
+= Tak. Gdy egzekucja z majątku spółki jest bezskuteczna, członkowie zarządu odpowiadają solidarnie własnym majątkiem. Wspólnicy za zobowiązania spółki nie odpowiadają.
+- Uwolnisz się, wykazując m.in. wniosek o upadłość złożony we właściwym czasie, brak winy albo brak szkody wierzyciela.
+- Wniosek o upadłość trzeba złożyć w 30 dni od powstania niewypłacalności.
+- Podobna odpowiedzialność dotyczy zaległości podatkowych, a na podstawie odesłania także składek.
+> Monitoruj płynność. Opóźnienie w płatnościach ponad 3 miesiące rodzi domniemanie niewypłacalności.
+! 30 dni od powstania niewypłacalności na wniosek o upadłość
+? Liczy się, kto był w zarządzie, gdy zobowiązanie istniało, i kiedy faktycznie powstała niewypłacalność.
+@ ksh 299 | członkowie zarządu odpowiadają solidarnie za jej zobowiązania
+@ ksh 151 | Wspólnicy nie odpowiadają za zobowiązania spółki
+@ pu 21 | w terminie trzydziestu dni od dnia, w którym wystąpiła podstawa do ogłoszenia upadłości
+@ op 116 | całym swoim majątkiem członkowie jej zarządu
+@ pu 11 | przekracza trzy miesiące
+
+# forma-dzialalnosci | O | JDG czy spółka z o.o.: co wybrać?
+~ jednoosobowa działalność czy spółka; założenie spółki zoo; ile kosztuje spółka zoo; spółka cywilna odpowiedzialność; przekształcenie jdg w spółkę; kapitał zakładowy 5000
+= JDG jest tańsza i prostsza, ale odpowiadasz całym majątkiem. Spółka z o.o. oddziela majątek wspólników, wymaga jednak kapitału od 5000 zł, pełnej księgowości i większej dyscypliny.
+- W spółce cywilnej wspólnicy odpowiadają solidarnie za jej zobowiązania.
+- Ochrona w spółce z o.o. nie obejmuje członka zarządu, gdy spółka staje się niewypłacalna, a on nie reaguje.
+- Spółkę można założyć online z wzorca umowy.
+> Porównaj ryzyko kontraktów, koszty księgowości oraz podatki i składki przy Twoim dochodzie.
+? Wybór podatkowy zależy od liczb. Serwis go nie przesądza, bo wymaga wyliczenia.
+@ ksh 154 | co najmniej 5000 złotych
+@ kc 864 | wspólnicy odpowiedzialni są solidarnie
+@ ksh 157_1 | przy wykorzystaniu wzorca umowy
+@ ksh 299 | Jeżeli egzekucja przeciwko spółce okaże się bezskuteczna
+
+# start-zus | P | Jakie ulgi w ZUS ma nowa firma?
+~ ulga na start; mały zus 2027; preferencyjne składki; ile zus dla nowej firmy; składki zus 2027; działalność nierejestrowana limit 2027; zus dla byłego pracodawcy
+= Przez pierwsze 6 miesięcy nie płacisz składek społecznych (ulga na start). Przez kolejne 24 miesiące podstawą może być 30% minimalnego wynagrodzenia, czyli 1485 zł w 2027 r.
+- Obie ulgi odpadają, gdy pracujesz dla byłego pracodawcy w zakresie obowiązków z bieżącego lub poprzedniego roku.
+- Składkę zdrowotną płacisz niezależnie od ulgi.
+- Działalność nierejestrowana jest możliwa, gdy przychód w kwartale nie przekracza 225% minimalnego wynagrodzenia, czyli 11 137,50 zł w 2027 r.
+- Później przy przychodzie do 120 000 zł rocznie możliwy jest mały ZUS plus.
+> Ustal kod tytułu ubezpieczenia w zgłoszeniu do ZUS w ciągu 7 dni od startu.
+? Bez składek społecznych nie masz prawa do zasiłku chorobowego i macierzyńskiego z działalności. Pełne składki w 2027 r. to 2052,15 zł miesięcznie bez zdrowotnej.
+@ pp 18 | przez okres 6 miesięcy od dnia podjęcia działalności gospodarczej
+@ sus 18a | nieniższa jednak niż 30 % kwoty minimalnego wynagrodzenia
+@ pp 5 | nie przekracza w żadnym kwartale 225 % kwoty minimalnego wynagrodzenia
+@ sus 18c | nie przekroczył kwoty 120 000 złotych
+% Bankier.pl: składki i zmiany dla firm 2027 | https://www.bankier.pl/smart/zmiany-dla-przedsiebiorcow-od-1-stycznia-2027-zus-ksef-i-placa-minimalna
+
+# zawieszenie | P | Jak zawiesić działalność gospodarczą?
+~ zawieszenie jdg; przerwa w działalności; zawieszenie firmy a zus; czy mogę wystawić fakturę po zawieszeniu; zawieszenie a pracownik; na jak długo zawiesić firmę
+= Przedsiębiorca bez pracowników zawiesza działalność w CEIDG na co najmniej 30 dni, także bezterminowo. Spółka z KRS może to zrobić na 30 dni do 24 miesięcy.
+- W tym czasie nie wolno prowadzić działalności ani osiągać z niej bieżących przychodów.
+- Możesz m.in. przyjmować należności powstałe wcześniej i zbywać własne środki trwałe.
+> Złóż wniosek w CEIDG. Sprawdź najem, leasing i abonamenty, bo te umowy biegną dalej.
+? Zatrudnianie osób na urlopach związanych z rodzicielstwem nie zawsze blokuje zawieszenie.
+@ pp 22 | Przedsiębiorca niezatrudniający pracowników może zawiesić wykonywanie działalności gospodarczej
+@ pp 23 | niekrótszy jednak niż 30 dni
+@ pp 25 | nie może wykonywać działalności gospodarczej i osiągać bieżących przychodów
+
+# kontrola-firmy | P | Jakie mam prawa podczas kontroli w firmie?
+~ kontrola skarbowa jdg; kontrola zus; ile trwa kontrola; zawiadomienie o kontroli; sprzeciw wobec kontroli; kontrola bez zapowiedzi
+= Organ co do zasady zawiadamia o kontroli i zaczyna ją nie wcześniej niż po 7 dniach. U mikroprzedsiębiorcy kontrole jednego organu nie mogą trwać łącznie dłużej niż 6 dni roboczych w roku, z wyjątkami.
+- Limity: mały przedsiębiorca 18 dni, średni 24, pozostali 48.
+- Gdy organ łamie te zasady, możesz wnieść sprzeciw w ciągu 3 dni roboczych od wszczęcia kontroli lub wystąpienia przesłanki.
+- Organ nie powinien kontrolować drugi raz tego samego przedmiotu, poza wyjątkami.
+> Sprawdź upoważnienie i zakres kontroli, prowadź książkę kontroli, a uwagi zgłaszaj do protokołu.
+! 3 dni robocze na sprzeciw
+? Przepisy przewidują liczne wyjątki, m.in. przy podejrzeniu przestępstwa i w kontroli podatkowej.
+@ pp 48 | niewcześniej niż po upływie 7 dni
+@ pp 55 | mikroprzedsiębiorców – 6 dni roboczych
+@ pp 59 | w terminie 3 dni roboczych
+@ pp 58 | uprzednio zakończoną kontrolą
+
+# tajemnica-firmy | O | Jak chronić tajemnicę przedsiębiorstwa i NDA?
+~ umowa o poufności; nda; były pracownik zabrał klientów; kradzież bazy klientów; wykorzystanie know how; nieuczciwa konkurencja
+= Informacja jest chroniona, gdy ma wartość gospodarczą, nie jest powszechnie znana i podjąłeś działania, by pozostała poufna. NDA to jeden z dowodów takich działań.
+- Możesz żądać zaniechania, usunięcia skutków, oświadczenia, odszkodowania i wydania korzyści.
+- Nakłanianie pracowników lub klientów do zerwania umów, by przysporzyć korzyści sobie lub zaszkodzić firmie, też jest czynem nieuczciwej konkurencji.
+> Oznaczaj dokumenty, ogranicz dostęp, prowadź rejestr uprawnień i zbieraj podpisane NDA.
+? Ogólne doświadczenie i umiejętności pracownika zwykle nie są tajemnicą przedsiębiorstwa.
+@ znk 11 | działania w celu utrzymania ich w poufności
+@ znk 18 | zaniechania niedozwolonych działań
+@ znk 12 | nakłanianie osoby świadczącej na rzecz przedsiębiorcy pracę
+
+# upadlosc-konsumencka | U | Jak ogłosić upadłość konsumencką?
+~ upadłość osoby fizycznej; oddłużenie; nie mam z czego spłacać długów; ile trwa plan spłaty; upadłość a mieszkanie; upadłość konsumencka po zamknięciu firmy
+= Wniosek składa osoba niewypłacalna nieprowadząca firmy, nawet z jednym wierzycielem. Sąd ustala plan spłaty zwykle do 36 miesięcy, a resztę długów umarza.
+- Gdy trwale nie możesz spłacać czegokolwiek, sąd umarza długi bez planu.
+- Gdy niewypłacalność powstała umyślnie lub przez rażące niedbalstwo, plan spłaty trwa od 36 do 84 miesięcy.
+- Nie umarza się m.in. alimentów, rent za szkody i kar sądowych.
+- Majątek, w tym mieszkanie, co do zasady wchodzi do masy upadłości.
+> Spisz wierzycieli, kwoty, majątek i przyczyny zadłużenia. Zataiłeś coś istotnego, ryzykujesz utratę oddłużenia.
+? Przedsiębiorcę jednoosobowego obejmują ogólne przepisy o upadłości, ale też może ubiegać się o oddłużenie.
+@ pu 491_2 | dłużnik ma tylko jednego wierzyciela
+@ pu 491_15 | niedłuższym niż trzydzieści sześć miesięcy
+@ pu 491_16 | trwale niezdolny do dokonywania jakichkolwiek spłat
+
+# upadlosc-kontrahenta | P | Mój kontrahent ogłosił upadłość. Jak odzyskać pieniądze?
+~ zgłoszenie wierzytelności; KRZ; syndyk; upadłość klienta; firma w upadłości nie zapłaciła; termin zgłoszenia wierzytelności
+= Zgłoś wierzytelność syndykowi przez Krajowy Rejestr Zadłużonych w ciągu 30 dni od obwieszczenia o ogłoszeniu upadłości.
+- Zgłoszenie spóźnione nie zmienia czynności już dokonanych ani złożonych planów podziału.
+- Egzekucje skierowane do majątku upadłego zawieszają się z mocy prawa.
+> Przygotuj umowę, faktury, potwierdzenia wykonania i wyliczenie odsetek do dnia ogłoszenia upadłości.
+! 30 dni od obwieszczenia
+@ pu 51 | w terminie trzydziestu dni
+@ pu 252 | czynności już dokonane w postępowaniu upadłościowym są skuteczne wobec tego wierzyciela
+@ pu 146 | ulega zawieszeniu z mocy prawa z dniem ogłoszenia upadłości

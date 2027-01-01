@@ -1,0 +1,193 @@
+# predkosc-50 | P | Kiedy stracę prawo jazdy za prędkość?
+~ przekroczenie o 50 km/h; zabrali mi prawo jazdy; zatrzymanie prawa jazdy na 3 miesiące; 101 na pięćdziesiątce; prawo jazdy za prędkość poza miastem; jechałem za szybko
+= Gdy przekroczysz limit o więcej niż 50 km/h w obszarze zabudowanym albo, od 3 marca 2026 r., na drodze jednojezdniowej dwukierunkowej poza nim. Zatrzymanie trwa 3 miesiące.
+- Decyzję wydaje starosta z rygorem natychmiastowej wykonalności.
+- Jazda mimo zatrzymania prowadzi do cofnięcia uprawnień na 5 lat.
+- Wyjątkiem jest działanie w stanie wyższej konieczności, np. ratowanie życia.
+> Jeśli nie zgadzasz się z pomiarem, odmów mandatu i wskaż zastrzeżenia. Od decyzji starosty przysługuje odwołanie.
+! 14 dni od doręczenia na odwołanie od decyzji starosty
+? Na autostradach i drogach dwujezdniowych poza obszarem zabudowanym ten przepis nie działa, ale mandat i punkty tak.
+@ ukp 102 | przekroczył dopuszczalną prędkość o więcej niż 50 km/h na obszarze zabudowanym lub na drodze jednojezdniowej dwukierunkowej poza obszarem zabudowanym
+@ ukp 102 | na okres 3 miesięcy, nadając jej rygor natychmiastowej wykonalności
+@ ukp 103 | na okres 5 lat
+@ kpa 129 | w terminie czternastu dni
+% Policja: zmiana od 3 marca 2026 r. | https://www.policja.pl/pol/aktualnosci/273928,Wazne-zmiany-w-przepisach-ruchu-drogowego.html
+
+# mandat-predkosc | P | Ile wynosi mandat za przekroczenie prędkości?
+~ taryfikator prędkość; mandat za 30 km/h za dużo; ile punktów za prędkość; recydywa mandat; kara za szybką jazdę
+= Od 50 zł (do 10 km/h) do 2500 zł (powyżej 70 km/h). Przekroczenie o ponad 30 km/h to co najmniej 800 zł, a powtórka w ciągu 2 lat podwaja kwotę.
+- 31–40 km/h: 800 zł i 9 punktów. 41–50 km/h: 1000 zł i 11 punktów.
+- 51–60 km/h: 1500 zł i 13 punktów. 61–70 km/h: 2000 zł i 14 punktów. Powyżej 70 km/h: 2500 zł i 15 punktów.
+- Gdy sprawa trafi do sądu, grzywna przy przekroczeniu o ponad 30 km/h może sięgnąć 30 000 zł.
+? Kwoty mandatów wynikają z rozporządzenia, a projekt jego zmiany jest w toku. Sprawdź cotygodniowy przegląd.
+@ kw 92a | przekraczając je o ponad 30 km/h, podlega karze grzywny nie niższej niż 800 złotych
+@ kw 38 | w ciągu dwóch lat od ostatniego prawomocnego ukarania popełnia to samo wykroczenie
+@ kw 24 | do 30 000 złotych
+% Zestawienie stawek taryfikatora (prawko.pl) | https://prawko.pl/taryfikator-mandatow-2026-aktualne-stawki-punkty-karne-i-konsekwencje-dla-kierowcow/
+
+# mandat-odmowa | P | Czy warto odmówić przyjęcia mandatu?
+~ nie przyjąłem mandatu; odmowa mandatu co dalej; czy muszę przyjąć mandat; sprawa w sądzie za wykroczenie; nie zgadzam się z mandatem; wniosek o ukaranie
+= Masz prawo odmówić. Policja kieruje wtedy wniosek o ukaranie do sądu i to on ocenia, czy doszło do wykroczenia. Odmawiaj, gdy masz konkretny argument lub dowód.
+- Sąd może Cię uniewinnić, ale też wymierzyć grzywnę wyższą niż mandat i doliczyć koszty.
+- Przyjęty i podpisany mandat trudno później podważyć.
+> Zapisz miejsce, godzinę, dane patrolu i świadków. Zabezpiecz nagranie z kamery.
+? Karalność wykroczenia ustaje po roku, a gdy w tym czasie wszczęto postępowanie, po kolejnych 2 latach.
+@ kpw 97 | Sprawca wykroczenia może odmówić przyjęcia mandatu karnego
+@ kpw 99 | występuje do sądu z wnioskiem o ukaranie
+@ kw 45 | jeżeli od czasu jego popełnienia upłynął rok
+
+# mandat-uchylenie | P | Przyjąłem mandat. Czy mogę go jeszcze uchylić?
+~ cofnięcie mandatu; anulowanie mandatu; mandat prawomocny uchylenie; przyjąłem mandat i żałuję; podpisałem mandat niesłusznie
+= Tylko wyjątkowo. Wniosek składasz w ciągu 7 dni od uprawomocnienia, gdy czyn w ogóle nie był wykroczeniem, sprawca nie miał 17 lat albo działał np. w obronie koniecznej lub stanie wyższej konieczności.
+- Sam spór o to, jak było, zwykle nie wystarcza.
+- Mandat uchyla się też w części, w jakiej przekroczono dopuszczalną wysokość.
+> Wniosek złóż do sądu rejonowego właściwego dla miejsca nałożenia mandatu.
+! 7 dni od uprawomocnienia się mandatu
+@ kpw 101 | w terminie 7 dni od uprawomocnienia się mandatu
+@ kpw 101 | za czyn niebędący czynem zabronionym jako wykroczenie
+
+# fotoradar | P | Przyszło wezwanie z fotoradaru. Czy muszę wskazać kierowcę?
+~ zdjęcie z fotoradaru; list z CANARD; GITD wezwanie; nie wiem kto prowadził; wskazanie kierującego pojazdem; fotoradar auto firmowe
+= Właściciel ma obowiązek wskazać, komu powierzył pojazd w danym czasie. Nie dotyczy to sytuacji, gdy ktoś użył go wbrew Twojej woli i wiedzy.
+- Za niewskazanie grozi grzywna. W sądzie może ona sięgnąć 30 000 zł.
+- Mandat można nałożyć najpóźniej 60 dni od ustalenia sprawcy.
+> Odpowiedz w terminie z pisma i poproś o zdjęcie, jeśli nie potrafisz ustalić kierowcy.
+? Obowiązek wskazania a prawo do nieobciążania siebie, gdy sam prowadziłeś, bywa przedmiotem sporów w sądach.
+@ prd 78 | komu powierzył pojazd do kierowania lub używania w oznaczonym czasie
+@ kw 96 | nie wskaże na żądanie uprawnionego organu, komu powierzył pojazd
+@ kpw 97 | po upływie 60 dni od dnia ustalenia sprawcy wykroczenia
+@ kw 24 | do 30 000 złotych
+
+# punkty | P | Po jakim czasie znikają punkty karne?
+~ kasowanie punktów karnych; ile punktów można mieć; 24 punkty; kurs redukujący punkty; przekroczenie limitu punktów; młody kierowca 20 punktów
+= Punkty znikają po roku od uprawomocnienia się rozstrzygnięcia, jeśli mandat zapłacono w terminie, a w innych przypadkach po roku od zapłaty. Limit to 24 punkty, a w pierwszym roku od wydania prawa jazdy 20.
+- Od 3 czerwca 2026 r. kurs nie usuwa punktów za najcięższe naruszenia, m.in. alkohol, przekroczenie prędkości o ponad 30 km/h i nieustąpienie pieszemu.
+- Po przekroczeniu 24 punktów czeka Cię kurs reedukacyjny i badanie psychologiczne. Ponowne przekroczenie w ciągu 5 lat oznacza cofnięcie uprawnień.
+> Liczbę punktów sprawdzisz w mObywatelu. Mandat zapłać od razu, bo od tego zależy data usunięcia punktów.
+@ ukp 98 | z upływem 1 roku od daty uprawomocnienia się rozstrzygnięcia
+@ ukp 103 | ponownego przekroczenia liczby 24 punktów
+@ ukp 103 | liczby 20 punktów
+% MSWiA: koniec usuwania punktów za poważne wykroczenia | https://www.gov.pl/web/mswia/wazne-zmiany-w-przepisach-drogowych-obowiazkowe-kaski-dla-dzieci-i-koniec-taryfy-ulgowej-dla-piratow-drogowych
+
+# alkohol | P | Co grozi za jazdę po alkoholu?
+~ jazda po pijanemu; 0,3 promila za kierownicą; 0,8 promila kara; stan po użyciu alkoholu; pijany kierowca prawo jazdy; dmuchnąłem na kacu; piwo i samochód; rower po alkoholu
+= Od 0,2 do 0,5 promila to wykroczenie: areszt albo grzywna od 2500 zł i zakaz prowadzenia. Powyżej 0,5 promila to przestępstwo zagrożone karą do 3 lat więzienia i zakazem na co najmniej 3 lata.
+- Przy recydywie, wypadku i co najmniej 1,5 promila konsekwencje są znacznie surowsze.
+- Rower lub hulajnoga to wykroczenie: grzywna od 1000 zł po użyciu alkoholu i od 2500 zł w stanie nietrzeźwości.
+> Masz prawo odmówić składania wyjaśnień i skontaktować się z obrońcą.
+? Kluczowe są wynik i przebieg badania, wcześniejsza karalność i możliwość warunkowego umorzenia.
+@ kw 87 | grzywny nie niższej niż 2500 złotych
+@ kk 178a | podlega karze pozbawienia wolności do lat 3
+@ kk 115 | przekracza 0,5 promila
+@ kk 42 | na okres nie krótszy niż 3 lata
+@ kk 44b | co najmniej 1,5 promila we krwi
+% Ustawa o wychowaniu w trzeźwości, art. 46 (progi stężenia) | https://api.sejm.gov.pl/eli/acts/DU/2023/2151/text.html
+
+# konfiskata | P | Kiedy sąd odbierze samochód za jazdę po alkoholu?
+~ przepadek pojazdu; konfiskata auta 1,5 promila; zabranie samochodu pijanemu; auto żony a konfiskata; samochód w leasingu przepadek
+= Przy co najmniej 1,5 promila sąd orzeka przepadek auta, chyba że zachodzi wyjątkowy wypadek. Przy niższym stężeniu stanowiącym przestępstwo może, ale nie musi tego zrobić.
+- Auto nie przepada, jeśli nie było wyłączną własnością sprawcy, np. należy do obojga małżonków, leasingodawcy lub firmy. Sąd orzeka wtedy nawiązkę od 5000 do 500 000 zł.
+@ kk 44b | co najmniej 1,5 promila we krwi
+@ kk 44b | nie stanowił wyłącznej własności sprawcy
+@ kk 44b | od 5000 do 500 000 złotych
+
+# kolizja | P | Miałem stłuczkę. Co zrobić na miejscu?
+~ kolizja drogowa; czy wzywać policję do stłuczki; oświadczenie sprawcy kolizji; wypadek samochodowy co robić; ktoś we mnie wjechał; ucieczka z miejsca wypadku
+= Zatrzymaj się, zabezpiecz miejsce i podaj dane swoje oraz ubezpieczyciela. Gdy nikt nie ucierpiał i strony są zgodne, wystarczy oświadczenie sprawcy. Gdy są ranni, wezwij pogotowie i Policję.
+- Policję wezwij także, gdy sprawca jest nietrzeźwy, nie ma OC, ucieka albo zaprzecza winie.
+- Przy rannych nie rób nic, co utrudni ustalenie przebiegu wypadku, i nie pij alkoholu do przyjazdu Policji.
+> Zrób zdjęcia pojazdów, tablic i śladów. Wpisz do oświadczenia numer polisy, przebieg zdarzenia i podpisy.
+? Zdarzenie z obrażeniami trwającymi dłużej niż 7 dni to już wypadek i grozi za nie odpowiedzialność karna.
+@ prd 44 | podać swoje dane personalne
+@ prd 44 | udzielić niezbędnej pomocy ofiarom wypadku oraz wezwać zespół ratownictwa medycznego i Policję
+@ kk 177 | powoduje nieumyślnie wypadek
+@ kk 157 | nie dłużej niż 7 dni
+
+# oc-szkoda | P | Ile czasu ma ubezpieczyciel na wypłatę z OC sprawcy?
+~ ubezpieczyciel nie płaci; zaniżone odszkodowanie; likwidacja szkody OC termin; auto zastępcze z OC sprawcy; odwołanie od decyzji ubezpieczyciela; szkoda całkowita
+= Ma 30 dni od zgłoszenia szkody. Gdy sprawa wymaga wyjaśnień, 14 dni od ich zakończenia, ale najpóźniej 90 dni, chyba że toczy się postępowanie karne lub cywilne.
+- Gdy ubezpieczyciel nie mieści się w 30 dniach, musi na piśmie podać przyczyny.
+- Odszkodowanie ma pokryć poniesione straty. Spory dotyczą zwykle cen części, robocizny i auta zastępczego.
+> Zgłoś szkodę na piśmie, zażądaj kosztorysu i złóż reklamację z własną wyceną. Potem zostaje Rzecznik Finansowy i sąd.
+! 30 dni na decyzję ubezpieczyciela
+@ uuo 14 | w terminie 30 dni licząc od dnia złożenia
+@ uuo 14 | w terminie 90 dni od dnia złożenia zawiadomienia o szkodzie
+@ kc 361 | straty, które poszkodowany poniósł
+
+# oc-brak | P | Jaka kara grozi za brak OC?
+~ kara UFG; zapomniałem opłacić OC; przerwa w OC; brak ubezpieczenia samochodu 2027; kara za brak oc motocykl
+= W 2027 r. za samochód osobowy to 1980 zł przy przerwie do 3 dni, 4950 zł do 14 dni i 9900 zł powyżej 14 dni. Opłata wynika z minimalnego wynagrodzenia (4950 zł).
+- Dla ciężarówek podstawą jest trzykrotność, a dla innych pojazdów, np. motocykli, jedna trzecia minimalnego wynagrodzenia.
+- Do tego dochodzi ryzyko zwrotu całego odszkodowania wypłaconego poszkodowanym.
+> Sprawdź polisę w bazie UFG. W trudnej sytuacji złóż wniosek o umorzenie lub raty.
+? OC zwykle odnawia się automatycznie, jeśli go nie wypowiesz, ale nie zawsze. Nie odnawia się np. polisa przejęta po poprzednim właścicielu.
+@ uuo 88 | równowartość dwukrotności minimalnego wynagrodzenia za pracę
+@ uuo 88 | 20 % opłaty
+@ uuo 28 | została zawarta następna umowa na kolejne 12 miesięcy
+@ uuo 31 | wypowie ją na piśmie
+% Dz.U. 2026 poz. 1213: minimalne wynagrodzenie 2027 | https://dziennikustaw.gov.pl/D2026000121301.pdf
+
+# rejestracja-auta | P | Ile mam czasu na rejestrację kupionego samochodu?
+~ kupiłem auto rejestracja termin; kara za brak rejestracji; zgłoszenie sprzedaży samochodu; sprzedałem auto co dalej; zbycie pojazdu urząd; odziedziczony samochód rejestracja
+= 30 dni od nabycia. Spóźnienie kosztuje 500 zł. Sprzedający ma 30 dni na zawiadomienie urzędu o zbyciu i 14 dni na powiadomienie ubezpieczyciela.
+- Przy spadku termin wynosi 60 dni od prawomocnego stwierdzenia nabycia spadku lub aktu poświadczenia dziedziczenia.
+- Gdy auto należy do kilku osób, zgłoszenie zbycia przez jedną z nich wystarcza.
+! 30 dni na wniosek o rejestrację
+! 30 dni na zgłoszenie zbycia
+! 14 dni na powiadomienie ubezpieczyciela
+? Od zakupu od osoby prywatnej może się też należeć podatek PCC. Sprawdź to osobno w serwisie podatki.gov.pl.
+@ prd 73aa | w terminie 30 dni
+@ prd 140mb | w wysokości 500 zł
+@ prd 78 | zawiadomić w terminie nieprzekraczającym 30 dni starostę
+@ uuo 32 | w terminie 14 dni od dnia przeniesienia prawa własności pojazdu
+
+# okres-probny | P | Jakie ograniczenia ma nowy kierowca?
+~ okres próbny prawo jazdy 2026; młody kierowca alkohol; prawo jazdy 17 lat; zero promili nowy kierowca; zielony listek
+= Kto pierwszy raz uzyskał kategorię B, przechodzi okres próbny: 2 lata, a przy prawie jazdy wydanym w wieku 17 lat 3 lata, najdłużej do ukończenia 20 lat. Obowiązuje 0,0 promila.
+- Po przekroczeniu 12 punktów trzeba ukończyć praktyczne szkolenie, co do zasady w ciągu 12 miesięcy.
+- Kierowca przed 18. rokiem życia nie może wozić innych niepełnoletnich bez uprawnionego opiekuna.
+? Nowe zasady weszły w życie 3 września 2026 r. Dla wcześniejszych praw jazdy trzeba sprawdzić przepisy przejściowe.
+@ ukp 91 | 2 lata, w przypadku osoby, która ukończyła 18 lat
+@ ukp 91 | zabrania się jazdy z przekroczeniem stężenia 0,0 ‰ alkoholu we krwi
+@ ukp 91 | przekroczył liczbę 12 punktów
+@ ukp 8a | po ukończeniu 17 lat a przed ukończeniem 18 lat
+
+# bez-prawka | P | Co grozi za jazdę bez uprawnień?
+~ jazda bez prawa jazdy; kierowanie mimo zakazu; cofnięte prawo jazdy jazda; dałem auto osobie bez prawka
+= Kto nie ma uprawnień, popełnia wykroczenie: areszt, ograniczenie wolności albo grzywna od 1500 zł i zakaz prowadzenia. Jazda po cofnięciu uprawnień to przestępstwo, do 2 lat więzienia.
+- Złamanie sądowego zakazu prowadzenia jest surowiej karane, a sąd orzeka dożywotni zakaz.
+- Udostępnienie auta osobie bez uprawnień to grzywna co najmniej 1000 zł.
+@ kw 94 | grzywny nie niższej niż 1500 złotych
+@ kk 180a | pozbawienia wolności do lat 2
+@ kk 42 | dożywotnio w razie popełnienia przestępstwa
+@ kw 96 | grzywny nie niższej niż 1000 złotych
+
+# hulajnoga | P | Jakie są zasady jazdy hulajnogą elektryczną i rowerem?
+~ hulajnoga elektryczna chodnik; od ilu lat hulajnoga; kask na hulajnogę obowiązkowy; dziecko na hulajnodze elektrycznej; kask dla dziecka na rower; karta rowerowa hulajnoga
+= Hulajnogą elektryczną można kierować od 13 lat, a do 18. roku życia potrzebna jest karta rowerowa lub odpowiednie prawo jazdy. Do 16. roku życia kask jest obowiązkowy na hulajnodze, rowerze i urządzeniu transportu osobistego.
+- Jedziesz drogą dla rowerów, a gdy jej brak, jezdnią z limitem do 30 km/h.
+- Chodnik jest wyjątkiem: wolno, gdy jezdnia ma wyższy limit i brakuje drogi dla rowerów.
+- Dziecko do 13 lat może jeździć tylko w strefie zamieszkania pod opieką dorosłego.
+- Nie wolno przewozić drugiej osoby.
+@ ukp 8 | 13 lat – dla hulajnogi elektrycznej
+@ prd 33 | który nie ukończył 16 roku życia, jest obowiązany używać w czasie jazdy kasku ochronnego
+@ prd 33a | z prędkością nie większą niż 30 km/h
+@ prd 33d | wyłącznie pod opieką osoby dorosłej
+
+# pieszy-telefon | P | Kto ma pierwszeństwo na przejściu i co z telefonem?
+~ pierwszeństwo pieszego; mandat za telefon podczas jazdy; przechodzenie poza pasami; telefon na przejściu dla pieszych; wyprzedzanie na pasach; nieustąpienie pieszemu kara
+= Pieszy na przejściu i wchodzący na nie ma pierwszeństwo przed autem. Przed tramwajem ma je tylko wtedy, gdy już jest na przejściu. Za nieustąpienie pieszemu grozi co najmniej 1500 zł. Kierowca nie może trzymać telefonu w ręku.
+- Pieszemu nie wolno korzystać z telefonu na jezdni i przejściu w sposób, który ogranicza obserwację.
+- Wejście wprost pod nadjeżdżający pojazd jest zabronione także na przejściu.
+@ prd 13 | Pieszy wchodzący na przejście dla pieszych ma pierwszeństwo przed pojazdem, z wyłączeniem tramwaju
+@ kw 86b | nie ustępuje pierwszeństwa pieszemu
+@ prd 45 | korzystania podczas jazdy z telefonu wymagającego trzymania słuchawki lub mikrofonu w ręku
+@ prd 14 | korzystania z telefonu lub innego urządzenia elektronicznego
+
+# przejazd-kolejowy | P | Jaka kara grozi za wjazd na przejazd kolejowy przy zamkniętych rogatkach?
+~ ominięcie szlabanu; czerwone światło na przejeździe kolejowym; przejazd kolejowy mandat; zatrzymanie na torach; stop przed torami
+= Areszt, ograniczenie wolności albo grzywna co najmniej 2000 zł. Zakaz obejmuje objeżdżanie zapór, wjazd podczas ich opuszczania lub podnoszenia oraz wjazd bez miejsca do kontynuowania jazdy.
+- Przed torami trzeba upewnić się, czy nie nadjeżdża pociąg.
+- Powtórka w ciągu 2 lat oznacza co najmniej podwójną dolną granicę grzywny.
+@ kw 97a | grzywny w wysokości nie niższej niż 2000 złotych
+@ prd 28 | upewnić się, czy nie zbliża się pojazd szynowy

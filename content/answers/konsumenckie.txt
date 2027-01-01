@@ -1,0 +1,79 @@
+# zwrot-14 | P | Czy mogę zwrócić zakup z internetu bez podania przyczyny?
+~ zwrot towaru kupionego online; 14 dni na zwrot; odstąpienie od umowy na odległość; kiedy sklep oddaje pieniądze; kto płaci za odesłanie; zwrot zakupów allegro
+= Tak. Przy umowie na odległość lub poza lokalem konsument ma 14 dni na odstąpienie bez podania przyczyny. Przy towarze termin biegnie od jego odbioru.
+- Sklep zwraca cenę wraz z najtańszym oferowanym kosztem dostawy w ciągu 14 dni, ale może wstrzymać się do otrzymania towaru lub dowodu nadania.
+- Masz 14 dni na odesłanie. Koszt odesłania zwykle ponosisz Ty.
+- Jeśli sklep nie poinformował o tym prawie, termin wydłuża się o 12 miesięcy.
+> Wyślij oświadczenie o odstąpieniu (wystarczy e-mail) i zachowaj potwierdzenie. Wzór znajdziesz w zakładce Narzędzia.
+! 14 dni od odbioru na odstąpienie
+! 14 dni na odesłanie towaru
+? Przy umowie zawartej podczas nieumówionej wizyty w domu lub na wycieczce termin wynosi 30 dni.
+@ upk 27 | może w terminie 14 dni odstąpić od niej bez podawania przyczyny
+@ upk 28 | od objęcia towaru w posiadanie przez konsumenta
+@ upk 32 | zwrócić konsumentowi wszystkie dokonane przez niego płatności
+@ upk 29 | wygasa po upływie 12 miesięcy
+
+# zwrot-wyjatki | P | Czego nie można zwrócić w ciągu 14 dni?
+~ rzecz na zamówienie zwrot; bilet na koncert zwrot; kosmetyki otwarte zwrot; zwrot ze sklepu stacjonarnego; wyjątki od prawa odstąpienia; hotel zwrot
+= Prawo odstąpienia nie działa m.in. przy rzeczach robionych na zamówienie, szybko psujących się, zapieczętowanych ze względów higienicznych po otwarciu oraz przy noclegach i wydarzeniach z oznaczoną datą.
+- Wyjątkiem są też treści cyfrowe, których dostarczanie rozpoczęto za Twoją wyraźną zgodą i po pouczeniu o utracie prawa.
+- Zakup w sklepie stacjonarnym można zwrócić tylko, gdy pozwala na to regulamin sklepu.
+- Wada towaru to inna sprawa: reklamację możesz złożyć zawsze.
+@ upk 38 | towar nieprefabrykowany, wyprodukowany według specyfikacji konsumenta
+@ upk 38 | w zapieczętowanym opakowaniu
+@ upk 38 | jeżeli w umowie oznaczono dzień lub okres świadczenia usługi
+
+# reklamacja | P | Towar jest wadliwy. Jak działa reklamacja w sklepie?
+~ zepsuły się buty; reklamacja telefonu; sklep odmawia reklamacji; niezgodność towaru z umową; rękojmia w sklepie; naprawa czy zwrot pieniędzy; gwarancja czy rękojmia
+= Sprzedawca odpowiada za niezgodność towaru z umową ujawnioną w ciągu 2 lat od dostarczenia. Najpierw możesz żądać naprawy lub wymiany, a gdy to zawiedzie, obniżenia ceny lub zwrotu pieniędzy.
+- Przez 2 lata domniemywa się, że wada istniała już przy dostarczeniu. To sklep musi wykazać, że było inaczej.
+- Przy istotnej wadzie możesz od razu żądać obniżenia ceny albo odstąpić od umowy.
+- Brak odpowiedzi na reklamację w ciągu 14 dni oznacza jej uznanie.
+- Gwarancja jest dodatkowa. Wybór między nią a reklamacją u sprzedawcy należy do Ciebie.
+> Złóż reklamację na piśmie lub e-mailem do sprzedawcy (nie producenta) i wskaż konkretne żądanie.
+! 14 dni na odpowiedź przedsiębiorcy
+? Nie dotyczy zakupu od osoby prywatnej. Tam działa rękojmia z Kodeksu cywilnego.
+@ upk 43c | ujawniony w ciągu dwóch lat od tej chwili
+@ upk 43d | konsument może żądać jego naprawy lub wymiany
+@ upk 43e | oświadczenie o obniżeniu ceny albo odstąpieniu od umowy
+@ upk 7a | uważa się, że uznał reklamację
+
+# dostawa-opozniona | P | Sklep nie dostarcza zamówienia. Co robić?
+~ nie dostałem paczki; opóźniona dostawa; sklep internetowy nie wysyła towaru; zamówienie nie przyszło; zwrot pieniędzy za brak dostawy
+= Przedsiębiorca powinien wydać rzecz niezwłocznie, najpóźniej w 30 dni od zawarcia umowy, chyba że umowa stanowi inaczej. Po terminie wyznacz dodatkowy termin, a potem możesz odstąpić i żądać zwrotu pieniędzy.
+- Za paczkę zgubioną przez przewoźnika wybranego w sklepie odpowiada sprzedawca.
+- Przy płatności kartą rozważ równolegle chargeback w banku.
+> Napisz wezwanie z krótkim terminem, np. 7 dni, a potem oświadczenie o odstąpieniu.
+@ kc 543_1 | trzydzieści dni od dnia zawarcia umowy
+@ kc 548 | z chwilą jej wydania kupującemu
+
+# klauzule | O | Kiedy zapis w regulaminie lub umowie jest nieważny wobec konsumenta?
+~ klauzula abuzywna; niedozwolone postanowienie umowne; nieuczciwy regulamin; kara w umowie z siłownią; bank klauzula niedozwolona
+= Zapis nieuzgodniony indywidualnie nie wiąże konsumenta, jeśli kształtuje jego prawa sprzecznie z dobrymi obyczajami i rażąco narusza jego interesy. Reszta umowy co do zasady obowiązuje dalej.
+- Nie dotyczy to głównych świadczeń, np. ceny, jeśli opisano je jednoznacznie.
+- To przedsiębiorca musi wykazać, że zapis uzgodniono indywidualnie.
+- Część tej ochrony ma także przedsiębiorca jednoosobowy, gdy umowa nie jest dla niego zawodowa.
+> Porównaj zapis z decyzjami Prezesa UOKiK i poproś o pomoc rzecznika konsumentów.
+@ kc 385_1 | rażąco naruszając jego interesy
+@ kc 385_3 | wątpliwości
+@ kc 385_5 | nie posiada ona dla niej charakteru zawodowego
+
+# jdg-konsument | P | Czy jako jednoosobowa firma mam prawa konsumenta?
+~ zakup na firmę zwrot 14 dni; JDG jako konsument; przedsiębiorca na prawach konsumenta; kupiłem laptopa na firmę reklamacja; faktura vat a zwrot towaru
+= Tak, jeśli umowa jest związana z Twoją działalnością, ale nie ma dla Ciebie charakteru zawodowego. Ocenia się to głównie według przedmiotu działalności wpisanego w CEIDG.
+- Ochrona obejmuje m.in. odstąpienie w 14 dni, niezgodność towaru z umową i klauzule niedozwolone.
+- Nie obejmuje pomocy rzecznika konsumentów ani wszystkich innych przepisów konsumenckich.
+> Sprawdź swoje kody PKD. Jeśli zakup nie dotyczy wpisanej działalności, powołaj się na ten przepis.
+? Gdy treść umowy wskazuje na zawodowy charakter zakupu, ochrona nie działa.
+@ upk 7aa | nie ma ona dla tej osoby charakteru zawodowego
+@ kc 385_5 | stosuje się do osoby fizycznej zawierającej umowę bezpośrednio związaną z jej działalnością gospodarczą
+@ upk 27 | w terminie 14 dni
+
+# tresci-cyfrowe | P | Aplikacja lub subskrypcja nie działa. Jakie mam prawa?
+~ zwrot za aplikację; gra nie działa zwrot pieniędzy; subskrypcja netflix reklamacja; usługa cyfrowa wadliwa; brak aktualizacji oprogramowania
+= Gdy treść lub usługa cyfrowa jest niezgodna z umową, możesz żądać doprowadzenia jej do zgodności. Jeśli to się nie uda, możesz żądać obniżenia ceny albo odstąpić od umowy.
+- Przedsiębiorca musi dostarczać aktualizacje niezbędne do zachowania zgodności z umową.
+- Przepisy chronią też wtedy, gdy zamiast ceny podajesz dane osobowe, z wyjątkami.
+> Opisz błąd, dołącz zrzuty ekranu, wersję systemu i wyznacz rozsądny termin naprawy.
+@ upk 43m | konsument może żądać doprowadzenia do ich zgodności z umową
+@ upk 43k | aktualizacj

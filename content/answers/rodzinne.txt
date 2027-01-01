@@ -1,0 +1,125 @@
+# rozwod | P | Jak wygląda rozwód i ile kosztuje?
+~ jak się rozwieść; pozew o rozwód; rozwód bez orzekania o winie; rozwód z winy; ile trwa rozwód; rozwód z dziećmi; zdrada rozwód
+= Sąd orzeka rozwód, gdy rozkład pożycia jest zupełny i trwały. Opłata od pozwu to 600 zł. Na zgodne żądanie małżonków sąd nie orzeka o winie, co zwykle skraca sprawę.
+- Przy małoletnich dzieciach sąd rozstrzyga o władzy rodzicielskiej, kontaktach i kosztach utrzymania.
+- Rozwód jest niedopuszczalny, jeśli miałoby na tym ucierpieć dobro wspólnych małoletnich dzieci.
+> Dołącz akt małżeństwa, akty urodzenia dzieci i zestawienie kosztów ich utrzymania. Rozważ wniosek o zabezpieczenie alimentów na czas sprawy.
+? Czas trwania zależy od sporu o winę, dzieci i obciążenia sądu. Serwis go nie szacuje.
+@ kro 56 | zupełny i trwały rozkład pożycia
+@ kro 57 | na zgodne żądanie małżonków sąd zaniecha orzekania o winie
+@ kro 58 | sąd rozstrzyga o władzy rodzicielskiej nad wspólnym małoletnim dzieckiem
+@ ksc 26 | Opłatę stałą w kwocie 600 złotych
+
+# rozwod-usc | P | Czy można rozwieść się w urzędzie, bez sądu?
+~ rozwód pozasądowy; rozwód w USC; rozwód w urzędzie stanu cywilnego 2027; szybki rozwód bez sądu; status osoby najbliższej; związki partnerskie ustawa
+= Nie. Małżeństwo może rozwiązać tylko sąd. Ustawę o rozwodach w urzędzie stanu cywilnego Prezydent zawetował 30 kwietnia 2026 r.
+- Ustaw o statusie osoby najbliższej Prezydent też nie podpisał (17 lipca 2026 r.).
+- Partnerzy bez ślubu mogą zabezpieczyć się umową, testamentem i upoważnieniami, np. do informacji medycznej.
+@ kro 56 | ażeby sąd rozwiązał małżeństwo przez rozwód
+% Prezydent RP, 30.04.2026 | https://www.prezydent.pl/aktualnosci/wydarzenia/prezydent-rp-podpisal-3-ustawy-2-zawetowal,119443
+% Prezydent RP, 17.07.2026 | https://www.prezydent.pl/prawo/wnioski-do-tk/prezydent-rp-podpisal-9-ustaw-2-zawetowal,123465
+
+# separacja | P | Czym różni się separacja od rozwodu?
+~ separacja sądowa; separacja zamiast rozwodu; czy separacja daje rozdzielność; separacja a nowy ślub
+= Do separacji wystarczy rozkład zupełny, nie musi być trwały. Ma podobne skutki jak rozwód, w tym rozdzielność majątkową, ale nie można zawrzeć nowego małżeństwa.
+- Separację można znieść. Wtedy wraca ustawowy ustrój majątkowy.
+@ kro 61_1 | zupełny rozkład pożycia, każdy z małżonków może żądać, ażeby sąd orzekł separację
+@ kro 61_4 | nie może zawrzeć małżeństwa
+@ kro 54 | Orzeczenie separacji powoduje powstanie między małżonkami rozdzielności majątkowej
+
+# alimenty-dziecko | U | Jak ustala się alimenty na dziecko?
+~ ile alimentów na dziecko; wysokość alimentów; alimenty bez rozwodu; tabela alimentacyjna; pozew o alimenty; alimenty na studenta; do kiedy alimenty; do ilu lat płaci się alimenty
+= Zależą od usprawiedliwionych potrzeb dziecka oraz możliwości zarobkowych rodziców, a nie tylko od faktycznej pensji. Ustawa nie podaje kwoty ani wieku, do którego się płaci.
+- Obowiązek trwa, dopóki dziecko nie może utrzymać się samo. Nauka lub studia często go przedłużają.
+- Osobista opieka też jest wykonywaniem obowiązku, więc rodzic mieszkający z dzieckiem może płacić mniej.
+- Strona dochodząca alimentów nie płaci opłaty od pozwu.
+> Przygotuj miesięczny kosztorys z rachunkami i wniosek o zabezpieczenie na czas procesu.
+? Kwota zależy od dowodów. Serwis nie podaje prognozy, bo byłoby to zgadywanie.
+@ kro 133 | nie jest jeszcze w stanie utrzymać się samodzielnie
+@ kro 135 | usprawiedliwionych potrzeb uprawnionego oraz od zarobkowych i majątkowych możliwości zobowiązanego
+@ kpc 753 | uprawdopodobnienie istnienia roszczenia
+@ ksc 96 | strona dochodząca roszczeń alimentacyjnych
+
+# alimenty-zmiana | P | Jak podwyższyć lub obniżyć alimenty?
+~ podwyższenie alimentów; obniżenie alimentów; utrata pracy a alimenty; zmiana wysokości alimentów; uchylenie alimentów na dorosłe dziecko; nowe dziecko a alimenty
+= W razie zmiany okoliczności możesz żądać zmiany orzeczenia lub umowy. Liczą się np. większe potrzeby dziecka albo realna zmiana możliwości zarobkowych rodzica.
+- Wobec pełnoletniego dziecka można uchylić się od świadczeń, gdy są nadmiernym uszczerbkiem albo dziecko nie stara się o samodzielność.
+- Do zmiany wyroku trzeba płacić dotychczasową kwotę.
+> Porównaj sytuację z dnia poprzedniego orzeczenia i obecną. Na tym opiera się sprawa.
+@ kro 138 | W razie zmiany stosunków można żądać zmiany orzeczenia lub umowy
+@ kro 133 | nie dokłada starań w celu uzyskania możności samodzielnego utrzymania się
+
+# alimenty-brak | P | Rodzic nie płaci alimentów. Co mogę zrobić?
+~ były mąż nie płaci alimentów; ojciec nie płaci na dziecko; komornik alimenty; fundusz alimentacyjny; niealimentacja przestępstwo; zaległe alimenty ile wstecz; egzekucja alimentów
+= Złóż wniosek do komornika. Możesz wybrać tego, który działa przy sądzie właściwym dla Twojego miejsca zamieszkania. Zaległość równa co najmniej 3 świadczeniom okresowym może być przestępstwem.
+- Roszczenia o raty przedawniają się po 3 latach.
+- Przy bezskutecznej egzekucji zapytaj w gminie o fundusz alimentacyjny. Obowiązują w nim kryteria.
+> Weź z sądu tytuł wykonawczy, złóż wniosek do komornika, a potem rozważ zawiadomienie Policji.
+@ kk 209 | równowartość co najmniej 3 świadczeń okresowych
+@ kpc 1081 | ze względu na miejsce zamieszkania wierzyciela
+@ kro 137 | przedawniają się z upływem lat trzech
+
+# alimenty-malzonek | O | Kiedy należą się alimenty od byłego małżonka?
+~ alimenty na żonę po rozwodzie; alimenty na byłego męża; jak długo alimenty na żonę; rozwód z winy alimenty
+= Gdy jesteś w niedostatku i nie uznano Cię za wyłącznie winnego. Jeśli wyłącznie winny jest drugi małżonek, wystarczy istotne pogorszenie Twojej sytuacji wskutek rozwodu.
+- Obowiązek wygasa z Twoim nowym małżeństwem.
+- Małżonek nieuznany za winnego płaci co do zasady najwyżej 5 lat od rozwodu, chyba że sąd przedłuży ten okres z wyjątkowych powodów.
+@ kro 60 | nie został uznany za wyłącznie winnego rozkładu pożycia i który znajduje się w niedostatku
+@ kro 60 | istotne pogorszenie sytuacji materialnej małżonka niewinnego
+@ kro 60 | z upływem pięciu lat od orzeczenia rozwodu
+
+# kontakty | O | Drugi rodzic utrudnia mi kontakty z dzieckiem. Co robić?
+~ matka nie daje mi dziecka; utrudnianie kontaktów z dzieckiem; kara za utrudnianie kontaktów; opieka nad dzieckiem po rozstaniu; ojciec nie oddaje dziecka; widzenia z dzieckiem; dziadkowie kontakty z wnukiem
+= Jeśli masz orzeczenie lub ugodę, sąd może zagrozić drugiemu rodzicowi zapłatą określonej kwoty za każde naruszenie, a potem ją nakazać. Bez orzeczenia najpierw wystąp o ustalenie kontaktów.
+- Kontakt to prawo i obowiązek, niezależny od władzy rodzicielskiej.
+- Możesz żądać zwrotu uzasadnionych wydatków na niedoszłe spotkanie.
+- Podobne prawo do kontaktów mają dziadkowie i rodzeństwo.
+> Dokumentuj każde zdarzenie: data, wiadomości, świadek. Poproś o zabezpieczenie kontaktów na czas sprawy.
+? Gdy wymaga tego dobro dziecka, sąd może kontakty ograniczyć lub zakazać.
+@ kro 113 | rodzice oraz ich dziecko mają prawo i obowiązek utrzymywania ze sobą kontaktów
+@ kpc 598_15 | zagrozi jej nakazaniem zapłaty na rzecz osoby uprawnionej do kontaktu z dzieckiem
+@ kpc 598_17 | nie doszło wskutek niewykonania
+@ kro 113_6 | dziadków
+
+# wladza-rodzicielska | O | Kto decyduje o szkole, leczeniu i wyjeździe dziecka?
+~ zgoda drugiego rodzica na wyjazd za granicę; paszport dla dziecka; zmiana szkoły bez zgody ojca; opieka naprzemienna; istotne sprawy dziecka; władza rodzicielska po rozstaniu
+= O istotnych sprawach rodzice z pełną władzą rozstrzygają wspólnie. Gdy się nie zgadzają, rozstrzyga sąd opiekuńczy. Codzienne decyzje podejmuje rodzic, u którego dziecko akurat jest.
+- Do istotnych spraw zalicza się zwykle wybór szkoły, poważne leczenie, stały wyjazd za granicę i paszport.
+- Sąd pozostawia władzę obojgu, gdy przedstawią zgodne z dobrem dziecka pisemne porozumienie.
+> Zaproponuj drugiemu rodzicowi decyzję na piśmie z terminem. Brak zgody to podstawa wniosku do sądu.
+? Zakres zależy od orzeczenia, jeśli władzę ograniczono lub zawieszono.
+@ kro 97 | o istotnych sprawach dziecka rodzice rozstrzygają wspólnie
+@ kro 107 | pisemne porozumienie o sposobie wykonywania władzy rodzicielskiej
+
+# ojcostwo | P | Jak ustalić lub zaprzeczyć ojcostwu?
+~ uznanie dziecka; zaprzeczenie ojcostwa termin; test DNA ojcostwo; nie jestem ojcem; dziecko bez ślubu uznanie; sądowe ustalenie ojcostwa
+= Dziecko uznajesz przed kierownikiem USC, a matka musi to potwierdzić od razu lub w ciągu 3 miesięcy. Mąż matki ma rok na zaprzeczenie ojcostwa od dowiedzenia się, że nie jest ojcem, najpóźniej do pełnoletności dziecka.
+- Gdy uznania brak, ojcostwo może ustalić sąd na żądanie dziecka, matki lub domniemanego ojca.
+- Kto uznał dziecko, a potem dowiedział się, że nie jest ojcem, ma rok na pozew o bezskuteczność uznania.
+! 1 rok od dowiedzenia się, że dziecko nie pochodzi od Ciebie
+@ kro 73 | w ciągu trzech miesięcy od dnia oświadczenia mężczyzny
+@ kro 63 | w ciągu roku od dnia, w którym dowiedział się, że dziecko od niego nie pochodzi
+@ kro 84 | dziecko, jego matka oraz domniemany ojciec dziecka
+@ kro 78 | w terminie roku od dnia, w którym dowiedział się
+
+# przemoc | P | Doświadczam przemocy w domu. Jak mogę się chronić?
+~ mąż mnie bije; przemoc domowa; niebieska karta; zakaz zbliżania się; eksmisja sprawcy przemocy; znęcanie się psychiczne; boję się partnera; syn stosuje przemoc
+= W zagrożeniu dzwoń pod 112. Policja może wydać sprawcy nakaz natychmiastowego opuszczenia mieszkania i zakaz zbliżania się. Możesz też żądać od sądu, by zobowiązał go do wyprowadzki.
+- Znęcanie się fizyczne lub psychiczne to przestępstwo zagrożone karą od 3 miesięcy do 5 lat.
+- Bezpłatna całodobowa Niebieska Linia: 800 120 002.
+> Zadbaj o bezpieczeństwo, zrób obdukcję, zachowaj wiadomości i zgłoś sprawę Policji lub ośrodkowi pomocy społecznej.
+? Sposób działania zależy od bieżącego zagrożenia. Najpierw bezpieczeństwo, potem formalności.
+@ ppd 11a | opuszczenia wspólnie zajmowanego mieszkania i jego bezpośredniego otoczenia
+@ kk 207 | Kto znęca się fizycznie lub psychicznie nad osobą najbliższą
+@ kpc 755_2 | nakazu i zakazu
+% Ogólnopolskie Pogotowie „Niebieska Linia” | https://www.niebieskalinia.info/
+
+# alimenty-rodzic | O | Czy muszę płacić alimenty na rodzica?
+~ dom opieki matki kto płaci; alimenty na ojca który mnie porzucił; obowiązek wobec rodziców; dps opłata dzieci; utrzymanie rodzica
+= Możesz być do tego zobowiązany, gdy rodzic jest w niedostatku, a Ty masz możliwości zarobkowe. Możesz się uchylić, jeśli żądanie jest sprzeczne z zasadami współżycia społecznego, np. rodzic porzucił rodzinę lub stosował przemoc.
+- Obowiązek obciąża krewnych w linii prostej i rodzeństwo.
+- Opłata za dom pomocy społecznej wynika z osobnych przepisów i ma własne zwolnienia.
+> Zbierz dowody dawnych relacji: wyroki, zaświadczenia, świadków.
+@ kro 128 | obciąża krewnych w linii prostej oraz rodzeństwo
+@ kro 133 | tylko ten, kto znajduje się w niedostatku
+@ kro 144_1 | jest sprzeczne z zasadami współżycia społecznego

@@ -1,0 +1,651 @@
+[
+ {
+  "id": "kp",
+  "eli": "DU/1974/141",
+  "name": "Kodeks pracy",
+  "short": "k.p.",
+  "title": "Ustawa z dnia 26 czerwca 1974 r. Kodeks pracy.",
+  "stamp": "2026-11-18",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1245.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-11-18",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19740240141",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1974/141/text/U/D19740141Lj.pdf",
+  "area": [
+   "praca"
+  ],
+  "count": 483,
+  "alive": 422,
+  "pending": 0
+ },
+ {
+  "id": "kc",
+  "eli": "DU/1964/93",
+  "name": "Kodeks cywilny",
+  "short": "k.c.",
+  "title": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny.",
+  "stamp": "2026-11-03",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 795.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-11-03",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+  "area": [
+   "cywilne"
+  ],
+  "count": 1296,
+  "alive": 1196,
+  "pending": 1
+ },
+ {
+  "id": "prd",
+  "eli": "DU/1997/602",
+  "name": "Prawo o ruchu drogowym",
+  "short": "p.r.d.",
+  "title": "Ustawa z dnia 20 czerwca 1997 r. - Prawo o ruchu drogowym.",
+  "stamp": "2026-12-22",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1251, z 2025 r. poz. 820, 1006, 1676, 1734, 1843, 1872, z 2026 r. poz. 180, 875, 982, 1073, 1466, 1646.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-22",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970980602",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1997/602/text/U/D19970602Lj.pdf",
+  "area": [
+   "drogowe"
+  ],
+  "count": 322,
+  "alive": 298,
+  "pending": 18
+ },
+ {
+  "id": "kro",
+  "eli": "DU/1964/59",
+  "name": "Kodeks rodzinny i opiekuńczy",
+  "short": "k.r.o.",
+  "title": "Ustawa z dnia 25 lutego 1964 r. - Kodeks rodzinny i opiekuńczy.",
+  "stamp": "2026-07-10",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 236.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-07-10",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640090059",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1964/59/text/U/D19640059Lj.pdf",
+  "area": [
+   "rodzinne",
+   "majatek"
+  ],
+  "count": 247,
+  "alive": 241,
+  "pending": 0
+ },
+ {
+  "id": "kpc",
+  "eli": "DU/1964/296",
+  "name": "Kodeks postępowania cywilnego",
+  "short": "k.p.c.",
+  "title": "Ustawa z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego.",
+  "stamp": "2026-12-09",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046, 1296, 1608.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-09",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640430296",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1964/296/text/U/D19640296Lj.pdf",
+  "area": [
+   "cywilne"
+  ],
+  "count": 2037,
+  "alive": 1910,
+  "pending": 2
+ },
+ {
+  "id": "kw",
+  "eli": "DU/1971/114",
+  "name": "Kodeks wykroczeń",
+  "short": "k.w.",
+  "title": "Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.",
+  "stamp": "2026-05-05",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 734, 1676, 1814, 1818, 1872.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-23",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19710120114",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1971/114/text/U/D19710114Lj.pdf",
+  "area": [
+   "drogowe"
+  ],
+  "count": 208,
+  "alive": 193,
+  "pending": 0
+ },
+ {
+  "id": "kpw",
+  "eli": "DU/2001/1148",
+  "name": "Kodeks postępowania w sprawach o wykroczenia",
+  "short": "k.p.w.",
+  "title": "Ustawa z dnia 24 sierpnia 2001 r - Kodeks postępowania w sprawach o wykroczenia.",
+  "stamp": "2026-10-21",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1336.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-15",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20011061148",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2001/1148/text/U/D20011148Lj.pdf",
+  "area": [
+   "drogowe"
+  ],
+  "count": 133,
+  "alive": 132,
+  "pending": 1
+ },
+ {
+  "id": "kk",
+  "eli": "DU/1997/553",
+  "name": "Kodeks karny",
+  "short": "k.k.",
+  "title": "Ustawa z dnia 6 czerwca 1997 r. - Kodeks karny.",
+  "stamp": "2026-11-23",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1342, 1466.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-11-23",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970880553",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1997/553/text/U/D19970553Lj.pdf",
+  "area": [
+   "karne"
+  ],
+  "count": 461,
+  "alive": 432,
+  "pending": 0
+ },
+ {
+  "id": "kpk",
+  "eli": "DU/1997/555",
+  "name": "Kodeks postępowania karnego",
+  "short": "k.p.k.",
+  "title": "Ustawa z dnia 6 czerwca 1997 r. - Kodeks postępowania karnego.",
+  "stamp": "2026-12-31",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882, 901, 1600, 1657.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-31",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970890555",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1997/555/text/U/D19970555Lj.pdf",
+  "area": [
+   "karne"
+  ],
+  "count": 963,
+  "alive": 929,
+  "pending": 49
+ },
+ {
+  "id": "ksh",
+  "eli": "DU/2000/1037",
+  "name": "Kodeks spółek handlowych",
+  "short": "k.s.h.",
+  "title": "Ustawa z dnia 15 września 2000 r. Kodeks spółek handlowych.",
+  "stamp": "2026-12-15",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 18, 96, z 2026 r. poz. 176, 187, 644, 1440.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-15",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20000941037",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2000/1037/text/U/D20001037Lj.pdf",
+  "area": [
+   "gospodarcze"
+  ],
+  "count": 943,
+  "alive": 920,
+  "pending": 36
+ },
+ {
+  "id": "pp",
+  "eli": "DU/2018/646",
+  "name": "Prawo przedsiębiorców",
+  "short": "pr. przeds.",
+  "title": "Ustawa z dnia 6 marca 2018 r. - Prawo przedsiębiorców",
+  "stamp": "2026-12-15",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1484, 1542.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-15",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000646",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2018/646/text/U/D20180646Lj.pdf",
+  "area": [
+   "gospodarcze"
+  ],
+  "count": 81,
+  "alive": 81,
+  "pending": 0
+ },
+ {
+  "id": "upp",
+  "eli": "DU/2009/417",
+  "name": "Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta",
+  "short": "u.p.p.",
+  "title": "Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta",
+  "stamp": "2026-07-02",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 581, z 2026 r. poz. 26, 791.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-30",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20090520417",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2009/417/text/U/D20090417Lj.pdf",
+  "area": [
+   "medyczne"
+  ],
+  "count": 99,
+  "alive": 99,
+  "pending": 0
+ },
+ {
+  "id": "uzl",
+  "eli": "DU/1997/152",
+  "name": "Ustawa o zawodach lekarza i lekarza dentysty",
+  "short": "u.z.l.",
+  "title": "Ustawa z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty",
+  "stamp": "2026-07-02",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 37, 203, 791.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-30",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970280152",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1997/152/text/U/D19970152Lj.pdf",
+  "area": [
+   "medyczne"
+  ],
+  "count": 178,
+  "alive": 160,
+  "pending": 0
+ },
+ {
+  "id": "udl",
+  "eli": "DU/2011/654",
+  "name": "Ustawa o działalności leczniczej",
+  "short": "u.d.l.",
+  "title": "Ustawa z dnia 15 kwietnia 2011 r. o działalności leczniczej",
+  "stamp": "2026-12-17",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 156, 972, 1607.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-30",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20111120654",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2011/654/text/U/D20110654Lj.pdf",
+  "area": [
+   "medyczne"
+  ],
+  "count": 181,
+  "alive": 179,
+  "pending": 3
+ },
+ {
+  "id": "upk",
+  "eli": "DU/2014/827",
+  "name": "Ustawa o prawach konsumenta",
+  "short": "u.p.k.",
+  "title": "Ustawa z dnia 30 maja 2014 r. o prawach konsumenta",
+  "stamp": "2026-10-29",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1244, 1353.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-10-29",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140000827",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2014/827/text/U/D20140827Lj.pdf",
+  "area": [
+   "konsumenckie"
+  ],
+  "count": 75,
+  "alive": 71,
+  "pending": 7
+ },
+ {
+  "id": "ukp",
+  "eli": "DU/2011/151",
+  "name": "Ustawa o kierujących pojazdami",
+  "short": "u.k.p.",
+  "title": "Ustawa z dnia 5 stycznia 2011 r. o kierujących pojazdami",
+  "stamp": "2026-11-20",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1226, 1676, 1872, z 2026 r. poz. 180, 187, 982, 1466.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-11-20",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20110300151",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2011/151/text/U/D20110151Lj.pdf",
+  "area": [
+   "drogowe"
+  ],
+  "count": 191,
+  "alive": 187,
+  "pending": 19
+ },
+ {
+  "id": "umw",
+  "eli": "DU/2002/1679",
+  "name": "Ustawa o minimalnym wynagrodzeniu za pracę",
+  "short": "u.m.w.p.",
+  "title": "Ustawa z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę.",
+  "stamp": "2024-12-16",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1773.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-09-15",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20022001679",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2002/1679/text/U/D20021679Lj.pdf",
+  "area": [
+   "praca"
+  ],
+  "count": 17,
+  "alive": 17,
+  "pending": 0
+ },
+ {
+  "id": "sus",
+  "eli": "DU/1998/887",
+  "name": "Ustawa o systemie ubezpieczeń społecznych",
+  "short": "u.s.u.s.",
+  "title": "Ustawa z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych.",
+  "stamp": "2026-12-21",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1474, 1556, 1605.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-21",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19981370887",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1998/887/text/U/D19980887Lj.pdf",
+  "area": [
+   "gospodarcze",
+   "praca"
+  ],
+  "count": 215,
+  "alive": 206,
+  "pending": 3
+ },
+ {
+  "id": "zas",
+  "eli": "DU/1999/636",
+  "name": "Ustawa o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa",
+  "short": "u.ś.p.",
+  "title": "Ustawa z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.",
+  "stamp": "2026-09-16",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 854, 1123.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-21",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19990600636",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1999/636/text/U/D19990636Lj.pdf",
+  "area": [
+   "praca",
+   "rodzinne"
+  ],
+  "count": 98,
+  "alive": 91,
+  "pending": 1
+ },
+ {
+  "id": "kpa",
+  "eli": "DU/1960/168",
+  "name": "Kodeks postępowania administracyjnego",
+  "short": "k.p.a.",
+  "title": "Ustawa z dnia 14 czerwca 1960 r. Kodeks postępowania administracyjnego.",
+  "stamp": "2025-12-12",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1691.",
+  "asOf": "2027-01-01",
+  "changeDate": "2025-12-12",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19600300168",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1960/168/text/U/D19600168Lj.pdf",
+  "area": [
+   "administracyjne"
+  ],
+  "count": 306,
+  "alive": 297,
+  "pending": 0
+ },
+ {
+  "id": "opl",
+  "eli": "DU/2001/733",
+  "name": "Ustawa o ochronie praw lokatorów",
+  "short": "u.o.p.l.",
+  "title": "Ustawa z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego.",
+  "stamp": "2023-04-26",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 725.",
+  "asOf": "2027-01-01",
+  "changeDate": "2024-03-15",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010710733",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2001/733/text/U/D20010733Lj.pdf",
+  "area": [
+   "cywilne"
+  ],
+  "count": 78,
+  "alive": 73,
+  "pending": 0
+ },
+ {
+  "id": "pu",
+  "eli": "DU/2003/535",
+  "name": "Prawo upadłościowe",
+  "short": "p.u.",
+  "title": "Ustawa z dnia 28 lutego 2003 r. Prawo upadłościowe",
+  "stamp": "2026-10-09",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 913, 1206.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-10-09",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20030600535",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2003/535/text/U/D20030535Lj.pdf",
+  "area": [
+   "gospodarcze"
+  ],
+  "count": 602,
+  "alive": 554,
+  "pending": 2
+ },
+ {
+  "id": "ppd",
+  "eli": "DU/2005/1493",
+  "name": "Ustawa o przeciwdziałaniu przemocy domowej",
+  "short": "u.p.p.d.",
+  "title": "Ustawa z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej",
+  "stamp": "2026-02-27",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1673, z 2026 r. poz. 160.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-09-16",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20051801493",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2005/1493/text/U/D20051493Lj.pdf",
+  "area": [
+   "rodzinne"
+  ],
+  "count": 43,
+  "alive": 39,
+  "pending": 0
+ },
+ {
+  "id": "znk",
+  "eli": "DU/1993/211",
+  "name": "Ustawa o zwalczaniu nieuczciwej konkurencji",
+  "short": "u.z.n.k.",
+  "title": "Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji.",
+  "stamp": "2026-01-30",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 85.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-01-30",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19930470211",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1993/211/text/U/D19930211Lj.pdf",
+  "area": [
+   "gospodarcze"
+  ],
+  "count": 51,
+  "alive": 45,
+  "pending": 0
+ },
+ {
+  "id": "tzt",
+  "eli": "DU/2013/403",
+  "name": "Ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych",
+  "short": "u.p.n.o.",
+  "title": "Ustawa z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych",
+  "stamp": "2023-09-27",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1790",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-16",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130000403",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2013/403/text/U/D20130403Lj.pdf",
+  "area": [
+   "gospodarcze"
+  ],
+  "count": 58,
+  "alive": 57,
+  "pending": 0
+ },
+ {
+  "id": "psd",
+  "eli": "DU/1983/207",
+  "name": "Ustawa o podatku od spadków i darowizn",
+  "short": "u.p.s.d.",
+  "title": "Ustawa z dnia 28 lipca 1983 r. o podatku od spadków i darowizn.",
+  "stamp": "2026-06-18",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 478, 775.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-10-16",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19830450207",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1983/207/text/U/D19830207Lj.pdf",
+  "area": [
+   "spadkowe"
+  ],
+  "count": 28,
+  "alive": 26,
+  "pending": 0
+ },
+ {
+  "id": "ksc",
+  "eli": "DU/2005/1398",
+  "name": "Ustawa o kosztach sądowych w sprawach cywilnych",
+  "short": "u.k.s.c.",
+  "title": "Ustawa z dnia 28 lipca 2005 r. o kosztach sądowych w sprawach cywilnych",
+  "stamp": "2026-11-09",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1228, z 2026 r. poz. 346, 473, 1003.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-11-09",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20051671398",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2005/1398/text/U/D20051398Lj.pdf",
+  "area": [
+   "cywilne"
+  ],
+  "count": 172,
+  "alive": 169,
+  "pending": 3
+ },
+ {
+  "id": "zgr",
+  "eli": "DU/2003/844",
+  "name": "Ustawa o szczególnych zasadach rozwiązywania stosunków pracy z przyczyn niedotyczących pracowników",
+  "short": "u.z.g.",
+  "title": "Ustawa z dnia 13 marca 2003 r. o szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przyczyn niedotyczących pracowników.",
+  "stamp": "2026-09-14",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1195.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-09-14",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20030900844",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2003/844/text/U/D20030844Lj.pdf",
+  "area": [
+   "praca"
+  ],
+  "count": 15,
+  "alive": 15,
+  "pending": 0
+ },
+ {
+  "id": "uuo",
+  "eli": "DU/2003/1152",
+  "name": "Ustawa o ubezpieczeniach obowiązkowych, UFG i PBUK",
+  "short": "u.u.o.",
+  "title": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+  "stamp": "2026-07-28",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 783.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-07-28",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2003/1152/text/U/D20031152Lj.pdf",
+  "area": [
+   "drogowe"
+  ],
+  "count": 191,
+  "alive": 184,
+  "pending": 0
+ },
+ {
+  "id": "pip",
+  "eli": "DU/2007/589",
+  "name": "Ustawa o Państwowej Inspekcji Pracy",
+  "short": "u.PIP",
+  "title": "Ustawa z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy",
+  "stamp": "2026-07-31",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1712, z 2025 r. poz. 321, 368, 620, 769, z 2026 r. poz. 160, 473.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-15",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20070890589",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2007/589/text/U/D20070589Lj.pdf",
+  "area": [
+   "praca"
+  ],
+  "count": 120,
+  "alive": 118,
+  "pending": 0
+ },
+ {
+  "id": "wl",
+  "eli": "DU/1994/388",
+  "name": "Ustawa o własności lokali",
+  "short": "u.w.l.",
+  "title": "Ustawa z dnia 24 czerwca 1994 r. o własności lokali.",
+  "stamp": "2026-07-16",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 232.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-23",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19940850388",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1994/388/text/U/D19940388Lj.pdf",
+  "area": [
+   "cywilne"
+  ],
+  "count": 39,
+  "alive": 39,
+  "pending": 0
+ },
+ {
+  "id": "op",
+  "eli": "DU/1997/926",
+  "name": "Ordynacja podatkowa",
+  "short": "o.p.",
+  "title": "Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa.",
+  "stamp": "2026-12-15",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098, 1154, 1206, 1542.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-29",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19971370926",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1997/926/text/U/D19970926Lj.pdf",
+  "area": [
+   "gospodarcze"
+  ],
+  "count": 787,
+  "alive": 724,
+  "pending": 4
+ },
+ {
+  "id": "npp",
+  "eli": "DU/2015/1255",
+  "name": "Ustawa o nieodpłatnej pomocy prawnej",
+  "short": "u.n.p.p.",
+  "title": "Ustawa z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej",
+  "stamp": "2026-01-27",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 44.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-09-29",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001255",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2015/1255/text/U/D20151255Lj.pdf",
+  "area": [
+   "administracyjne"
+  ],
+  "count": 36,
+  "alive": 35,
+  "pending": 0
+ },
+ {
+  "id": "uodo",
+  "eli": "DU/2018/1000",
+  "name": "Ustawa o ochronie danych osobowych",
+  "short": "u.o.d.o.",
+  "title": "Ustawa z dnia 10 maja 2018 r. o ochronie danych osobowych",
+  "stamp": "2026-11-09",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2019 r. poz. 1781, z 2026 r. poz. 252, 548, 1003.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-11-09",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180001000",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2018/1000/text/U/D20181000Lj.pdf",
+  "area": [
+   "dane"
+  ],
+  "count": 132,
+  "alive": 132,
+  "pending": 0
+ }
+]

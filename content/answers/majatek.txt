@@ -1,0 +1,93 @@
+# intercyza | P | Jak ustanowić rozdzielność majątkową?
+~ intercyza u notariusza; rozdzielność majątkowa przed ślubem; umowa majątkowa małżeńska; ile kosztuje intercyza; rozdzielność w trakcie małżeństwa; czy potrzebna zgoda żony na rozdzielność
+= Zawierasz z małżonkiem umowę u notariusza, przed ślubem albo w trakcie małżeństwa. Od tej chwili każde ma własny majątek i samodzielnie nim zarządza.
+- Można też wspólność rozszerzyć, ograniczyć albo wybrać rozdzielność z wyrównaniem dorobków.
+- Umowa działa na przyszłość. To, co było wspólne, pozostaje Waszą współwłasnością do czasu podziału.
+- Wobec innych osób, np. wierzycieli, możesz się na nią powołać tylko, gdy wiedzieli o niej i o jej rodzaju.
+> Przed większą umową lub kredytem poinformuj kontrahenta o rozdzielności i zachowaj dowód.
+? Gdy jedno z małżonków się nie zgadza, zostaje droga sądowa.
+@ kro 47 | Małżonkowie mogą przez umowę zawartą w formie aktu notarialnego
+@ kro 47_1 | gdy jej zawarcie oraz rodzaj były tym osobom wiadome
+@ kro 51 | każdy z małżonków zachowuje zarówno majątek
+
+# rozdzielnosc-sad | P | Czy sąd może ustanowić rozdzielność bez zgody małżonka?
+~ przymusowa rozdzielność majątkowa; mąż zadłuża rodzinę; żona nie chce rozdzielności; rozdzielność z datą wsteczną; hazard męża rozdzielność; separacja faktyczna majątek
+= Tak, z ważnych powodów, na żądanie jednego z małżonków. Typowe przykłady to trwonienie majątku, zadłużanie się i życie w rozłączeniu.
+- Sąd wskazuje datę w wyroku. W wyjątkowych wypadkach może być wcześniejsza niż dzień złożenia pozwu.
+- Żądać może też wierzyciel, który uprawdopodobni, że egzekucja wymaga podziału majątku wspólnego.
+- Opłata od pozwu wynosi 200 zł.
+> Zbierz dowody: umowy pożyczek, wyciągi, świadków, potwierdzenie osobnego zamieszkania.
+? Ocena „ważnych powodów” i daty wstecznej zależy od dowodów w konkretnej sprawie.
+@ kro 52 | Z ważnych powodów każdy z małżonków może żądać ustanowienia przez sąd rozdzielności majątkowej
+@ kro 52 | z dniem wcześniejszym niż dzień wytoczenia powództwa
+@ ksc 27 | ustanowienie przez sąd rozdzielności majątkowej
+
+# majatek-wspolny | P | Co należy do majątku wspólnego, a co jest tylko moje?
+~ czy darowizna od rodziców jest wspólna; mieszkanie sprzed ślubu; pensja żony majątek wspólny; spadek a małżeństwo; oszczędności w małżeństwie; majątek osobisty co to
+= Wspólne jest to, co nabyliście w trakcie małżeństwa, w tym pensje i dochody z firm. Osobiste są m.in. rzeczy sprzed ślubu, spadki i darowizny, chyba że darczyńca postanowił inaczej.
+- Dochody z majątku osobistego, np. czynsz z mieszkania sprzed ślubu, są wspólne.
+- Rzecz kupiona za majątek osobisty też jest co do zasady osobista, ale trzeba umieć to wykazać.
+> Przy większym zakupie z pieniędzy osobistych wpisz źródło finansowania do aktu notarialnego i zachowaj przelewy.
+@ kro 31 | obejmująca przedmioty majątkowe nabyte w czasie jej trwania
+@ kro 31 | dochody z majątku wspólnego, jak również z majątku osobistego każdego z małżonków
+@ kro 33 | nabyte przez dziedziczenie, zapis lub darowiznę
+@ kro 33 | nabyte w zamian za składniki majątku osobistego
+
+# dlugi-malzonka | P | Czy odpowiadam za długi męża lub żony?
+~ komornik za długi męża; kredyt żony bez mojej zgody; długi firmowe małżonka; zajęcie wspólnego konta za dług męża; zgoda małżonka na pożyczkę; komornik zajął konto żony
+= Za dług zaciągnięty bez Twojej zgody wierzyciel nie sięgnie do całego majątku wspólnego, ale może egzekwować z majątku osobistego małżonka i jego zarobków. Gdy wyraziłeś zgodę, może sięgnąć także do majątku wspólnego.
+- Za zwykłe potrzeby rodziny, np. czynsz i jedzenie, odpowiadacie solidarnie.
+- Przy długu firmowym egzekucja może objąć przedsiębiorstwo należące do majątku wspólnego.
+> Sprawdź, czy podpisałeś zgodę, poręczenie lub samą umowę. Gdy komornik zajął Twoją rzecz, działaj szybko.
+! 1 miesiąc od dowiedzenia się o naruszeniu na powództwo o zwolnienie spod egzekucji
+? Podatki mają osobne zasady. Jeśli kredyt podpisaliście razem, oboje jesteście dłużnikami.
+@ kro 41 | wierzyciel może żądać zaspokojenia także z majątku wspólnego małżonków
+@ kro 41 | bez zgody drugiego małżonka
+@ kro 30 | odpowiedzialni solidarnie za zobowiązania zaciągnięte przez jednego z nich
+@ kpc 841 | w terminie miesiąca od dnia dowiedzenia się o naruszeniu prawa
+
+# zgoda-malzonka | P | Na jakie czynności potrzebna jest zgoda małżonka?
+~ sprzedaż mieszkania bez zgody żony; mąż sprzedał działkę; darowizna ze wspólnego majątku; czy muszę mieć zgodę męża; kupno nieruchomości zgoda małżonka
+= Zgoda jest potrzebna do sprzedaży, obciążenia i kupna nieruchomości z majątku wspólnego, oddania jej do używania, zbycia lub kupna przedsiębiorstwa oraz większych darowizn.
+- Ważność umowy bez zgody zależy od jej potwierdzenia przez drugiego małżonka. Jednostronna czynność bez zgody jest nieważna.
+- Samochód lub sprzęt każde może co do zasady sprzedać samodzielnie.
+> Możesz sprzeciwić się planowanej czynności. Zawiadom o sprzeciwie także drugą stronę umowy.
+? Przy rozdzielności zgoda nie jest potrzebna.
+@ kro 37 | Zgoda drugiego małżonka jest potrzebna do dokonania
+@ kro 37 | bez wymaganej zgody drugiego, zależy od potwierdzenia umowy przez drugiego małżonka
+@ kro 36_1 | Małżonek może sprzeciwić się czynności zarządu majątkiem wspólnym
+
+# podzial-majatku | P | Jak podzielić majątek po rozwodzie lub rozdzielności?
+~ podział majątku wspólnego; kto dostanie mieszkanie po rozwodzie; nierówne udziały; ile kosztuje podział majątku; spłata małżonka; kredyt hipoteczny po rozwodzie; rozliczenie nakładów na dom
+= Umową (przy nieruchomości u notariusza) albo w sądzie. Udziały są równe, chyba że z ważnych powodów i przy różnym wkładzie sąd ustali inaczej.
+- W sądzie płacisz 1000 zł, a przy zgodnym projekcie 300 zł.
+- Rozliczacie też nakłady między majątkiem wspólnym a osobistym.
+- Podział nie zmienia umowy z bankiem. Kredyt nadal spłacacie oboje, chyba że bank zwolni jedno z Was.
+> Zrób listę składników z wartościami i dowodami zakupu. Najpierw spróbuj ugody lub mediacji.
+? Podział jest możliwy dopiero po ustaniu wspólności.
+@ kro 43 | Oboje małżonkowie mają równe udziały w majątku wspólnym
+@ kro 45 | wydatki i nakłady poczynione z majątku wspólnego na jego majątek osobisty
+@ ksc 38 | pobiera się opłatę stałą w kwocie 300 złotych
+@ kpc 567 | nierównych udziałów
+
+# rozdzielnosc-a-firma | O | Czy rozdzielność ochroni rodzinę przed długami mojej firmy?
+~ intercyza a działalność gospodarcza; ochrona majątku przed wierzycielami firmy; JDG rozdzielność; przepisanie majątku na żonę przed upadłością; zus a rozdzielność; podatki a intercyza
+= Częściowo. Chroni majątek drugiego małżonka przed przyszłymi długami firmy, ale nie działa na zobowiązania podatkowe sprzed umowy ani wobec wierzyciela, który nie wiedział o rozdzielności.
+- W upadłości umowa jest skuteczna wobec masy tylko, gdy zawarto ją co najmniej 2 lata przed wnioskiem.
+- Przepisanie majątku z pokrzywdzeniem wierzycieli można podważyć skargą pauliańską przez 5 lat.
+- Za zwykłe potrzeby rodziny nadal odpowiadacie solidarnie.
+> Ustanów rozdzielność, zanim pojawią się długi, i informuj o niej kontrahentów w umowach.
+? Przy dużym ryzyku rozważ też formę działalności, np. spółkę z o.o.
+@ pu 126 | co najmniej dwa lata przed dniem złożenia wniosku o ogłoszenie upadłości
+@ op 29 | nie odnoszą się do zobowiązań podatkowych powstałych przed dniem
+@ kro 47_1 | gdy jej zawarcie oraz rodzaj były tym osobom wiadome
+@ kc 534 | po upływie lat pięciu
+
+# wyrownanie-dorobkow | O | Na czym polega rozdzielność z wyrównaniem dorobków?
+~ rozdzielność z wyrównaniem; dorobek małżonka; żona nie pracuje a rozdzielność; sprawiedliwa intercyza
+= W trakcie małżeństwa majątki są osobne, ale po ustaniu rozdzielności ten, kto zyskał mniej, może żądać wyrównania dorobków. Dorobek to wzrost wartości majątku od zawarcia umowy.
+- Chroni małżonka, który zajmuje się domem, a jednocześnie oddziela go od długów drugiego.
+- Z ważnych powodów można żądać zmniejszenia wyrównania.
+> Przy podpisaniu umowy spiszcie stan majątku obojga. To punkt wyjścia do rozliczenia.
+@ kro 51_3 | Dorobkiem każdego z małżonków jest wzrost wartości jego majątku po zawarciu umowy majątkowej
+@ kro 51_4 | może żądać wyrównania dorobków
