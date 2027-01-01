@@ -1,54 +1,977 @@
 [
-{"to":["zwolnienie","wypowiedzenie"],"from":["zwolnil","wywalil","wyrzucil z pracy","wylal","stracil prace","utrata pracy","zwalniaja"]},
-{"to":["zwolnienie lekarskie","l4"],"from":["chorobowe","zwolnienie lekarskie","choruje","l4","zwolnienie od lekarza"]},
-{"to":["dyscyplinarka","dyscyplinarne"],"from":["art 52","52","bez wypowiedzenia","dyscyplinarka"]},
-{"to":["wynagrodzenie","wyplata"],"from":["pensja","wyplata","kasa za prace","pobory","wynagrodzenie"]},
-{"to":["mobbing","ponizanie"],"from":["wydziera","wyzywa szef","ponizan","gnebi","szykanuje","dreczy"]},
-{"to":["pracodawca"],"from":["szef","kierownik","firma zwalnia","przelozony","szefowa"]},
-{"to":["szkoda","odszkodowanie"],"from":["zniszczyl","uszkodzil","rozbil","zepsul"]},
-{"to":["dlug","pozyczka"],"from":["nie oddaje","pozyczyl","winien","zalega"]},
-{"to":["wykonawca","remont"],"from":["ekipa","budowlaniec","majster","fachowiec","remont"]},
-{"to":["nakaz zaplaty","sprzeciw"],"from":["epu","sad lublin","list z sadu","nakaz"]},
-{"to":["eksmisja","lokator"],"from":["wyrzucic lokatora","niechciany lokator","nie chce wyprowadzic","pozbyc lokatora"]},
-{"to":["najem","mieszkanie"],"from":["wynajmuje","wynajem","stancja","kawalerka","najemca"]},
-{"to":["wlasciciel"],"from":["wynajmujacy","landlord","wlascicielka"]},
-{"to":["oczernianie","znieslawienie"],"from":["klamstwa","pomowienie","obraza","hejt","oczernia","szkaluje","znieslawienie"]},
-{"to":["samochod"],"from":["auto","fura","pojazd","bmw","audi","wrak"]},
-{"to":["kolizja"],"from":["stluczka","stuknal","wjechal we mnie","otarcie","zarysowal","obtarl"]},
-{"to":["alkohol","promile"],"from":["piwo","wypil","promil","alkomat","wodka","pijany"]},
-{"to":["predkosc","mandat"],"from":["radar","za szybko","przekroczenie predkosci","fotoradar"]},
-{"to":["malzonek"],"from":["maz","zona","malzonek"]},
-{"to":["rozwod"],"from":["rozwiesc","rozejsc","rozstac","rozstanie"]},
-{"to":["dziecko"],"from":["syn","corka","nastolatka","maly","dzieci"]},
-{"to":["kontakty"],"from":["widzenia","weekend z dzieckiem","nie daje syna","nie daje dziecka","nie daje corki","odwiedziny"]},
-{"to":["testament"],"from":["ostatnia wola","zapisal siostrze","zapisal bratu","zapisal w spadku"]},
-{"to":["spadek","zmarly"],"from":["umarl","zmarl","smierc","odziedziczyl","po ojcu","po mamie","po tacie"]},
-{"to":["odrzucenie spadku","dlugi spadkowe"],"from":["umarl dlugi","zmarl dlugi","dlugi po ojcu","dlug po zmarlym"]},
-{"to":["darowizna"],"from":["przepisal","podarowal","dostalem od rodzicow","dostalam od rodzicow"]},
-{"to":["spolka zoo","zarzad"],"from":["prezes","w zarzadzie","czlonek zarzadu"]},
-{"to":["faktura","termin platnosci"],"from":["kontrahent nie placi","klient nie placi","zator platniczy"]},
-{"to":["upadlosc konsumencka"],"from":["zbankrutowac","bankructwo","niewyplacalny","nie dam rady splacic"]},
-{"to":["dokumentacja medyczna"],"from":["historia choroby","wypis","wyniki badan","karta pacjenta"]},
-{"to":["blad medyczny"],"from":["zle zoperowal","zle leczenie","powiklania","blad lekarza","zaszyli"]},
-{"to":["porod"],"from":["porodowka","rodzic w szpitalu"]},
-{"to":["reklamacja","wada"],"from":["zepsul","nie dziala","popsul","uszkodzony towar","psuje","wadliwy"]},
-{"to":["zwrot","14 dni"],"from":["oddac do sklepu","zwrocic","chce oddac","za male","nie pasuje"]},
-{"to":["sklep internetowy"],"from":["allegro","zamowil w internecie","zalando","temu","amazon","online"]},
-{"to":["oszustwo"],"from":["oszukal","naciagnal","wyludzil","cegla","scam","phishing","blik"]},
-{"to":["nekanie","stalking"],"from":["stalker","chodzi za mna","przesladuje","wypisuje","nachodzi","neka"]},
-{"to":["pobicie"],"from":["pobil","zlamany nos","uderzyl","bojka"]},
-{"to":["kradziez"],"from":["ukradl","okradl","zlodziej","zginal portfel","okradziony"]},
-{"to":["zatarcie skazania"],"from":["krk","karany","niekaralnosc","kartoteka"]},
-{"to":["przesluchanie"],"from":["wezwanie na komende","wzywa policja","policja wzywa","komenda"]},
-{"to":["urzad"],"from":["gmina","starostwo","mops","zus","skarbowka"]},
-{"to":["urzad skarbowy","podatek"],"from":["skarbowka","us","fiskus"]},
-{"to":["list polecony","awizo","doreczenie"],"from":["polecony","nie odebralem","awizo"]},
-{"to":["bezplatna pomoc prawna"],"from":["za darmo","darmowy prawnik","nie stac na adwokata","nie mam na prawnika","darmowa"]},
-{"to":["rozdzielnosc majatkowa","intercyza"],"from":["intercyza","rozdzielnosc"]},
-{"to":["umowa b2b","samozatrudnienie"],"from":["b2b","kontrakt","samozatrudnienie"]},
-{"to":["mieszkanie"],"from":["lokal","dom","kawalerka"]},
-{"to":["alimenty"],"from":["alimenty","nie lozy na dziecko","placi na dziecko"]},
-{"to":["odprawa","zwolnienia grupowe"],"from":["redukcja","likwidacja","zamykaja","restrukturyzacja"]},
-{"to":["egzekucja","komornik"],"from":["zajecie konta","zajal konto","komornik","egzekucja","zajecie"]},
-{"to":["dane osobowe","rodo"],"from":["numer telefonu","spam","dane","wyciek danych"]}
+ {
+  "to": [
+   "zwolnienie",
+   "wypowiedzenie"
+  ],
+  "from": [
+   "zwolnil",
+   "wywalil",
+   "wyrzucil z pracy",
+   "wylal",
+   "stracil prace",
+   "utrata pracy",
+   "zwalniaja"
+  ]
+ },
+ {
+  "to": [
+   "zwolnienie lekarskie",
+   "l4"
+  ],
+  "from": [
+   "chorobowe",
+   "zwolnienie lekarskie",
+   "choruje",
+   "l4",
+   "zwolnienie od lekarza"
+  ]
+ },
+ {
+  "to": [
+   "dyscyplinarka",
+   "dyscyplinarne"
+  ],
+  "from": [
+   "art 52",
+   "52",
+   "bez wypowiedzenia",
+   "dyscyplinarka"
+  ]
+ },
+ {
+  "to": [
+   "wynagrodzenie",
+   "wyplata"
+  ],
+  "from": [
+   "pensja",
+   "wyplata",
+   "kasa za prace",
+   "pobory",
+   "wynagrodzenie"
+  ]
+ },
+ {
+  "to": [
+   "mobbing",
+   "ponizanie"
+  ],
+  "from": [
+   "wydziera",
+   "wyzywa szef",
+   "ponizan",
+   "gnebi",
+   "szykanuje",
+   "dreczy"
+  ]
+ },
+ {
+  "to": [
+   "pracodawca"
+  ],
+  "from": [
+   "szef",
+   "kierownik",
+   "firma zwalnia",
+   "przelozony",
+   "szefowa"
+  ]
+ },
+ {
+  "to": [
+   "szkoda",
+   "odszkodowanie"
+  ],
+  "from": [
+   "zniszczyl",
+   "uszkodzil",
+   "rozbil",
+   "zepsul"
+  ]
+ },
+ {
+  "to": [
+   "dlug",
+   "pozyczka"
+  ],
+  "from": [
+   "nie oddaje",
+   "pozyczyl",
+   "winien",
+   "zalega"
+  ]
+ },
+ {
+  "to": [
+   "wykonawca",
+   "remont"
+  ],
+  "from": [
+   "ekipa",
+   "budowlaniec",
+   "majster",
+   "fachowiec",
+   "remont"
+  ]
+ },
+ {
+  "to": [
+   "nakaz zaplaty",
+   "sprzeciw"
+  ],
+  "from": [
+   "epu",
+   "sad lublin",
+   "list z sadu",
+   "nakaz"
+  ]
+ },
+ {
+  "to": [
+   "eksmisja",
+   "lokator"
+  ],
+  "from": [
+   "wyrzucic lokatora",
+   "niechciany lokator",
+   "nie chce wyprowadzic",
+   "pozbyc lokatora"
+  ]
+ },
+ {
+  "to": [
+   "najem",
+   "mieszkanie"
+  ],
+  "from": [
+   "wynajmuje",
+   "wynajem",
+   "stancja",
+   "kawalerka",
+   "najemca"
+  ]
+ },
+ {
+  "to": [
+   "wlasciciel"
+  ],
+  "from": [
+   "wynajmujacy",
+   "landlord",
+   "wlascicielka"
+  ]
+ },
+ {
+  "to": [
+   "oczernianie",
+   "znieslawienie"
+  ],
+  "from": [
+   "klamstwa",
+   "pomowienie",
+   "obraza",
+   "hejt",
+   "oczernia",
+   "szkaluje",
+   "znieslawienie"
+  ]
+ },
+ {
+  "to": [
+   "samochod"
+  ],
+  "from": [
+   "auto",
+   "fura",
+   "pojazd",
+   "bmw",
+   "audi",
+   "wrak"
+  ]
+ },
+ {
+  "to": [
+   "kolizja"
+  ],
+  "from": [
+   "stluczka",
+   "stuknal",
+   "wjechal we mnie",
+   "otarcie",
+   "zarysowal",
+   "obtarl"
+  ]
+ },
+ {
+  "to": [
+   "alkohol",
+   "promile"
+  ],
+  "from": [
+   "piwo",
+   "wypil",
+   "promil",
+   "alkomat",
+   "wodka",
+   "pijany"
+  ]
+ },
+ {
+  "to": [
+   "predkosc",
+   "mandat"
+  ],
+  "from": [
+   "radar",
+   "za szybko",
+   "przekroczenie predkosci",
+   "fotoradar"
+  ]
+ },
+ {
+  "to": [
+   "malzonek"
+  ],
+  "from": [
+   "maz",
+   "zona",
+   "malzonek"
+  ]
+ },
+ {
+  "to": [
+   "rozwod"
+  ],
+  "from": [
+   "rozwiesc",
+   "rozejsc",
+   "rozstac",
+   "rozstanie"
+  ]
+ },
+ {
+  "to": [
+   "dziecko"
+  ],
+  "from": [
+   "syn",
+   "corka",
+   "nastolatka",
+   "maly",
+   "dzieci"
+  ]
+ },
+ {
+  "to": [
+   "kontakty"
+  ],
+  "from": [
+   "widzenia",
+   "weekend z dzieckiem",
+   "nie daje syna",
+   "nie daje dziecka",
+   "nie daje corki",
+   "odwiedziny"
+  ]
+ },
+ {
+  "to": [
+   "testament"
+  ],
+  "from": [
+   "ostatnia wola",
+   "zapisal siostrze",
+   "zapisal bratu",
+   "zapisal w spadku"
+  ]
+ },
+ {
+  "to": [
+   "spadek",
+   "zmarly"
+  ],
+  "from": [
+   "umarl",
+   "zmarl",
+   "smierc",
+   "odziedziczyl",
+   "po ojcu",
+   "po mamie",
+   "po tacie"
+  ]
+ },
+ {
+  "to": [
+   "odrzucenie spadku",
+   "dlugi spadkowe"
+  ],
+  "from": [
+   "umarl dlugi",
+   "zmarl dlugi",
+   "dlugi po ojcu",
+   "dlug po zmarlym"
+  ]
+ },
+ {
+  "to": [
+   "darowizna"
+  ],
+  "from": [
+   "przepisal",
+   "podarowal",
+   "dostalem od rodzicow",
+   "dostalam od rodzicow"
+  ]
+ },
+ {
+  "to": [
+   "spolka zoo",
+   "zarzad"
+  ],
+  "from": [
+   "prezes",
+   "w zarzadzie",
+   "czlonek zarzadu"
+  ]
+ },
+ {
+  "to": [
+   "faktura",
+   "termin platnosci"
+  ],
+  "from": [
+   "kontrahent nie placi",
+   "klient nie placi",
+   "zator platniczy"
+  ]
+ },
+ {
+  "to": [
+   "upadlosc konsumencka"
+  ],
+  "from": [
+   "zbankrutowac",
+   "bankructwo",
+   "niewyplacalny",
+   "nie dam rady splacic"
+  ]
+ },
+ {
+  "to": [
+   "dokumentacja medyczna"
+  ],
+  "from": [
+   "historia choroby",
+   "wypis",
+   "wyniki badan",
+   "karta pacjenta"
+  ]
+ },
+ {
+  "to": [
+   "blad medyczny"
+  ],
+  "from": [
+   "zle zoperowal",
+   "zle leczenie",
+   "powiklania",
+   "blad lekarza",
+   "zaszyli"
+  ]
+ },
+ {
+  "to": [
+   "porod"
+  ],
+  "from": [
+   "porodowka",
+   "rodzic w szpitalu"
+  ]
+ },
+ {
+  "to": [
+   "reklamacja",
+   "wada"
+  ],
+  "from": [
+   "zepsul",
+   "nie dziala",
+   "popsul",
+   "uszkodzony towar",
+   "psuje",
+   "wadliwy"
+  ]
+ },
+ {
+  "to": [
+   "zwrot",
+   "14 dni"
+  ],
+  "from": [
+   "oddac do sklepu",
+   "zwrocic",
+   "chce oddac",
+   "za male",
+   "nie pasuje"
+  ]
+ },
+ {
+  "to": [
+   "sklep internetowy"
+  ],
+  "from": [
+   "allegro",
+   "zamowil w internecie",
+   "zalando",
+   "temu",
+   "amazon",
+   "online"
+  ]
+ },
+ {
+  "to": [
+   "oszustwo"
+  ],
+  "from": [
+   "oszukal",
+   "naciagnal",
+   "wyludzil",
+   "cegla",
+   "scam",
+   "phishing",
+   "blik"
+  ]
+ },
+ {
+  "to": [
+   "nekanie",
+   "stalking"
+  ],
+  "from": [
+   "stalker",
+   "chodzi za mna",
+   "przesladuje",
+   "wypisuje",
+   "nachodzi",
+   "neka"
+  ]
+ },
+ {
+  "to": [
+   "pobicie"
+  ],
+  "from": [
+   "pobil",
+   "zlamany nos",
+   "uderzyl",
+   "bojka"
+  ]
+ },
+ {
+  "to": [
+   "kradziez"
+  ],
+  "from": [
+   "ukradl",
+   "okradl",
+   "zlodziej",
+   "zginal portfel",
+   "okradziony"
+  ]
+ },
+ {
+  "to": [
+   "zatarcie skazania"
+  ],
+  "from": [
+   "krk",
+   "karany",
+   "niekaralnosc",
+   "kartoteka"
+  ]
+ },
+ {
+  "to": [
+   "przesluchanie"
+  ],
+  "from": [
+   "wezwanie na komende",
+   "wzywa policja",
+   "policja wzywa",
+   "komenda"
+  ]
+ },
+ {
+  "to": [
+   "urzad"
+  ],
+  "from": [
+   "gmina",
+   "starostwo",
+   "mops",
+   "zus",
+   "skarbowka"
+  ]
+ },
+ {
+  "to": [
+   "urzad skarbowy",
+   "podatek"
+  ],
+  "from": [
+   "skarbowka",
+   "us",
+   "fiskus"
+  ]
+ },
+ {
+  "to": [
+   "list polecony",
+   "awizo",
+   "doreczenie"
+  ],
+  "from": [
+   "polecony",
+   "nie odebralem",
+   "awizo"
+  ]
+ },
+ {
+  "to": [
+   "bezplatna pomoc prawna"
+  ],
+  "from": [
+   "za darmo",
+   "darmowy prawnik",
+   "nie stac na adwokata",
+   "nie mam na prawnika",
+   "darmowa"
+  ]
+ },
+ {
+  "to": [
+   "rozdzielnosc majatkowa",
+   "intercyza"
+  ],
+  "from": [
+   "intercyza",
+   "rozdzielnosc"
+  ]
+ },
+ {
+  "to": [
+   "umowa b2b",
+   "samozatrudnienie"
+  ],
+  "from": [
+   "b2b",
+   "kontrakt",
+   "samozatrudnienie"
+  ]
+ },
+ {
+  "to": [
+   "mieszkanie"
+  ],
+  "from": [
+   "lokal",
+   "dom",
+   "kawalerka"
+  ]
+ },
+ {
+  "to": [
+   "alimenty"
+  ],
+  "from": [
+   "alimenty",
+   "nie lozy na dziecko",
+   "placi na dziecko"
+  ]
+ },
+ {
+  "to": [
+   "odprawa",
+   "zwolnienia grupowe"
+  ],
+  "from": [
+   "redukcja",
+   "likwidacja",
+   "zamykaja",
+   "restrukturyzacja"
+  ]
+ },
+ {
+  "to": [
+   "egzekucja",
+   "komornik"
+  ],
+  "from": [
+   "zajecie konta",
+   "zajal konto",
+   "komornik",
+   "egzekucja",
+   "zajecie"
+  ]
+ },
+ {
+  "to": [
+   "dane osobowe",
+   "rodo"
+  ],
+  "from": [
+   "numer telefonu",
+   "spam",
+   "dane",
+   "wyciek danych"
+  ]
+ },
+ {
+  "to": [
+   "wyplata",
+   "wynagrodzenie"
+  ],
+  "from": [
+   "wyplacil",
+   "nie wyplaca",
+   "niewyplacenie",
+   "wyplacic"
+  ]
+ },
+ {
+  "to": [
+   "dodatkowa praca",
+   "nadgodziny"
+  ],
+  "from": [
+   "godzin dziennie",
+   "nadgodziny",
+   "po godzinach",
+   "zostaje dluzej"
+  ]
+ },
+ {
+  "to": [
+   "l4",
+   "choroba",
+   "zwolnienie lekarskie"
+  ],
+  "from": [
+   "choroba",
+   "psychiatra",
+   "zwolnienie lekarza"
+  ]
+ },
+ {
+  "to": [
+   "ojcowski",
+   "macierzynski",
+   "rodzicielski"
+  ],
+  "from": [
+   "urlop ojca",
+   "urlop dla ojca",
+   "urodzenie dziecka",
+   "tacierzynski"
+  ]
+ },
+ {
+  "to": [
+   "dziadkowie",
+   "kontakty"
+  ],
+  "from": [
+   "dziadek wnuk",
+   "babcia wnuk",
+   "wnuczka"
+  ]
+ },
+ {
+  "to": [
+   "kredyt",
+   "dlug"
+  ],
+  "from": [
+   "nabral kredytow",
+   "pozyczka",
+   "chwilowka",
+   "kredyt"
+  ]
+ },
+ {
+  "to": [
+   "alimenty na rodzica"
+  ],
+  "from": [
+   "ojciec ode mnie alimentow",
+   "matka ode mnie alimentow",
+   "chce ode mnie alimentow"
+  ]
+ },
+ {
+  "to": [
+   "informacja o stanie zdrowia",
+   "tajemnica lekarska"
+  ],
+  "from": [
+   "szpital nie powiedziec",
+   "nie udziela informacji",
+   "co jest z mama",
+   "stan zdrowia"
+  ]
+ },
+ {
+  "to": [
+   "obrona konieczna",
+   "napad"
+  ],
+  "from": [
+   "wlamal",
+   "napadl",
+   "bronil"
+  ]
+ },
+ {
+  "to": [
+   "wezwanie do zaplaty",
+   "pozew"
+  ],
+  "from": [
+   "niezaplacone",
+   "oddac pieniedzy"
+  ]
+ },
+ {
+  "to": [
+   "zwrot zakupu",
+   "sklep internetowy"
+  ],
+  "from": [
+   "buty",
+   "ubranie",
+   "sukienka",
+   "rozmyslil"
+  ]
+ },
+ {
+  "to": [
+   "laptop",
+   "towar",
+   "sprzet"
+  ],
+  "from": [
+   "telewizor",
+   "telefon",
+   "pralka",
+   "sluchawki",
+   "lodowka",
+   "komputer",
+   "laptop"
+  ]
+ },
+ {
+  "to": [
+   "samochod zastepczy",
+   "odszkodowanie oc"
+  ],
+  "from": [
+   "zastepczego",
+   "auto zastepcze"
+  ]
+ },
+ {
+  "to": [
+   "wyrok",
+   "sad"
+  ],
+  "from": [
+   "rozprawa",
+   "sedzia"
+  ]
+ },
+ {
+  "to": [
+   "kara upomnienia",
+   "nagana"
+  ],
+  "from": [
+   "premia kara",
+   "upomnienie",
+   "ukarali mnie"
+  ]
+ },
+ {
+  "to": [
+   "ubezpieczyciel",
+   "odszkodowanie"
+  ],
+  "from": [
+   "warta",
+   "pzu",
+   "hestia",
+   "allianz",
+   "polisa",
+   "generali",
+   "uniqa",
+   "link4"
+  ]
+ },
+ {
+  "to": [
+   "rekompensata 40 euro",
+   "koszty odzyskania naleznosci"
+  ],
+  "from": [
+   "rekompensata"
+  ]
+ },
+ {
+  "to": [
+   "zdrada",
+   "wina",
+   "rozwod"
+  ],
+  "from": [
+   "zdradzil",
+   "zdrada",
+   "kochanka"
+  ]
+ },
+ {
+  "to": [
+   "przemoc domowa"
+  ],
+  "from": [
+   "bije",
+   "znecanie",
+   "niebieska karta",
+   "uderzyl maz",
+   "zneca"
+  ]
+ },
+ {
+  "to": [
+   "urlop"
+  ],
+  "from": [
+   "urlopowy",
+   "urlopowego",
+   "wniosek urlopowy"
+  ]
+ },
+ {
+  "to": [
+   "alimenty",
+   "zmiana alimentow",
+   "podwyzszenie"
+  ],
+  "from": [
+   "podwyzka alimentow",
+   "podniesc alimenty",
+   "wyzsze alimenty",
+   "zwiekszyc alimenty"
+  ]
+ },
+ {
+  "to": [
+   "nie placi alimentow",
+   "brak"
+  ],
+  "from": [
+   "opoznia alimenty",
+   "opozniane alimenty",
+   "nie placi alimentow",
+   "zalega z alimentami",
+   "nie placenie alimentow"
+  ]
+ },
+ {
+  "to": [
+   "reklamacja",
+   "wada"
+  ],
+  "from": [
+   "psujacy",
+   "psuje",
+   "zepsuty",
+   "nie dziala",
+   "popsul"
+  ]
+ },
+ {
+  "to": [
+   "pobicie"
+  ],
+  "from": [
+   "pobili",
+   "zlamany nos",
+   "uderzyl mnie",
+   "dostalem w twarz"
+  ]
+ },
+ {
+  "to": [
+   "zabieg",
+   "blad medyczny"
+  ],
+  "from": [
+   "zoperowal",
+   "operacja",
+   "spartaczyl lekarz",
+   "zle leczyl"
+  ]
+ },
+ {
+  "to": [
+   "brak wyplaty",
+   "rozwiazanie bez wypowiedzenia"
+  ],
+  "from": [
+   "art 55"
+  ]
+ },
+ {
+  "to": [
+   "zwrot 14"
+  ],
+  "from": [
+   "za male",
+   "za duze",
+   "nie pasuje rozmiar",
+   "rozmyslilem"
+  ]
+ },
+ {
+  "to": [
+   "przedawnienie"
+  ],
+  "from": [
+   "stary dlug",
+   "sprzed lat",
+   "po latach",
+   "windykacja"
+  ]
+ },
+ {
+  "to": [
+   "samochod zastepczy",
+   "szkoda calkowita"
+  ],
+  "from": [
+   "auto zastepcze",
+   "samochod zastepczy"
+  ]
+ },
+ {
+  "to": [
+   "nadgodziny"
+  ],
+  "from": [
+   "odrabianie",
+   "odrabiac",
+   "praca po godzinach",
+   "zostaje po godzinach"
+  ]
+ }
 ]

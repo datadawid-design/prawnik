@@ -1,0 +1,49 @@
+name: strona
+on:
+  schedule: [{cron: '20 4 * * 1'}]   # poniedziałek rano czasu polskiego
+  workflow_dispatch: {inputs: {dane: {description: 'Pobrać świeże dane', type: boolean, default: true}}}
+  push: {branches: [main], paths: ['site/**', 'content/**', 'pipeline/**', 'tests/**', '.github/workflows/strona.yml']}
+permissions: {contents: write, pages: write, id-token: write}
+concurrency: {group: strona, cancel-in-progress: false}
+jobs:
+  strona:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment: {name: github-pages, url: '${{ steps.d.outputs.page_url }}'}
+    env: {FRESH: "${{ github.event_name == 'schedule' || inputs.dane }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - name: Świeże teksty ustaw i przegląd tygodnia
+        if: env.FRESH == 'true'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -qq -y poppler-utils && pip install -q pymupdf
+          python pipeline/fetch.py
+          python pipeline/parse_acts.py
+          python pipeline/verify_parse.py --revert
+          python pipeline/unmerged.py
+      - name: Odpowiedzi i kontrola cytatów
+        run: |
+          python pipeline/build_answers.py
+          python pipeline/audit_numbers.py
+      - name: Przegląd tygodnia
+        if: env.FRESH == 'true'
+        run: python pipeline/weekly.py
+      - name: Budowa i testy
+        run: |
+          node pipeline/build_site.mjs && node pipeline/quality.mjs && node pipeline/build_site.mjs
+          node --test tests/*.test.mjs
+          npm i --no-save --silent playwright axe-core && npx playwright install --with-deps chromium
+          node tests/e2e.mjs
+      - name: Zapis danych
+        if: env.FRESH == 'true'
+        run: |
+          git config user.name 'github-actions[bot]' && git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data && (git diff --cached --quiet || (git commit -qm "Dane: $(date +%F)" && git pull -q --rebase && git push -q))
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: dist}
+      - id: d
+        uses: actions/deploy-pages@v4

@@ -14,9 +14,11 @@ const PRE = [
 export const STOP = new Set(("a aby ale albo ani az bardzo bede bedzie beda bez bo by byc byl byla bylo byly bym bys chce chcialbym chcialabym chcialem chyba ci cie co czy czyli da dla do gdy gdzie go i ich ile im ja jak jaka jaki jakie jakies jakis jako jego jej jemu jest jestem jesli jezeli juz kiedy kto ktora ktore ktory ktorego ktorych ktos ku lub ma maja mam mamy mi mial miala miec mna mnie moge mogl moj moja moje mojego mojej mozna moze mu my na nad nam nas nasz nic nich nie niego niej niem nim no o od ode on ona one oni ono oraz pan pani po pod podobno ponad poniewaz potem prosze przed przez przy raz sa se siebie sie skoro soba sobie sa ta tak taka taki takie tam te tego tej temat tematu ten teraz tez to tobie toba tu twoj ty tych tylko tym tymi u w we wiec wiem wlasnie wszystko z za zawsze ze zeby zostac znaczy zrobic mozliwe mozliwosc nalezy pytanie pytan kilka prosba pomoc jeszcze wczoraj dzis dzisiaj jutra niby takiego wogole ogole ciagle mowi powiedzial").split(" "));
 
 const SUF = "owaniami owaniach owaniem owania owaniu owanie owanych owanymi owanego owanej owany owana owane owalem owalam owala owali owal ujacych ujacego ujacy ujaca ujace eniami eniach eniem enia eniu enie aniami aniach aniem ania aniu anie osciami osciach oscia osci osc iwszy ajacego ajacych ajacy ajaca ajace owego owych owymi owej owym owy owa owe owi nego nych nymi nej nym ny na ne ni iego iej iemu alem alam alas ales ala ali aly ilem ilam ila ili ily il al icie ecie iemy amy emy imy asz esz isz acie aja uja eja iami iach iom ami ach ego emu ymi imi ych ich iem em om ow ym im ej iu ia ie ic ac ec yc aj a e i o u y".split(" ").sort((a, b) => b.length - a.length);
+const NIE = /^nie(letn|ruchom|bezpiecz|miec|dziel|stety|bies|pelno|ktor|rejestr|wazn|zdoln|uczciw|odplat|dozwol|naleznie)/;
 export function stem(t, P = DEF) {
   if (/\d/.test(t) || t.length <= 3) return t;
-  let s = t;
+  let s = t.length > 7 && t.startsWith("nie") && !NIE.test(t) ? t.slice(3) : t;
+  if (/[^aeiouy]ek$/.test(s) && s.length > 4) s = s.slice(0, -2) + "k"; else if (/[^aeiouy]iec$/.test(s) && s.length > 5) s = s.slice(0, -3) + "c";
   for (const x of SUF) if (s.length - x.length >= P.minStem && s.endsWith(x)) { s = s.slice(0, -x.length); break; }
   s = s.replace(/(dz|rz|sz|cz|[szc])i?$/, m => ({ dz: "d", rz: "r", sz: "s", cz: "k", s: "s", z: "z", c: "c" }[m.replace("i", "")] ?? m)).replace(/i$/, "");
   return s.slice(0, P.maxStem);
@@ -30,34 +32,8 @@ export function words(text) {
 // Parametry dobrane automatycznie na zbiorze roboczym (pipeline/tune.mjs). Zbiór kontrolny nie brał udziału w strojeniu.
 export const DEF = {
   minStem: 3, maxStem: 8, k1: 1.2, b: .55, wQ: 4, wV: 3, wA: 1.2, wB: .5, wArea: .6,
-  syn: .55, fuzzy: .6, aBm: .9, aVar: 1.1, aSem: 1.0, aDoc: .35, aCov: .35, kBm: 7, semPow: 1.4, sif: .25, big: .15,
+  syn: .55, fuzzy: .6, aBm: .9, aVar: 1.1, aId: .3, aCov: .35, aCore: .6, wId: 2, kBm: 7,
 };
-
-/* ---------- wektory słów (model2vec, licencja MIT), zapisane jako mała tabela bez modelu ---------- */
-export class Vectors {
-  constructor(vocab, dim, data) { // vocab: [[token, logprob], ...]; data: Int8Array
-    this.dim = dim; this.data = data; this.id = new Map(vocab.map((v, i) => [v[0], i])); this.lp = vocab.map(v => v[1]);
-    this.max = Math.max(...vocab.map(v => v[0].length)); this.cache = new Map();
-  }
-  split(w) { // podział Viterbiego na cząstki słowa
-    const s = "▁" + w, n = s.length, best = Array(n + 1).fill(-1e9), back = Array(n + 1).fill(-1); best[0] = 0;
-    for (let i = 0; i < n; i++) { if (best[i] <= -1e9) continue;
-      for (let j = i + 1; j <= Math.min(n, i + this.max); j++) { const k = this.id.get(s.slice(i, j));
-        const sc = k === undefined ? (j === i + 1 ? best[i] - 22 : -1e9) : best[i] + this.lp[k];
-        if (sc > best[j]) { best[j] = sc; back[j] = k === undefined ? [i, -1] : [i, k]; } } }
-    const out = []; for (let j = n; j > 0;) { const [i, k] = back[j]; if (k >= 0) out.push(k); j = i; } return out;
-  }
-  embed(text, weight) {
-    const v = new Float32Array(this.dim); let any = 0;
-    for (const w of String(text).toLowerCase().match(/[\p{L}]+|\d+/gu) || []) {
-      let ids = this.cache.get(w); if (!ids) { ids = this.split(w); this.cache.set(w, ids); }
-      const g = weight(w); if (!g) continue;
-      for (const k of ids) { any = 1; const o = k * this.dim; for (let d = 0; d < this.dim; d++) v[d] += g * this.data[o + d]; }
-    }
-    if (!any) return null; let n = 0; for (const x of v) n += x * x; n = Math.sqrt(n) || 1; for (let d = 0; d < v.length; d++) v[d] /= n; return v;
-  }
-}
-const cos = (a, b) => { if (!a || !b) return 0; let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * b[i]; return s; };
 
 function near(a, b) { // odległość edycyjna ograniczona do 2
   if (Math.abs(a.length - b.length) > 2) return 3; let p = Array.from({ length: b.length + 1 }, (_, i) => i);
@@ -65,24 +41,27 @@ function near(a, b) { // odległość edycyjna ograniczona do 2
   return p[b.length];
 }
 
+// Słowa-tematy: gdy padają w pytaniu, odpowiedź bez nich traci punkty. Lista powstaje z identyfikatorów odpowiedzi.
+const CORE_OFF = "brak zmiana jak czesc prywatna osoba bliska pilne termin terminy ustawowe liczenie wysokosc okres opozniona opoznienie wyjatki zgoda informacja odmowa kara szkoda dziecko auto praca umowa decyzja odwolanie start ochrona formalne nabycie dzial odpowiedzialnosc pomoc wymiar prywatny firma firmy zus pracownika malzonka rodzic usluga wady zwrot rejestracja prawa jazdy 14 50".split(" ");
+const CORE_ON = "alimenty mobbing zachowek testament urlop nadgodziny l4 rozwod intercyza komornik kaucja eksmisja mandat punkty alkohol fotoradar spadek darowizna ciaza macierzynski ksef upadlosc faktura reklamacja gwarancja kradziez pobicie oszustwo rodo wspolnota dps meldunek czynsz sluzebnosc zasiedzenie hulajnoga porod dokumentacja swiadectwo odprawa dyscyplinarka kontakty ojcostwo separacja stalking swiadek narkotyki biletu zadatek zaliczka przedawnienie odsetki apelacja pozew wypadek b2b konkurencja monitoring staz".split(" ");
 export class Answers {
-  constructor(list, areas, lexicon = [], vectors = null, P = {}) {
-    this.P = P = { ...DEF, ...P }; this.list = list; this.vec = vectors; const st = this.st = new Map();
+  constructor(list, areas, lexicon = [], P = {}) {
+    this.P = P = { ...DEF, ...P }; this.list = list; const st = this.st = new Map();
     this.stem = w => { let s = st.get(w); if (s === undefined) { s = stem(w, P); st.set(w, s); } return s; };
     const A = Object.fromEntries(areas.map(a => [a.id, a])); this.df = new Map();
     this.docs = list.map(r => {
-      const F = [[r.q, P.wQ], [r.v.join(" . "), P.wV], [r.a, P.wA], [[...r.pts, ...r.do, ...r.dep, ...r.dl].join(" "), P.wB], [A[r.area] ? A[r.area].name + " " + A[r.area].lead : "", P.wArea]];
+      const F = [[r.id.split("/")[1].replace(/-/g, " "), P.wId], [r.q, P.wQ], [r.v.join(" . "), P.wV], [r.a, P.wA], [[...r.pts, ...r.do, ...r.dep, ...r.dl].join(" "), P.wB], [A[r.area] ? A[r.area].name + " " + A[r.area].lead : "", P.wArea]];
       const tf = new Map(); let len = 0;
       for (const [t, w] of F) for (const s of this.toks(t)) { tf.set(s, (tf.get(s) || 0) + w); len += w; }
       for (const s of tf.keys()) this.df.set(s, (this.df.get(s) || 0) + 1);
-      return { r, tf, len, vars: [r.q, ...r.v].map(t => ({ t, s: new Set(this.toks(t)) })) };
+      return { r, tf, len, id: [...new Set(this.toks(r.id.split("/")[1].replace(/-/g, " ")))], vars: [r.q, ...r.v].map(t => ({ t, s: new Set(this.toks(t)) })) };
     });
+    this.core = new Set(list.flatMap(r => this.toks(r.id.split("/")[1].replace(/-/g, " "))).filter(s => s.length > 1)); for (const s of CORE_OFF) this.core.delete(this.stem(s)); for (const s of CORE_ON) this.core.add(this.stem(s));
     const N = this.docs.length; this.avg = this.docs.reduce((a, d) => a + d.len, 0) / N;
     this.idf = s => Math.log(1 + (N - (this.df.get(s) || 0) + .5) / ((this.df.get(s) || 0) + .5));
     this.vocab = [...this.df.keys()].filter(s => s.length > 3);
     this.lex = lexicon.map(g => ({ to: g.to.map(t => this.toks(t)).flat(), from: g.from.map(f => this.toks(f)).filter(f => f.length) }));
-    for (const d of this.docs) { d.vars.forEach(v => { v.n = Math.sqrt([...v.s].reduce((a, s) => a + this.idf(s) ** 2, 0)) || 1; }); d.emb = null; }
-    this.semw = w => { const f = fold(w); if (STOP.has(f)) return .08; const i = this.idf(this.stem(f)); return this.P.sif + Math.min(i, 5) / 5; };
+    for (const d of this.docs) { d.vars.forEach(v => { v.n = Math.sqrt([...v.s].reduce((a, s) => a + this.idf(s) ** 2, 0)) || 1; }); }
   }
   toks(t) { return words(t).filter(w => !STOP.has(w) && (w.length > 1)).map(w => this.stem(w)); }
   query(q) {
@@ -96,21 +75,22 @@ export class Answers {
     return { base, m };
   }
   rank(q, top = 6) {
-    const P = this.P, { base, m } = this.query(q); const e = this.vec ? this.vec.embed(q, this.semw) : null;
-    if (e && !this.docs[0].emb) for (const d of this.docs) { d.vars.forEach(v => v.e = this.vec.embed(v.t, this.semw)); d.emb = this.vec.embed([d.r.q, ...d.r.v, d.r.a].join(" "), this.semw); }
+    const P = this.P, { base, m } = this.query(q);
     const tot = [...m].reduce((a, [s, w]) => a + w * (this.df.has(s) || w === 1 ? this.idf(s) : 0), 0) || 1;
+    const qc = base.filter(s => this.core.has(s)), qcT = qc.reduce((a, s) => a + this.idf(s), 0);
     const qn = Math.sqrt([...m].reduce((a, [s, w]) => a + (w * this.idf(s)) ** 2, 0)) || 1;
     const R = this.docs.map(d => {
       let bm = 0, cov = 0; for (const [s, w] of m) { const f = d.tf.get(s); if (!f) continue; const i = this.idf(s); cov += w * i; bm += w * i * f * (P.k1 + 1) / (f + P.k1 * (1 - P.b + P.b * d.len / this.avg)); }
-      let va = 0, se = 0; for (const v of d.vars) { let x = 0; for (const s of v.s) { const w = m.get(s); if (w) x += w * this.idf(s) ** 2; } x /= v.n * qn; if (x > va) va = x; if (e) { const c = cos(e, v.e); if (c > se) se = c; } }
-      const sd = e ? cos(e, d.emb) : 0; cov /= tot;
-      const score = P.aBm * bm / (bm + P.kBm) + P.aVar * va + P.aSem * Math.max(0, se) ** P.semPow + P.aDoc * Math.max(0, sd) + P.aCov * cov;
-      return { r: d.r, score, f: { bm, va, se, sd, cov } };
+      let cm = 0; for (const s of qc) if (!d.tf.has(s)) cm += this.idf(s); if (qcT) cm /= qcT;
+      let va = 0; for (const v of d.vars) { let x = 0; for (const s of v.s) { const w = m.get(s); if (w) x += w * this.idf(s) ** 2; } x /= v.n * qn; if (x > va) va = x; }
+      let id = 0, it = 0; for (const s of d.id) { const i = this.idf(s); it += i; const w = m.get(s); if (w) id += w * i; } id = it ? id / it : 0; cov /= tot;
+      const score = P.aBm * bm / (bm + P.kBm) + P.aVar * va + P.aId * id + P.aCov * cov - P.aCore * cm;
+      return { r: d.r, score, f: { bm, va, id, cov, cm } };
     }).sort((a, b) => b.score - a.score);
     const t = R.slice(0, top); t.forEach((x, i) => x.p = this.prob(x, R, i)); return t;
   }
   // Prawdopodobieństwo, że to właściwy temat. Współczynniki dopasowane regresją logistyczną na zbiorze roboczym.
-  feats(x, R, i) { const o = R[i === 0 ? 1 : 0]; return [1, x.score, x.score - o.score, x.f.cov, x.f.se, x.f.va]; }
+  feats(x, R, i) { const o = R[i === 0 ? 1 : 0]; return [1, x.score, x.score - o.score, x.f.cov, x.f.id, x.f.va]; }
   prob(x, R, i) { const c = this.P.cal; if (!c) return 0; const f = this.feats(x, R, i); const z = f.reduce((a, v, k) => a + v * c[k], 0); return 1 / (1 + Math.exp(-z)); }
 }
 
@@ -128,24 +108,26 @@ export function articleRef(q, acts) {
 
 /* ---------- sytuacje pilne ---------- */
 const URGENT = [
-  { id: "zycie", re: /samoboj|zabic sie|odebrac sobie zycie|nie chce (juz )?zyc|skoncze ze soba/ },
-  { id: "przemoc", re: /(maz|zona|partner\w*|ojciec|ojczym|syn|konkubent|chlopak)\W+(\w+\W+){0,3}(bije|uderzyl|pobil|dusil|znec|grozi)|boje sie (wracac|wrocic|o zycie)|przemoc\w* (domow|w rodzin|seksual)|zgwalc|gwalt|molestow/ },
+  { id: "zycie", re: /(?<!popelnil\w? )samoboj|(zabic|zabije|powiesic|powiesze|otruc|podciac) (sie|sobie)|\b(sie|sobie) (zabic|zabije|powiesic|powiesze|otruc|podciac)|(odebrac|odbiore) sobie zycie|nie chce( mi)?( sie)?( juz)? zyc|(skonczyc|skoncze) ze soba|chce umrzec|samookalecz|nie widze sensu zycia/ },
+  { id: "przemoc", re: /(maz|zona|partner\w*|ojciec|ojczym|syn|konkubent|chlopak|dziewczyna|matka|macocha|brat|tesc\w*)\W+(\w+\W+){0,3}(bije|uderzyl|pobil|dusi|znec|grozi|zabije|katuje|kopie)|(bije|dusi|katuje|uderzyl\w*) mnie|(grozi|powiedzial)\W+(\w+\W+){0,3}(ze mnie|ze nas) zabije|boje sie (wracac|wrocic|o zycie)|przemoc\w* (domow|w rodzin|seksual)|zgwalc|gwalt|molestow/ },
   { id: "zatrzymanie", re: /(zatrzymal\w*|aresztowa\w*|zakul\w*)\W+(\w+\W+){0,2}(policja|policji|mnie|meza|syna|brata)|policja\W+(\w+\W+){0,2}(zatrzymal|aresztowa|zabral\w* (mnie|syna|meza|brata))/ },
 ];
 export const urgent = q => { const s = fold(q); if (/prawo jazdy|prawka|dowod rejestr/.test(s) && !/bije|samoboj/.test(s)) return null; return URGENT.find(u => u.re.test(s))?.id || null; };
 
 /* ---------- przepisy: indeks podzielony na małe pliki, pobierane tylko dla słów z pytania ---------- */
 export const shardOf = s => { const c = s.slice(0, 2).replace(/[^a-z0-9]/g, "_"); return /^\d/.test(c) ? "0" : c; };
+export const nearActs = R => { const m = new Map(); R.slice(0, 3).forEach(r => r.r.src.forEach(s => m.set(s.act, Math.max(m.get(s.act) || 0, r.p)))); return m; };
 export class Statutes {
-  constructor(meta, load) { this.m = meta; this.load = load; this.c = new Map(); } // meta: {N, avg, arts:[[act,n,len,head]], shards:[...]}
+  constructor(meta, load) { this.m = meta; this.load = load; this.c = new Map(); } // meta: {N, avg, acts:[id], arts:[[nr aktu, artykuł, długość]], shards:[...]}
   async shard(k) { if (!this.m.shards.includes(k)) return {}; if (!this.c.has(k)) this.c.set(k, this.load(k).catch(e => { this.c.delete(k); throw e; })); return this.c.get(k); }
-  async rank(weights, top = 8, opt = {}) { // weights: Map(stem -> waga)
+  async rank(weights, top = 8, opt = {}) { // weights: Map(stem -> waga), near: Map(ustawa -> szansa); liczby dobrane na zbiorze roboczym
     const sc = new Map(), hit = new Map(); let tot = 0;
     await Promise.all([...weights].map(async ([s, w]) => {
       const post = (await this.shard(shardOf(s)))[s]; if (!post) { return; }
-      const n = post.length / 2, idf = Math.log(1 + (this.m.N - n + .5) / (n + .5)) * w; tot += idf; let id = 0;
-      for (let i = 0; i < post.length; i += 2) { id += post[i]; const tf = post[i + 1], L = this.m.arts[id][2]; const v = idf * tf * 2.2 / (tf + 1.2 * (.35 + .65 * L / this.m.avg)); sc.set(id, (sc.get(id) || 0) + v); hit.set(id, (hit.get(id) || 0) + idf); }
+      const n = post.length / 2, idf = Math.log(1 + (this.m.N - n + .5) / (n + .5)) ** 1.3 * w; tot += idf; let id = 0;
+      for (let i = 0; i < post.length; i += 2) { id += post[i]; const tf = post[i + 1], L = this.m.arts[id][2]; const v = idf * tf * 1.4 / (tf + .4 * (.6 + .4 * L / this.m.avg)); sc.set(id, (sc.get(id) || 0) + v); hit.set(id, (hit.get(id) || 0) + idf); }
     }));
-    return [...sc].map(([id, v]) => ({ act: this.m.arts[id][0], n: this.m.arts[id][1], h: this.m.arts[id][3], score: v * (.4 + .6 * hit.get(id) / (tot || 1)) * (opt.boost?.(this.m.arts[id][0]) ?? 1), cov: hit.get(id) / (tot || 1) })).sort((a, b) => b.score - a.score).slice(0, top);
+    const A = id => this.m.acts[this.m.arts[id][0]];
+    return [...sc].map(([id, v]) => ({ act: A(id), n: this.m.arts[id][1], score: v * (.8 + .2 * hit.get(id) / (tot || 1)) * (1 + 3 * (opt.near?.get(A(id)) || 0)), cov: hit.get(id) / (tot || 1) })).sort((a, b) => b.score - a.score).slice(0, top);
   }
 }

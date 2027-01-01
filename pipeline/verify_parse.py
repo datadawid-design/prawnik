@@ -4,8 +4,10 @@ import json, re, subprocess, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 W = re.compile(r"[a-ząćęłńóśźż]+|\d+", re.I)
-bad = 0; rep = []
+KNOWN = {"op": {"20zh", "20zi"}}  # artykuły w tabeli, sprawdzone ręcznie
+bad = []; rep = []
 for a in json.loads((ROOT/"data/acts-index.json").read_text()):
+    if not (ROOT/f".cache/raw/{a['id']}.pdf").exists(): continue
     d = json.loads((ROOT/f"data/acts/{a['id']}.json").read_text())
     txt = subprocess.run(["pdftotext", str(ROOT/f".cache/raw/{a['id']}.pdf"), "-"], capture_output=True, text=True).stdout
     ref = W.findall(txt.lower()); n = 3
@@ -21,13 +23,19 @@ for a in json.loads((ROOT/"data/acts-index.json").read_text()):
     have = {re.sub(r"[\^{}]", "", x["n"]) for x in d["arts"]}
     lay = subprocess.run(["pdftotext", "-layout", str(ROOT/f".cache/raw/{a['id']}.pdf"), "-"], capture_output=True, text=True).stdout
     want = set(re.findall(r"^ {0,12}[\[<]?Art\. (\d+[a-z]*)\. ?(?=[^\s–-])", lay, re.M))
-    lost = sorted(want - have)
+    lost = sorted(want - have - KNOWN.get(a["id"], set()))
     nums = [int(re.match(r"\d+", x["n"])[0]) for x in d["arts"]]
     gaps = sorted(set(range(1, max(nums)+1)) - set(nums))
     back = sum(b < c for c, b in zip(nums, nums[1:]))
     s = hit/max(tot, 1); rep.append({"act": a["id"], "match": round(s, 4), "gaps": len(gaps), "backsteps": back, "weak": len(worst), "lost": lost})
     print(f"{a['id']:5} zgodność={s:.4f} luki={gaps[:8]} cofnięcia={back} słabe={worst[:4]} ZGUBIONE={lost[:9]}")
-    if s < .97 or lost: bad += 1
+    if s < .97 or lost: bad.append(a["id"])
 m = sum(r["match"] for r in rep)/len(rep)
 (ROOT/"data/parse-report.json").write_text(json.dumps({"mean": round(m, 4), "acts": rep}, ensure_ascii=False))
-print("średnia zgodność", round(m, 4)); sys.exit(1 if bad else 0)
+print("średnia zgodność", round(m, 4)); 
+if bad and "--revert" in sys.argv:  # ustawa, która nie przeszła kontroli, wraca do wersji z repozytorium
+    I = ROOT/"data/acts-index.json"; show = lambda p: subprocess.run(["git", "show", "HEAD:"+p], capture_output=True, text=True, cwd=ROOT, check=True).stdout
+    old = {a["id"]: a for a in json.loads(show("data/acts-index.json"))}
+    for i in bad: (ROOT/f"data/acts/{i}.json").write_text(show(f"data/acts/{i}.json"))
+    I.write_text(json.dumps([old[a["id"]] if a["id"] in bad else a for a in json.loads(I.read_text())], ensure_ascii=False, indent=1)); print("przywrócono poprzednie wersje:", bad); bad = []
+sys.exit(1 if bad else 0)

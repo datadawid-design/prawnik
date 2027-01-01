@@ -1,0 +1,1056 @@
+[
+{
+"id": "wezwanie",
+"name": "Wezwanie do zapłaty",
+"area": "cywilne",
+"rel": "cywilne/wezwanie-pozew",
+"lead": "Gdy ktoś jest Ci winien pieniądze. Często wystarcza, a w sądzie pokazuje próbę ugody.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Kto jest winien (nazwa i adres)",
+"t": "a"
+},
+{
+"k": "kwota",
+"l": "Kwota w zł",
+"t": "t"
+},
+{
+"k": "tytul",
+"l": "Z czego wynika dług",
+"t": "t",
+"h": "np. umowa pożyczki z 3 marca 2026 r., faktura nr 12/2026"
+},
+{
+"k": "od",
+"l": "Od kiedy jest opóźnienie",
+"t": "d"
+},
+{
+"k": "dni",
+"l": "Ile dni na zapłatę",
+"t": "t",
+"h": "zwykle 7 albo 14"
+},
+{
+"k": "konto",
+"l": "Numer konta",
+"t": "t"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\n# PRZEDSĄDOWE WEZWANIE DO ZAPŁATY\n\nWzywam do zapłaty kwoty {{kwota}} zł z tytułu: {{tytul}}, wraz z odsetkami ustawowymi za opóźnienie od dnia {{od}} do dnia zapłaty.\n\nKwotę proszę wpłacić w terminie {{dni}} dni od otrzymania tego pisma na rachunek nr {{konto}}.\n\nJeżeli zapłata nie nastąpi w tym terminie, skieruję sprawę do sądu. Spowoduje to dodatkowe koszty po Państwa stronie, w tym koszty sądowe i koszty zastępstwa procesowego.\n\nPismo stanowi próbę pozasądowego rozwiązania sporu. W razie trudności z jednorazową zapłatą proszę o kontakt w sprawie rozłożenia należności na raty.\n\n\t\t{{ja}}",
+"tips": [
+"Wyślij listem poleconym za potwierdzeniem odbioru i zachowaj kopię.",
+"Przy transakcji między firmami możesz doliczyć odsetki handlowe i rekompensatę 40, 70 lub 100 euro."
+],
+"src": [
+[
+"kc",
+"481"
+],
+[
+"kpc",
+"187"
+]
+]
+},
+{
+"id": "odstapienie",
+"name": "Odstąpienie od zakupu w 14 dni",
+"area": "konsumenckie",
+"rel": "konsumenckie/zwrot-14",
+"lead": "Zakup przez internet, telefon lub poza sklepem. Bez podania przyczyny.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Sprzedawca (nazwa i adres)",
+"t": "a"
+},
+{
+"k": "towar",
+"l": "Co kupiłeś",
+"t": "t"
+},
+{
+"k": "nr",
+"l": "Numer zamówienia",
+"t": "t"
+},
+{
+"k": "kiedy",
+"l": "Data odbioru towaru lub zawarcia umowy o usługę",
+"t": "d"
+},
+{
+"k": "konto",
+"l": "Numer konta do zwrotu",
+"t": "t"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\n# OŚWIADCZENIE O ODSTĄPIENIU OD UMOWY\n\nNa podstawie art. 27 ustawy o prawach konsumenta odstępuję od umowy dotyczącej: {{towar}}, zamówienie nr {{nr}}. Towar odebrano (umowę zawarto) dnia {{kiedy}}.\n\nProszę o zwrot wszystkich dokonanych płatności, w tym kosztów dostawy odpowiadających najtańszemu zwykłemu sposobowi dostarczenia oferowanemu przez Państwa, w terminie 14 dni od otrzymania tego oświadczenia, na rachunek nr {{konto}}.\n\nTowar odeślę nie później niż 14 dni od dnia odstąpienia.\n\n\t\t{{ja}}",
+"tips": [
+"Wystarczy wysłać oświadczenie przed upływem 14 dni. Może być e-mailem.",
+"Zachowaj dowód nadania paczki zwrotnej."
+],
+"src": [
+[
+"upk",
+"27"
+],
+[
+"upk",
+"32"
+],
+[
+"upk",
+"34"
+]
+]
+},
+{
+"id": "reklamacja",
+"name": "Reklamacja towaru",
+"area": "konsumenckie",
+"rel": "konsumenckie/reklamacja",
+"lead": "Gdy kupiona rzecz jest wadliwa. Do sprzedawcy, nie do producenta.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Sprzedawca (nazwa i adres)",
+"t": "a"
+},
+{
+"k": "towar",
+"l": "Co kupiłeś",
+"t": "t"
+},
+{
+"k": "kiedy",
+"l": "Data zakupu",
+"t": "d"
+},
+{
+"k": "wada",
+"l": "Na czym polega wada i kiedy się ujawniła",
+"t": "a"
+},
+{
+"k": "zadanie",
+"l": "Czego żądasz",
+"t": "s",
+"h": "nieodpłatnej naprawy towaru|nieodpłatnej wymiany towaru na nowy|obniżenia ceny|zwrotu ceny w związku z odstąpieniem od umowy, ponieważ niezgodność towaru z umową jest istotna"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\n# REKLAMACJA Z TYTUŁU NIEZGODNOŚCI TOWARU Z UMOWĄ\n\nSkładam reklamację dotyczącą: {{towar}}, zakupionego dnia {{kiedy}}.\n\nOpis niezgodności: {{wada}}\n\nNa podstawie art. 43d–43e ustawy o prawach konsumenta żądam {{zadanie}}.\n\nProszę o odpowiedź w terminie 14 dni od otrzymania reklamacji. Brak odpowiedzi w tym terminie oznacza uznanie reklamacji (art. 7a ustawy).\n\nZałączniki: kopia dowodu zakupu, zdjęcia.\n\n\t\t{{ja}}",
+"tips": [
+"Najpierw żąda się naprawy albo wymiany. Obniżenie ceny lub zwrot pieniędzy wchodzi w grę m.in. po nieudanej naprawie albo przy istotnej wadzie.",
+"Paragon nie jest konieczny. Wystarczy potwierdzenie z karty."
+],
+"src": [
+[
+"upk",
+"43c"
+],
+[
+"upk",
+"43d"
+],
+[
+"upk",
+"43e"
+],
+[
+"upk",
+"7a"
+]
+]
+},
+{
+"id": "wypowiedzenie",
+"name": "Wypowiedzenie umowy o pracę",
+"area": "praca",
+"rel": "praca/wypowiedzenie-okres",
+"lead": "Składa pracownik. Nie trzeba podawać przyczyny.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Pracodawca (nazwa i adres)",
+"t": "a"
+},
+{
+"k": "umowa",
+"l": "Data zawarcia umowy o pracę",
+"t": "d"
+},
+{
+"k": "okres",
+"l": "Okres wypowiedzenia",
+"t": "s",
+"h": "2 tygodnie|1 miesiąc|3 miesiące|3 dni robocze|1 tydzień"
+},
+{
+"k": "koniec",
+"l": "Ostatni dzień pracy",
+"t": "d",
+"h": "policz w narzędziu Okres wypowiedzenia"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\n# WYPOWIEDZENIE UMOWY O PRACĘ\n\nWypowiadam umowę o pracę zawartą dnia {{umowa}} z zachowaniem okresu wypowiedzenia wynoszącego: {{okres}}.\n\nUmowa rozwiąże się dnia {{koniec}}.\n\nProszę o wydanie świadectwa pracy oraz o rozliczenie niewykorzystanego urlopu wypoczynkowego.\n\n\n........................................................\nData i podpis osoby przyjmującej pismo w imieniu pracodawcy\n\n\t\t{{ja}}",
+"tips": [
+"Wydrukuj dwa egzemplarze i poproś o podpis na swoim."
+],
+"src": [
+[
+"kp",
+"30"
+],
+[
+"kp",
+"36"
+]
+]
+},
+{
+"id": "zawiadomienie",
+"name": "Zawiadomienie o przestępstwie",
+"area": "karne",
+"rel": "karne/zawiadomienie",
+"lead": "Do Policji lub prokuratury. Możesz złożyć je także ustnie.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Jednostka Policji lub prokuratura",
+"t": "a"
+},
+{
+"k": "kiedy",
+"l": "Kiedy to się stało",
+"t": "t"
+},
+{
+"k": "gdzie",
+"l": "Gdzie to się stało",
+"t": "t"
+},
+{
+"k": "opis",
+"l": "Co się stało: fakty po kolei",
+"t": "a"
+},
+{
+"k": "sprawca",
+"l": "Co wiesz o sprawcy",
+"t": "a",
+"h": "jeśli nic, wpisz: nieznany"
+},
+{
+"k": "dowody",
+"l": "Dowody i świadkowie",
+"t": "a"
+},
+{
+"k": "szkoda",
+"l": "Wysokość szkody",
+"t": "t",
+"h": "jeśli jest"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\n# ZAWIADOMIENIE O PODEJRZENIU POPEŁNIENIA PRZESTĘPSTWA\n\nZawiadamiam o podejrzeniu popełnienia przestępstwa na moją szkodę.\n\nCzas: {{kiedy}}\nMiejsce: {{gdzie}}\n\nPrzebieg zdarzenia:\n{{opis}}\n\nInformacje o sprawcy:\n{{sprawca}}\n\nWysokość szkody: {{szkoda}}\n\nDowody i świadkowie:\n{{dowody}}\n\nWnoszę o wszczęcie postępowania oraz o ściganie i ukaranie sprawcy. Jeżeli przestępstwo jest ścigane na wniosek pokrzywdzonego, składam taki wniosek.\n\nProszę o przesłanie pisemnego potwierdzenia przyjęcia zawiadomienia oraz zawiadomienie mnie o wszczęciu lub odmowie wszczęcia postępowania.\n\n\t\t{{ja}}",
+"tips": [
+"Pisz fakty, nie oceny. Świadomie fałszywe zawiadomienie jest przestępstwem.",
+"W nagłym zagrożeniu dzwoń pod 112."
+],
+"src": [
+[
+"kpk",
+"304"
+],
+[
+"kpk",
+"304b"
+],
+[
+"kpk",
+"305"
+]
+]
+},
+{
+"id": "dokumentacja",
+"name": "Wniosek o dokumentację medyczną",
+"area": "medyczne",
+"rel": "medyczne/dokumentacja",
+"lead": "Do przychodni, szpitala lub gabinetu.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Placówka (nazwa i adres)",
+"t": "a"
+},
+{
+"k": "pesel",
+"l": "Twój PESEL",
+"t": "t"
+},
+{
+"k": "zakres",
+"l": "Jaka dokumentacja",
+"t": "t",
+"h": "np. całość z leczenia od stycznia do maja 2026 r."
+},
+{
+"k": "forma",
+"l": "W jakiej formie",
+"t": "s",
+"h": "kopii papierowej|elektronicznej, przesłanej na podany adres e-mail|na informatycznym nośniku danych"
+},
+{
+"k": "mail",
+"l": "E-mail lub telefon",
+"t": "t"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\nPESEL: {{pesel}}\nKontakt: {{mail}}\n\n# WNIOSEK O UDOSTĘPNIENIE DOKUMENTACJI MEDYCZNEJ\n\nNa podstawie art. 23 i 26 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta proszę o udostępnienie dokumentacji medycznej dotyczącej mojego leczenia w zakresie: {{zakres}}.\n\nDokumentację proszę udostępnić w formie {{forma}}.\n\nProszę o udostępnienie bez zbędnej zwłoki. Jeżeli udostępniam te dane po raz pierwszy w żądanym zakresie, kopia powinna być bezpłatna (art. 28 ust. 2a ustawy).\n\n\t\t{{ja}}",
+"tips": [
+"Za pierwszą kopię w danym zakresie placówka nie może pobrać opłaty.",
+"W imieniu innej osoby potrzebujesz jej upoważnienia."
+],
+"src": [
+[
+"upp",
+"23"
+],
+[
+"upp",
+"26"
+],
+[
+"upp",
+"28"
+]
+]
+},
+{
+"id": "ponaglenie",
+"name": "Ponaglenie na bezczynność urzędu",
+"area": "administracyjne",
+"rel": "administracyjne/bezczynnosc",
+"lead": "Gdy urząd nie załatwia sprawy w terminie.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Organ wyższego stopnia, za pośrednictwem urzędu prowadzącego sprawę",
+"t": "a",
+"h": "np. Samorządowe Kolegium Odwoławcze w Gdańsku, za pośrednictwem Prezydenta Miasta"
+},
+{
+"k": "sprawa",
+"l": "Numer i przedmiot sprawy",
+"t": "t"
+},
+{
+"k": "kiedy",
+"l": "Kiedy złożyłeś wniosek",
+"t": "d"
+},
+{
+"k": "opis",
+"l": "Dlaczego to przewlekłość",
+"t": "a"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\n# PONAGLENIE\n\nNa podstawie art. 37 § 1 Kodeksu postępowania administracyjnego wnoszę ponaglenie w sprawie: {{sprawa}}.\n\nWniosek w tej sprawie złożono dnia {{kiedy}}. Sprawa nie została załatwiona w terminie wynikającym z art. 35 k.p.a.\n\nUzasadnienie: {{opis}}\n\nWnoszę o zobowiązanie organu do załatwienia sprawy w wyznaczonym terminie, wyjaśnienie przyczyn i ustalenie osób winnych bezczynności lub przewlekłości oraz stwierdzenie, czy miała ona miejsce z rażącym naruszeniem prawa.\n\n\t\t{{ja}}",
+"tips": [
+"Ponaglenie musi zawierać uzasadnienie.",
+"Po ponagleniu możesz wnieść skargę do wojewódzkiego sądu administracyjnego."
+],
+"src": [
+[
+"kpa",
+"35"
+],
+[
+"kpa",
+"37"
+]
+]
+},
+{
+"id": "sprzeciw-nakaz",
+"name": "Sprzeciw od nakazu zapłaty",
+"area": "cywilne",
+"rel": "cywilne/nakaz-zaplaty",
+"lead": "Postępowanie upominawcze, także e-sąd w Lublinie. Masz 2 tygodnie.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Sąd i wydział z nakazu",
+"t": "a"
+},
+{
+"k": "sygn",
+"l": "Sygnatura akt",
+"t": "t"
+},
+{
+"k": "powod",
+"l": "Powód (kto Cię pozwał)",
+"t": "t"
+},
+{
+"k": "dor",
+"l": "Kiedy doręczono nakaz",
+"t": "d"
+},
+{
+"k": "wydano",
+"l": "Data nakazu",
+"t": "d"
+},
+{
+"k": "zarzut",
+"l": "Dlaczego nie powinieneś płacić",
+"t": "a",
+"h": "np. dług spłacono 5 maja 2025 r.; roszczenie jest przedawnione; nie zawierałem takiej umowy"
+},
+{
+"k": "dowody",
+"l": "Dowody",
+"t": "a"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\nSygn. akt: {{sygn}}\nPowód: {{powod}}\nPozwany: {{ja}}\n\n# SPRZECIW OD NAKAZU ZAPŁATY\n\nWnoszę sprzeciw od nakazu zapłaty wydanego w postępowaniu upominawczym dnia {{wydano}}, doręczonego mi dnia {{dor}}. Zaskarżam nakaz w całości i wnoszę o oddalenie powództwa w całości oraz zasądzenie na moją rzecz kosztów procesu.\n\nZarzuty i uzasadnienie:\n{{zarzut}}\n\nKwestionuję roszczenie co do zasady i co do wysokości.\n\nDowody:\n{{dowody}}\n\nZałączniki: odpis sprzeciwu dla powoda, wymienione dokumenty.\n\n\t\t{{ja}}",
+"tips": [
+"Zarzuty i dowody podaj od razu. Późniejsze sąd może pominąć.",
+"Nakaz w postępowaniu nakazowym zaskarża się inaczej: zarzutami, z opłatą. Sprawdź nazwę w nagłówku.",
+"W e-sądzie (Lublin) nie dołącza się dowodów do sprzeciwu."
+],
+"src": [
+[
+"kpc",
+"505"
+],
+[
+"kpc",
+"480_2"
+],
+[
+"kpc",
+"480_3"
+]
+]
+},
+{
+"id": "kaucja",
+"name": "Wezwanie do zwrotu kaucji",
+"area": "cywilne",
+"rel": "cywilne/kaucja",
+"lead": "Po wyprowadzce, gdy właściciel nie oddaje pieniędzy.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Właściciel (imię, nazwisko, adres)",
+"t": "a"
+},
+{
+"k": "lokal",
+"l": "Adres wynajmowanego lokalu",
+"t": "t"
+},
+{
+"k": "kiedy",
+"l": "Dzień opróżnienia lokalu",
+"t": "d"
+},
+{
+"k": "kwota",
+"l": "Kwota kaucji w zł",
+"t": "t"
+},
+{
+"k": "konto",
+"l": "Numer konta",
+"t": "t"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\n# WEZWANIE DO ZWROTU KAUCJI\n\nWzywam do zwrotu kaucji w kwocie {{kwota}} zł, wpłaconej w związku z najmem lokalu: {{lokal}}.\n\nLokal opróżniono i zwrócono dnia {{kiedy}}. Zgodnie z art. 6 ust. 4 ustawy o ochronie praw lokatorów kaucja podlega zwrotowi w ciągu miesiąca od dnia opróżnienia lokalu, po potrąceniu należności wynajmującego z tytułu najmu. Termin ten upłynął.\n\nKwotę proszę wpłacić w ciągu 7 dni od otrzymania pisma na rachunek nr {{konto}}. Jeżeli uważają Państwo, że potrącenie jest zasadne, proszę w tym terminie przedstawić jego wyliczenie wraz z rachunkami.\n\nPo bezskutecznym upływie terminu skieruję sprawę do sądu.\n\n\t\t{{ja}}",
+"tips": [
+"Dołącz protokół zdawczo-odbiorczy i zdjęcia lokalu."
+],
+"src": [
+[
+"opl",
+"6"
+],
+[
+"kc",
+"675"
+]
+]
+},
+{
+"id": "rodo",
+"name": "Żądanie w sprawie danych osobowych",
+"area": "administracyjne",
+"rel": "administracyjne/rodo",
+"lead": "Do firmy, która używa Twoich danych.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Firma lub instytucja (nazwa i adres)",
+"t": "a"
+},
+{
+"k": "zadanie",
+"l": "Czego żądasz",
+"t": "s",
+"h": "kopii moich danych oraz informacji o celach, odbiorcach, okresie przechowywania i źródle danych (art. 15 RODO)|usunięcia moich danych osobowych (art. 17 RODO)|zaprzestania przetwarzania moich danych do celów marketingowych (art. 21 ust. 2 i 3 RODO)"
+},
+{
+"k": "dane",
+"l": "Po czym mają Cię rozpoznać",
+"t": "t",
+"h": "np. numer telefonu, adres e-mail, numer klienta"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\n# ŻĄDANIE DOTYCZĄCE DANYCH OSOBOWYCH\n\nJako osoba, której dane dotyczą, żądam {{zadanie}}.\n\nDane pozwalające mnie zidentyfikować: {{dane}}.\n\nProszę o odpowiedź bez zbędnej zwłoki, najpóźniej w ciągu miesiąca od otrzymania żądania (art. 12 ust. 3 RODO). Brak działania zgłoszę Prezesowi Urzędu Ochrony Danych Osobowych.\n\n\t\t{{ja}}",
+"tips": [
+"Nie wysyłaj skanu dowodu osobistego. Firma może prosić tylko o dane potrzebne do identyfikacji."
+],
+"src": []
+},
+{
+"id": "sila-wyzsza",
+"name": "Wniosek o zwolnienie z powodu siły wyższej",
+"area": "praca",
+"rel": "praca/sila-wyzsza",
+"lead": "2 dni albo 16 godzin w roku, płatne w połowie.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Pracodawca",
+"t": "a"
+},
+{
+"k": "kiedy",
+"l": "Dzień lub godziny zwolnienia",
+"t": "t"
+},
+{
+"k": "powod",
+"l": "Krótko: co się stało",
+"t": "t",
+"h": "np. nagła choroba dziecka"
+},
+{
+"k": "wymiar",
+"l": "W jakim wymiarze korzystasz w tym roku",
+"t": "s",
+"h": "dniach (2 dni)|godzinach (16 godzin)"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\n# WNIOSEK O ZWOLNIENIE OD PRACY Z POWODU DZIAŁANIA SIŁY WYŻSZEJ\n\nNa podstawie art. 148^{1} Kodeksu pracy wnoszę o udzielenie zwolnienia od pracy: {{kiedy}}.\n\nPrzyczyna: {{powod}}. Moja natychmiastowa obecność jest niezbędna.\n\nW tym roku kalendarzowym korzystam ze zwolnienia w {{wymiar}}.\n\n\t\t{{ja}}",
+"tips": [
+"Wniosek złóż najpóźniej w dniu, w którym korzystasz ze zwolnienia. Może być e-mailem."
+],
+"src": [
+[
+"kp",
+"148_1"
+]
+]
+},
+{
+"id": "nagana",
+"name": "Sprzeciw od kary porządkowej",
+"area": "praca",
+"rel": "praca/kara-porzadkowa",
+"lead": "Nagana, upomnienie lub kara pieniężna. Masz 7 dni.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Pracodawca",
+"t": "a"
+},
+{
+"k": "kara",
+"l": "Jaka kara",
+"t": "s",
+"h": "upomnienia|nagany|pieniężnej"
+},
+{
+"k": "kiedy",
+"l": "Kiedy dowiedziałeś się o karze",
+"t": "d"
+},
+{
+"k": "powod",
+"l": "Dlaczego kara jest niesłuszna",
+"t": "a"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\n# SPRZECIW OD KARY PORZĄDKOWEJ\n\nNa podstawie art. 112 § 1 Kodeksu pracy wnoszę sprzeciw od kary {{kara}}, o której zawiadomiono mnie dnia {{kiedy}}.\n\nUzasadnienie: {{powod}}\n\nWnoszę o uchylenie kary i usunięcie odpisu zawiadomienia z akt osobowych.\n\nNieodrzucenie sprzeciwu w ciągu 14 dni od dnia jego wniesienia jest równoznaczne z jego uwzględnieniem.\n\n\t\t{{ja}}",
+"tips": [
+"Po odrzuceniu sprzeciwu masz 14 dni na pozew do sądu pracy."
+],
+"src": [
+[
+"kp",
+"112"
+],
+[
+"kp",
+"109"
+]
+]
+},
+{
+"id": "uzyczenie",
+"name": "Zakończenie użyczenia mieszkania",
+"area": "cywilne",
+"rel": "cywilne/uzyczenie-lokator",
+"lead": "Gdy ktoś mieszka u Ciebie za darmo i ma się wyprowadzić.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Kto mieszka (imię i nazwisko, adres)",
+"t": "a"
+},
+{
+"k": "lokal",
+"l": "Adres lokalu",
+"t": "t"
+},
+{
+"k": "powod",
+"l": "Dlaczego potrzebujesz lokalu",
+"t": "t"
+},
+{
+"k": "termin",
+"l": "Do kiedy ma się wyprowadzić",
+"t": "d"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\n# ZAKOŃCZENIE UŻYCZENIA I WEZWANIE DO WYDANIA LOKALU\n\nKończę bezpłatne użyczenie lokalu: {{lokal}}. Powód: {{powod}}.\n\nWzywam do opróżnienia i wydania lokalu wraz z kluczami do dnia {{termin}}.\n\nPo tym terminie będą Państwo zajmować lokal bez tytułu prawnego. Będę wówczas żądać odszkodowania za każdy miesiąc w wysokości czynszu rynkowego i wystąpię do sądu z pozwem o opróżnienie lokalu.\n\n\t\t{{ja}}",
+"tips": [
+"Nie wymieniaj zamków i nie odcinaj mediów. To może być przestępstwo."
+],
+"src": [
+[
+"kc",
+"715"
+],
+[
+"kc",
+"716"
+],
+[
+"opl",
+"18"
+]
+]
+},
+{
+"id": "odwolanie",
+"name": "Odwołanie od decyzji urzędu",
+"area": "administracyjne",
+"rel": "administracyjne/odwolanie",
+"lead": "Masz 14 dni od doręczenia. Nie trzeba używać języka prawniczego.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Organ odwoławczy, za pośrednictwem urzędu, który wydał decyzję",
+"t": "a"
+},
+{
+"k": "decyzja",
+"l": "Numer i data decyzji",
+"t": "t"
+},
+{
+"k": "dor",
+"l": "Kiedy doręczono decyzję",
+"t": "d"
+},
+{
+"k": "powod",
+"l": "Z czym się nie zgadzasz i dlaczego",
+"t": "a"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\n# ODWOŁANIE\n\nWnoszę odwołanie od decyzji: {{decyzja}}, doręczonej mi dnia {{dor}}.\n\nNie zgadzam się z tą decyzją. {{powod}}\n\nWnoszę o uchylenie decyzji i orzeczenie co do istoty sprawy, a jeżeli to niemożliwe, o uchylenie decyzji i przekazanie sprawy do ponownego rozpatrzenia.\n\n\t\t{{ja}}",
+"tips": [
+"Składasz w urzędzie, który wydał decyzję. Prześle ją dalej.",
+"W sprawach podatkowych wskaż zarzuty i dowody, bo wymaga tego Ordynacja podatkowa."
+],
+"src": [
+[
+"kpa",
+"127"
+],
+[
+"kpa",
+"128"
+],
+[
+"kpa",
+"129"
+]
+]
+},
+{
+"id": "ubezpieczyciel",
+"name": "Reklamacja do ubezpieczyciela",
+"area": "drogowe",
+"rel": "drogowe/szkoda-calkowita",
+"lead": "Zaniżona wycena, odmowa wypłaty, szkoda całkowita.",
+"fields": [
+{
+"k": "ja",
+"l": "Twoje imię i nazwisko",
+"t": "t"
+},
+{
+"k": "adres",
+"l": "Twój adres",
+"t": "t"
+},
+{
+"k": "miasto",
+"l": "Miejscowość",
+"t": "t"
+},
+{
+"k": "data",
+"l": "Data pisma",
+"t": "d"
+},
+{
+"k": "do",
+"l": "Ubezpieczyciel",
+"t": "a"
+},
+{
+"k": "szkoda",
+"l": "Numer szkody",
+"t": "t"
+},
+{
+"k": "wyplata",
+"l": "Ile przyznano",
+"t": "t"
+},
+{
+"k": "zadanie",
+"l": "Ile żądasz",
+"t": "t"
+},
+{
+"k": "powod",
+"l": "Dlaczego wycena jest błędna",
+"t": "a",
+"h": "np. ceny części niższe niż w ASO, pominięty element, zła wartość auta sprzed szkody"
+}
+],
+"body": "\t\t{{miasto}}, {{data}}\n\n{{ja}}\n{{adres}}\n\n\t\t{{do}}\n\n# REKLAMACJA\n\nSzkoda nr {{szkoda}}\n\nNie zgadzam się z decyzją przyznającą odszkodowanie w kwocie: {{wyplata}}. Żądam wypłaty łącznie: {{zadanie}}.\n\nUzasadnienie: {{powod}}\n\nProszę o przesłanie pełnych akt szkody, w tym kosztorysu, wyceny wartości pojazdu przed szkodą i wyceny pozostałości.\n\nProszę o odpowiedź na piśmie. W razie odmowy skorzystam z pomocy Rzecznika Finansowego lub skieruję sprawę do sądu.\n\n\t\t{{ja}}",
+"tips": [
+"Dołącz niezależny kosztorys lub oferty podobnych aut."
+],
+"src": [
+[
+"kc",
+"363"
+],
+[
+"kc",
+"361"
+],
+[
+"uuo",
+"14"
+]
+]
+}
+]

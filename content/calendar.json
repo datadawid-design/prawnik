@@ -1,0 +1,138 @@
+[
+ {
+  "d": "2027-01-01",
+  "area": "praca",
+  "t": "Pensja minimalna 4950 zł i stawka godzinowa 32,30 zł",
+  "p": "Jedna stawka na cały 2027 rok.",
+  "links": [
+   {
+    "t": "Dz.U. 2026 poz. 1213",
+    "u": "https://dziennikustaw.gov.pl/D2026000121301.pdf"
+   }
+  ]
+ },
+ {
+  "d": "2027-01-01",
+  "area": "gospodarcze",
+  "t": "KSeF dla wszystkich firm",
+  "p": "Kończy się wyjątek dla sprzedaży do 10 000 zł miesięcznie.",
+  "links": [
+   {
+    "t": "Administracja skarbowa",
+    "u": "https://podatki.gov.pl/aktualnosci/ostatni-etap-wdrozenia-ksef-zmiany-od-1-stycznia-2027-r"
+   }
+  ]
+ },
+ {
+  "d": "2027-01-01",
+  "area": "majatek",
+  "t": "Przelewy na potrzeby rodziny bez PIT przy rozdzielności",
+  "p": "Wyłączenie obejmuje wszystkich małżonków.",
+  "links": [
+   {
+    "t": "Dz.U. 2026 poz. 1585",
+    "u": "https://api.sejm.gov.pl/eli/acts/DU/2026/1585/text.pdf"
+   }
+  ]
+ },
+ {
+  "d": "2027-01-03",
+  "area": "administracyjne",
+  "t": "Nowe zasady uchylania decyzji ZUS przez sąd",
+  "p": "Dotyczą odwołań wniesionych od tego dnia.",
+  "links": [
+   {
+    "t": "Dz.U. 2026 poz. 1608",
+    "u": "https://api.sejm.gov.pl/eli/acts/DU/2026/1608/text.pdf"
+   }
+  ]
+ },
+ {
+  "d": "2027-01-07",
+  "area": "cywilne",
+  "t": "Najem krótkoterminowy: ewidencja i numer obiektu",
+  "p": "Zgłoszenie w gminie obejmie też osoby bez działalności gospodarczej.",
+  "links": [
+   {
+    "t": "Dz.U. 2026 poz. 1775",
+    "u": "https://api.sejm.gov.pl/eli/acts/DU/2026/1775/text.pdf"
+   }
+  ]
+ },
+ {
+  "d": "2027-01-31",
+  "area": "medyczne",
+  "t": "Prawo pacjenta do równego traktowania",
+  "p": "Ustawa wprost zakaże dyskryminacji pacjentów, np. ze względu na wiek, niepełnosprawność lub narodowość.",
+  "links": [
+   {
+    "t": "Dz.U. 2026 poz. 1804",
+    "u": "https://api.sejm.gov.pl/eli/acts/DU/2026/1804/text.pdf"
+   }
+  ]
+ },
+ {
+  "d": "2027-05-05",
+  "area": "praca",
+  "t": "Koniec czasu na firmowe zasady przeciw mobbingowi",
+  "p": "Do tego dnia pracodawcy mają ustalić lub dostosować wewnętrzne zasady przeciwdziałania mobbingowi.",
+  "links": [
+   {
+    "t": "Poradnik Przedsiębiorcy",
+    "u": "https://poradnikprzedsiebiorcy.pl/-najwazniejsze-zmiany-w-prawie-pracy"
+   }
+  ]
+ },
+ {
+  "d": "2027-09-22",
+  "area": "praca",
+  "t": "Doktoranci: stypendium w czasie choroby i zasiłki",
+  "p": "Przez pierwsze dni choroby doktorant dostanie stypendium na zasadach wynagrodzenia chorobowego, a potem zasiłek.",
+  "links": [
+   {
+    "t": "Dz.U. 2026 poz. 1752",
+    "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001752"
+   }
+  ]
+ },
+ {
+  "d": "2027-09-27",
+  "area": "konsumenckie",
+  "t": "Reklamy „eko” i informacje dla konsumenta",
+  "p": "Ustawa określa, czym jest twierdzenie środowiskowe w reklamie, i zmienia informacje, które sklep podaje przed zakupem. Nowe brzmienie jest oznaczone przy artykułach.",
+  "links": [
+   {
+    "t": "Dz.U. 2026 poz. 1353",
+    "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001353"
+   },
+   {
+    "t": "Ustawa o prawach konsumenta",
+    "u": "#/ustawy/upk"
+   }
+  ]
+ },
+ {
+  "d": "2027-12-31",
+  "area": "gospodarcze",
+  "t": "Kończy się okres bez kar za błędy w KSeF",
+  "p": "Odroczenie trwa do końca 2027 roku.",
+  "links": [
+   {
+    "t": "Dz.U. 2026 poz. 1745",
+    "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001745"
+   }
+  ]
+ },
+ {
+  "d": "2028-01-01",
+  "area": "cywilne",
+  "t": "Wspólnota będzie mogła zakazać najmu na doby",
+  "p": "Uchwała da wynajmującemu najwyżej 6 miesięcy na zakończenie działalności.",
+  "links": [
+   {
+    "t": "Dz.U. 2026 poz. 1775",
+    "u": "https://api.sejm.gov.pl/eli/acts/DU/2026/1775/text.pdf"
+   }
+  ]
+ }
+]

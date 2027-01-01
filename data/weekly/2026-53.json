@@ -1,0 +1,462 @@
+{
+ "id": "2026-53",
+ "from": "2026-12-28",
+ "to": "2027-01-03",
+ "title": "Nowy rok: 4950 zł pensji minimalnej, KSeF dla wszystkich i przelewy małżonków bez PIT",
+ "edited": true,
+ "top": [
+  {
+   "t": "Pensja minimalna wynosi 4950 zł brutto",
+   "p": "Stawka godzinowa na zleceniu to 32,30 zł. Od pensji minimalnej zależą też inne kwoty, np. maksymalna odprawa i najniższe zadośćuczynienie za mobbing.",
+   "from": "2027-01-01",
+   "area": "praca",
+   "conf": 96,
+   "links": [
+    {
+     "t": "Dz.U. 2026 poz. 1213",
+     "u": "https://dziennikustaw.gov.pl/D2026000121301.pdf"
+    }
+   ],
+   "rel": [
+    "praca/placa-minimalna"
+   ]
+  },
+  {
+   "t": "Przelewy na dom bez PIT także przy rozdzielności",
+   "p": "Z ustawy o PIT wykreślono warunek wspólności majątkowej. Pieniądze na potrzeby rodziny nie są przychodem małżonka, nawet gdy macie intercyzę. Większe darowizny nadal trzeba zgłaszać.",
+   "from": "2027-01-01",
+   "area": "majatek",
+   "conf": 96,
+   "links": [
+    {
+     "t": "Dz.U. 2026 poz. 1585",
+     "u": "https://api.sejm.gov.pl/eli/acts/DU/2026/1585/text.pdf"
+    }
+   ],
+   "rel": [
+    "majatek/przelewy-malzonkow"
+   ]
+  },
+  {
+   "t": "KSeF obowiązuje już wszystkie firmy",
+   "p": "Limit 10 000 zł sprzedaży miesięcznie przestał działać, więc fakturę w KSeF wystawia także najmniejsza działalność. Kary za błędy odroczono do końca 2027 roku.",
+   "from": "2027-01-01",
+   "area": "gospodarcze",
+   "conf": 88,
+   "links": [
+    {
+     "t": "Administracja skarbowa",
+     "u": "https://podatki.gov.pl/aktualnosci/ostatni-etap-wdrozenia-ksef-zmiany-od-1-stycznia-2027-r"
+    },
+    {
+     "t": "Odroczenie kar: Dz.U. 2026 poz. 1745",
+     "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001745"
+    }
+   ],
+   "rel": [
+    "gospodarcze/ksef"
+   ]
+  },
+  {
+   "t": "Zwolnienie lekarskie może dotyczyć tylko jednej z prac",
+   "p": "Gdy masz co najmniej dwa tytuły do ubezpieczeń, lekarz na Twoje żądanie może nie wystawić L4 z jednego z nich. W tej pracy możesz wtedy zarabiać bez utraty zasiłku.",
+   "from": "2027-01-01",
+   "area": "praca",
+   "conf": 96,
+   "links": [
+    {
+     "t": "Ustawa zasiłkowa, art. 17",
+     "u": "#/ustawy/zas/17"
+    }
+   ],
+   "rel": [
+    "praca/l4-praca"
+   ]
+  },
+  {
+   "t": "Odsetki handlowe w pierwszym półroczu: 13,75%",
+   "p": "Tyle naliczysz firmie, która spóźnia się z zapłatą faktury. Gdy dłużnikiem jest publiczna placówka medyczna, stawka wynosi 11,75%.",
+   "from": "2027-01-01",
+   "area": "gospodarcze",
+   "conf": 96,
+   "links": [
+    {
+     "t": "M.P. 2026 poz. 1231",
+     "u": "https://monitorpolski.gov.pl/M2026000123101.pdf"
+    },
+    {
+     "t": "Policz odsetki",
+     "u": "#/narzedzia/odsetki"
+    }
+   ],
+   "rel": [
+    "gospodarcze/termin-platnosci"
+   ]
+  },
+  {
+   "t": "Sąd łatwiej uchyli wadliwą decyzję ZUS",
+   "p": "Sąd będzie mógł odesłać sprawę do ZUS przy rażącym naruszeniu procedury w większej liczbie spraw niż dotąd. Nie dotyczy to decyzji, która po raz pierwszy rozstrzyga o prawie do świadczenia. Odwołania wniesione wcześniej idą starym trybem.",
+   "from": "2027-01-03",
+   "area": "administracyjne",
+   "conf": 96,
+   "links": [
+    {
+     "t": "Dz.U. 2026 poz. 1608",
+     "u": "https://api.sejm.gov.pl/eli/acts/DU/2026/1608/text.pdf"
+    }
+   ],
+   "rel": [
+    "administracyjne/zus-decyzja"
+   ]
+  },
+  {
+   "t": "Najem na doby: zgłoszenie w gminie i numer w ogłoszeniu",
+   "p": "Nowe zasady obejmą także osoby bez firmy. Zakaz najmu uchwałą wspólnoty lub spółdzielni będzie możliwy od 2028 roku.",
+   "from": "2027-01-07",
+   "area": "cywilne",
+   "conf": 96,
+   "links": [
+    {
+     "t": "Dz.U. 2026 poz. 1775",
+     "u": "https://api.sejm.gov.pl/eli/acts/DU/2026/1775/text.pdf"
+    },
+    {
+     "t": "Ministerstwo Sportu i Turystyki",
+     "u": "https://www.gov.pl/web/sport/nowe-przepisy-w-sporcie-i-turystyce-w-2027-roku-wazne-zmiany-w-najmie-krotkoterminowym"
+    }
+   ],
+   "rel": [
+    "cywilne/najem-krotkoterminowy"
+   ]
+  },
+  {
+   "t": "Projekt: cena mieszkania nie wzrośnie po podpisaniu umowy",
+   "p": "Rządowy projekt zakazuje deweloperom podwyżek po umowie, wzmacnia ochronę przy wadach i podnosi zwrot opłaty rezerwacyjnej. 31 grudnia trafił do komisji, więc jeszcze nic się nie zmienia.",
+   "d": "2026-12-31",
+   "area": "konsumenckie",
+   "conf": 88,
+   "links": [
+    {
+     "t": "Druk sejmowy nr 3530",
+     "u": "https://www.sejm.gov.pl/sejm10.nsf/PrzebiegProc.xsp?nr=3530"
+    }
+   ],
+   "rel": []
+  }
+ ],
+ "entering": [
+  {
+   "t": "Kodeks postępowania cywilnego: art. 477^{14}",
+   "u": "#/ustawy/kpc/477_14",
+   "ref": "Nowe brzmienie",
+   "from": "2027-01-03",
+   "areas": [
+    "cywilne"
+   ]
+  },
+  {
+   "t": "Ustawa o działalności leczniczej: art. 26, 27",
+   "u": "#/ustawy/udl/26",
+   "ref": "Nowe brzmienie",
+   "from": "2027-01-04",
+   "areas": [
+    "medyczne"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o wspieraniu nowych inwestycji i innych ustaw",
+   "s": "Ustawa dotyczy zmian w zasadach działania Polskiej Strefy Inwestycji (PSI): zmiana zasad określania dochodu, który może być objęty zwolnieniem w ramach PSI;",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001542",
+   "ref": "Dz.U. 2026 poz. 1542",
+   "from": "2027-01-01",
+   "areas": [
+    "gospodarcze"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych i innych ustaw",
+   "s": "Ustawa dotyczy doprecyzowania pojęcia usługi hotelarskiej poprzez przyjęcie, że za usługę hotelarską uznaje się krótkotrwałą usługę trwającą nie dłużej niż 30 dni i że pojęcie to jest tożsame z pojęciem \"najmu krótkoterminowego\",…",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001775",
+   "ref": "Dz.U. 2026 poz. 1775",
+   "from": "2027-01-07",
+   "areas": [
+    "konsumenckie",
+    "cywilne"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o działalności leczniczej oraz ustawy o systemie informacji w ochronie zdrowia",
+   "s": "Ustawa dotyczy wprowadzenia większej jawności konkursów na udzielanie świadczeń zdrowotnych oraz zawieranych umów. Podmioty lecznicze będą publikować m.in. informacje o konkursach, ich wynikach oraz warunkach finansowych ofert.",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001607",
+   "ref": "Dz.U. 2026 poz. 1607",
+   "from": "2027-01-04",
+   "areas": [
+    "medyczne"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy: Kodeks postępowania cywilnego",
+   "s": "Ustawa dotyczy usprawnienia rozpatrywania spraw dotyczących ubezpieczeń społecznych. Sądy będą mogły w większej liczbie przypadków uchylić błędną decyzję organu rentowego, np.",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001608",
+   "ref": "Dz.U. 2026 poz. 1608",
+   "from": "2027-01-03",
+   "areas": [
+    "cywilne"
+   ]
+  },
+  {
+   "t": "Ustawa o usprawnieniu procesu inwestycyjnego w zakresie kluczowych inwestycji infrastrukturalnych",
+   "s": "Ustawa dotyczy przyspieszenia przygotowania i budowy najważniejszych inwestycji infrastrukturalnych, które mają znaczenie dla obronności Polski, bezpieczeństwa energetycznego, ochrony przeciwpowodziowej oraz rozwoju gospodarczego.",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001709",
+   "ref": "Dz.U. 2026 poz. 1709",
+   "from": "2026-12-31",
+   "areas": [
+    "cywilne",
+    "administracyjne"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych i innych ustaw",
+   "s": "Ustawa dotyczy wprowadzenia zasad powoływania Ośrodków Eksperckich Chorób Rzadkich; uszczelnienia systemu ubezpieczenia zdrowotnego w stosunku do osób w sytuacjach transgranicznych związanych ze stosowaniem unijnych przepisów o…",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001713",
+   "ref": "Dz.U. 2026 poz. 1713",
+   "from": "2026-12-31",
+   "areas": [
+    "medyczne",
+    "gospodarcze"
+   ]
+  },
+  {
+   "t": "Ustawa o Karcie Rodziny Mundurowej",
+   "s": "Ustawa dotyczy wprowadzenia Karty Rodziny Mundurowej i związanych z nią uprawnień dla beneficjentów, przyznawanych przez podmioty publiczne i niepubliczne w dostępie do oferowanych przez nie dóbr i usług oraz ustanowienia Dnia Rodziny…",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001733",
+   "ref": "Dz.U. 2026 poz. 1733",
+   "from": "2027-01-02",
+   "areas": [
+    "administracyjne"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o podatkach i opłatach lokalnych, ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku od czynności cywilnoprawnych",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001354",
+   "ref": "Dz.U. 2026 poz. 1354",
+   "from": "2027-01-01",
+   "areas": [
+    "gospodarcze"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o podatku od towarów i usług i innych ustaw",
+   "s": "Ustawa dotyczy usprawnienia zasad rozliczania VAT przy sprzedaży on-line towarów i usług w innych państwach Unii Europejskiej.",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001509",
+   "ref": "Dz.U. 2026 poz. 1509",
+   "from": "2027-01-01",
+   "areas": [
+    "gospodarcze"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o podatku akcyzowym oraz ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+   "s": "Ustawa dotyczy podwyżki stawek akcyzy w 2027 r. na alkohol etylowy, piwo, wino, napoje fermentowane i wyroby pośrednie; przeznaczenia dodatkowych wpływów z akcyzy na zwiększenie dotacji podmiotowej dla Narodowego Funduszu Zdrowia, a tym…",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001540",
+   "ref": "Dz.U. 2026 poz. 1540",
+   "from": "2027-01-01",
+   "areas": [
+    "medyczne",
+    "gospodarcze"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne",
+   "s": "Ustawa dotyczy m.in. przedłużenia na kolejne 10 lat ulgi podatkowej na robotyzację, zwiększenia o 100% ulgi dla honorowych dawców krwi oraz likwidacji ulgi na internet.",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001541",
+   "ref": "Dz.U. 2026 poz. 1541",
+   "from": "2027-01-01",
+   "areas": [
+    "gospodarcze"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o podatku dochodowym od osób fizycznych, ustawy o podatku dochodowym od osób prawnych oraz ustawy o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne",
+   "s": "Ustawa dotyczy ujednolicenia m.in. zasad opodatkowania świadczeń na zaspokojenie potrzeb rodziny, rozszerzenia zwolnienia podatkowego dla organizacji pozarządowych oraz doprecyzowania zasad obliczania daniny solidarnościowej",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001585",
+   "ref": "Dz.U. 2026 poz. 1585",
+   "from": "2027-01-01",
+   "areas": [
+    "gospodarcze"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o podatku dochodowym od osób fizycznych oraz ustawy o podatku dochodowym od osób prawnych",
+   "s": "Ustawa dotyczy uszczelnienia zasad opodatkowania fundacji rodzinnych i ograniczenia możliwości wykorzystywania preferencji podatkowych niezgodnie z celem, dla którego powstała ta instytucja. Nowe przepisy obejmą m.in.",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001586",
+   "ref": "Dz.U. 2026 poz. 1586",
+   "from": "2027-01-01",
+   "areas": [
+    "gospodarcze"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o podatku od towarów i usług oraz ustawy o zmianie ustawy o podatku od towarów i usług i innych ustaw",
+   "s": "Ustawa dotyczy odroczenia do końca 2027 r. nakładania kar pieniężnych za błędy związane z Krajowym Systemem e-Faktur (KSeF).",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001745",
+   "ref": "Dz.U. 2026 poz. 1745",
+   "from": "2026-12-31",
+   "areas": [
+    "gospodarcze"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o podatku dochodowym od osób prawnych oraz ustawy o portach i przystaniach morskich",
+   "s": "Ustawa dotyczy dostosowania zasad korzystania ze zwolnienia podatkowego przez podmioty zarządzające portami morskimi do wymogów unijnego prawa pomocy publicznej. Zwolnieniem zostaną objęte m.in.",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001762",
+   "ref": "Dz.U. 2026 poz. 1762",
+   "from": "2027-01-01",
+   "areas": [
+    "gospodarcze"
+   ]
+  },
+  {
+   "t": "Rozporządzenie w sprawie rodzajów podatków, opłat lub niepodatkowych należności budżetowych, których wpłata jest realizowana przy użyciu mikrorachunku podatkowego",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001510",
+   "ref": "Dz.U. 2026 poz. 1510",
+   "from": "2027-01-01",
+   "areas": [
+    "gospodarcze"
+   ]
+  },
+  {
+   "t": "Zmiana rozporządzenia w sprawie zakładania i prowadzenia ksiąg wieczystych w systemie teleinformatycznym",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001662",
+   "ref": "Dz.U. 2026 poz. 1662",
+   "from": "2027-01-01",
+   "areas": [
+    "cywilne"
+   ]
+  },
+  {
+   "t": "Zmiana rozporządzenia w sprawie gromadzenia danych osobowych i danych o podmiotach zbiorowych w Krajowym Rejestrze Karnym oraz usuwania tych danych z Rejestru",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001763",
+   "ref": "Dz.U. 2026 poz. 1763",
+   "from": "2027-01-06",
+   "areas": [
+    "administracyjne"
+   ]
+  },
+  {
+   "t": "Zmiana rozporządzenia w sprawie różnicowania stopy procentowej składki na ubezpieczenie społeczne z tytułu wypadków przy pracy i chorób zawodowych w zależności od zagrożeń zawodowych i ich skutków",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001773",
+   "ref": "Dz.U. 2026 poz. 1773",
+   "from": "2026-12-31",
+   "areas": [
+    "gospodarcze"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "t": "Zmiana ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych i innych ustaw",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001804",
+   "ref": "Dz.U. 2026 poz. 1804",
+   "from": "2027-01-31",
+   "areas": [
+    "medyczne"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu i innych ustaw",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001801",
+   "ref": "Dz.U. 2026 poz. 1801",
+   "from": "2027-01-01",
+   "areas": [
+    "gospodarcze"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych i innych ustaw",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001814",
+   "ref": "Dz.U. 2026 poz. 1814",
+   "from": "2027-01-01",
+   "areas": [
+    "medyczne"
+   ]
+  },
+  {
+   "t": "Zmiana ustawy o rachunkowości i innych ustaw",
+   "s": "Ustawa dotyczy uproszczenia zasady raportowania przez firmy tzw. sprawozdawczości zrównoważonego rozwoju (ESG), czyli np. informacji o wpływie działalności przedsiębiorstw na środowisko",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001790",
+   "ref": "Dz.U. 2026 poz. 1790",
+   "from": "2027-01-01",
+   "areas": [
+    "gospodarcze"
+   ]
+  },
+  {
+   "t": "Zmiana rozporządzenia w sprawie stanowisk i wymaganych kwalifikacji urzędników sądowych i innych pracowników oraz szczegółowych zasad wynagradzania referendarzy sądowych, starszych referendarzy sądowych, asystentów sędziów, starszych asystentów sędziów, urzędników oraz innych pracowników wojewódzkich sądów administracyjnych",
+   "u": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001795",
+   "ref": "Dz.U. 2026 poz. 1795",
+   "from": "2027-01-01",
+   "areas": [
+    "praca"
+   ]
+  }
+ ],
+ "sejm": [
+  {
+   "t": "Zmiana ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym oraz ustawy o zmianie ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym i innych ustaw",
+   "u": "https://www.sejm.gov.pl/sejm10.nsf/PrzebiegProc.xsp?nr=3530",
+   "s": "Projekt, druk nr 3530. Projekt dotyczy zwiększenia bezpieczeństwa osób kupujących mieszkania i domy jednorodzinne na rynku pierwotnym, czyli bezpośrednio od deweloperów."
+  },
+  {
+   "t": "Zmiana ustawy o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego i innych ustaw",
+   "u": "https://www.sejm.gov.pl/sejm10.nsf/PrzebiegProc.xsp?nr=3529",
+   "s": "Projekt, druk nr 3529. Projekt dotyczy zmian w zasadach wynajmowania mieszkań komunalnych. Gminy będą regularnie sprawdzać dochody i sytuację majątkową najemców, a także weryfikować, czy nadal potrzebują oni wsparcia mieszkaniowego."
+  }
+ ],
+ "news": [
+  {
+   "t": "Komunikat w sprawie sporządzania oraz wysyłki do szefa KAS sprawozdań finansowych podatników ryczałtu od dochodów spółek (tzw. estoński CIT)",
+   "u": "https://www.podatki.gov.pl/aktualnosci/komunikat-w-sprawie-sporzadzania-oraz-wysylki-do-szefa-kas-sprawozdan-finansowych-podatnikow-ryczaltu-od-dochodow-spolek-tzw-estonski-cit",
+   "s": "Administracja skarbowa",
+   "d": "2026-12-31"
+  },
+  {
+   "t": "Prowadź PKPiR i ewidencję przychodów elektronicznie w e-mikrofirmie",
+   "u": "https://www.podatki.gov.pl/aktualnosci/prowadz-pkpir-i-ewidencje-przychodow-elektronicznie-w-e-mikrofirmie",
+   "s": "Administracja skarbowa",
+   "d": "2026-12-31"
+  },
+  {
+   "t": "Kto w tym roku spóźniał się z płatnościami wobec swoich dostawców? Działania Prezesa UOKiK",
+   "u": "https://uokik.gov.pl/kto-w-tym-roku-spoznial-sie-z-platnosciami-wobec-swoich-dostawcow-dzialania-prezesa-uokik",
+   "s": "UOKiK",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Nowe zasady poboru opłaty miejscowej i uzdrowiskowej",
+   "u": "https://www.podatki.gov.pl/aktualnosci/nowe-zasady-poboru-oplaty-miejscowej-i-uzdrowiskowej",
+   "s": "Administracja skarbowa",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Mniej obowiązków związanych z raportowaniem ESG",
+   "u": "https://www.podatki.gov.pl/aktualnosci/mniej-obowiazkow-zwiazanych-z-raportowaniem-esg",
+   "s": "Administracja skarbowa",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Uwaga na fałszywe e-maile",
+   "u": "https://www.podatki.gov.pl/aktualnosci/uwaga-na-falszywe-e-maile-30122026",
+   "s": "Administracja skarbowa",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "W przeszukaniu liczy się czas. 10 mln zł kary dla właściciela sieci RTV Euro AGD",
+   "u": "https://uokik.gov.pl/w-przeszukaniu-liczy-sie-czas-10-mln-zl-kary-dla-wlasciciela-sieci-rtv-euro-agd",
+   "s": "UOKiK",
+   "d": "2026-12-29"
+  }
+ ],
+ "texts": [],
+ "affected": []
+}

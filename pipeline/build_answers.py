@@ -68,6 +68,10 @@ for area in AREAS:
         if not r["src"] and not r["ext"]: errs.append(f"{r['id']}: brak źródeł")
         if not r["a"]: errs.append(f"{r['id']}: brak odpowiedzi")
         out.append(r)
+# potoczne sformułowania pytań (content/variants.txt) pomagają tylko wyszukiwarce
+VAR = {l.split(":", 1)[0].strip(): [v.strip() for v in l.split(":", 1)[1].split(";") if v.strip()] for l in (ROOT/"content/variants.txt").read_text().splitlines() if ":" in l}
+errs += [f"warianty dla nieistniejącej odpowiedzi: {k}" for k in VAR if k not in {r["id"] for r in out}]
+for r in out: r["v"] = list(dict.fromkeys(r["v"]+VAR.get(r["id"], [])))
 ids = [r["id"] for r in out]; errs += [f"duplikat {i}" for i in set(ids) if ids.count(i) > 1]
 # graf: powiązania przez wspólne przepisy
 by = {}

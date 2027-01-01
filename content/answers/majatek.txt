@@ -91,3 +91,17 @@
 > Przy podpisaniu umowy spiszcie stan majątku obojga. To punkt wyjścia do rozliczenia.
 @ kro 51_3 | Dorobkiem każdego z małżonków jest wzrost wartości jego majątku po zawarciu umowy majątkowej
 @ kro 51_4 | może żądać wyrównania dorobków
+
+# przelewy-malzonkow | P | Czy przelew do męża lub żony przy rozdzielności jest opodatkowany?
+~ przelewy między małżonkami a podatek; intercyza a PIT; przelew na konto żony urząd skarbowy; pieniądze dla męża przy rozdzielności; darowizna dla żony podatek; czy trzeba zgłosić przelew małżonkowi; utrzymanie domu przy intercyzie podatek
+= Pieniądze na utrzymanie rodziny są bez PIT, od 1 stycznia 2027 r. także wtedy, gdy macie rozdzielność. Większą darowiznę na własne cele małżonka trzeba zgłosić, żeby nie zapłacić podatku.
+- Wcześniej wyłączenie z PIT dotyczyło tylko małżonków ze wspólnością majątkową.
+- Potrzeby rodziny to np. rachunki, mieszkanie, jedzenie, leczenie i wydatki na dzieci. Oboje macie obowiązek się na nie składać.
+- Darowizny od małżonka sumuje się z ostatnich 5 lat. Do 36 120 zł podatku nie ma, a wyższa kwota jest zwolniona po zgłoszeniu na formularzu SD-Z2.
+> W tytule przelewu na dom wpisz cel, np. „rachunki i zakupy”. Darowiznę przelej na konto i zgłoś w terminie.
+! 6 miesięcy od otrzymania darowizny na zgłoszenie SD-Z2
+? Granica między potrzebami rodziny a darowizną zależy od celu i wielkości przelewu.
+@ kro 27 | przyczyniać się do zaspokajania potrzeb rodziny
+@ psd 4a | w terminie 6 miesięcy od dnia powstania obowiązku podatkowego
+@ psd 9 | 36 120 zł
+% Ustawa z 5 listopada 2026 r. (Dz.U. 2026 poz. 1585), art. 1 pkt 1 | https://api.sejm.gov.pl/eli/acts/DU/2026/1585/text.pdf

@@ -569,6 +569,15 @@
 "uel 27": "a060aad03c"
 }
 },
+"cywilne/najem-krotkoterminowy": {
+"date": "2027-01-01",
+"h": {
+"wl 13": "16912e51fe",
+"wl 16": "bc4be3a06c",
+"wl 25": "fed7b26f1d",
+"kc 144": "05645390d2"
+}
+},
 "drogowe/predkosc-50": {
 "date": "2027-01-01",
 "h": {
@@ -788,6 +797,14 @@
 "h": {
 "kro 51_3": "ea2a776089",
 "kro 51_4": "8e0b11e192"
+}
+},
+"majatek/przelewy-malzonkow": {
+"date": "2027-01-01",
+"h": {
+"kro 27": "24490ef529",
+"psd 4a": "007c99c5c4",
+"psd 9": "2936065641"
 }
 },
 "rodzinne/rozwod": {

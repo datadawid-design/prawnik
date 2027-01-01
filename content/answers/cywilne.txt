@@ -422,3 +422,19 @@
 @ uel 28 | służy wyłącznie celom ewidencyjnym
 @ uel 35 | decyzję w sprawie wymeldowania obywatela polskiego, który opuścił miejsce pobytu stałego
 @ uel 27 | najpóźniej w 30 dniu
+
+# najem-krotkoterminowy | O | Czy wspólnota może zakazać najmu krótkoterminowego w bloku?
+~ airbnb w bloku; booking najem na doby sąsiad; wspólnota zakaz wynajmu na doby; najem krótkoterminowy rejestracja; numer identyfikacyjny mieszkania na wynajem; hałas turyści w bloku; czy mogę wynajmować mieszkanie na doby
+= Wprost dopiero od 1 stycznia 2028 r. Wtedy wspólnoty i spółdzielnie będą mogły przyjąć uchwałę z zakazem, a wynajmujący będzie miał do 6 miesięcy na zakończenie działalności.
+- Od 7 stycznia 2027 r. obiekt trzeba zgłosić do ewidencji w gminie. Dotyczy to też osób bez firmy.
+- Ogłoszenie na platformie wymaga numeru z Centralnego Wykazu Turystycznych Obiektów Noclegowych.
+- Już teraz sąsiedzi mogą reagować na hałas i łamanie porządku domowego, a w skrajnych sytuacjach wspólnota może żądać sprzedaży lokalu.
+> Jeśli wynajmujesz: złóż zgłoszenie w gminie i przygotuj regulamin porządkowy.
+> Jeśli przeszkadza Ci hałas: zapisuj daty, wzywaj policję lub straż miejską i zawiadom zarząd wspólnoty na piśmie.
+? Czy konkretna uchwała sprzed 2028 r. jest ważna, oceni sąd. Właściciel może ją zaskarżyć w ciągu 6 tygodni.
+@ wl 13 | przestrzegać porządku domowego
+@ wl 16 | wspólnota mieszkaniowa może w trybie procesu żądać sprzedaży lokalu w drodze licytacji
+@ wl 25 | w terminie 6 tygodni od dnia podjęcia uchwały
+@ kc 144 | zakłócały korzystanie z nieruchomości sąsiednich ponad przeciętną miarę
+% Ustawa z 19 listopada 2026 r. o najmie krótkoterminowym (Dz.U. 2026 poz. 1775) | https://api.sejm.gov.pl/eli/acts/DU/2026/1775/text.pdf
+% Ministerstwo Sportu i Turystyki: co się zmienia i od kiedy | https://www.gov.pl/web/sport/nowe-przepisy-w-sporcie-i-turystyce-w-2027-roku-wazne-zmiany-w-najmie-krotkoterminowym

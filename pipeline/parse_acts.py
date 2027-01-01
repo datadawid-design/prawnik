@@ -245,23 +245,27 @@ def parse(act, today):
 def main():
     today = sys.argv[1] if len(sys.argv) > 1 else dt.date.today().isoformat()
     OUT.mkdir(parents=True, exist_ok=True)
-    index = []
+    index = []; IX = ROOT / "data/acts-index.json"; prev = {a["id"]: a for a in json.loads(IX.read_text())} if IX.exists() else {}
     for act in ACTS:
-        if not (RAW / f"{act['id']}.pdf").exists():
-            print("brak", act["id"]); continue
-        meta = json.loads((RAW / f"{act['id']}.json").read_text())
-        r = parse(act, today)
-        arts = r["arts"]
+        # nieudane pobranie albo podejrzany wynik: zostaje poprzednia, sprawdzona wersja ustawy
+        try:
+            meta = json.loads((RAW / f"{act['id']}.json").read_text()); r = parse(act, today); arts = r["arts"]
+            if act["id"] in prev and len(arts) < .95 * prev[act["id"]]["count"]: raise ValueError(f"tylko {len(arts)} artykułów, było {prev[act['id']]['count']}")
+        except Exception as e:
+            print("ZOSTAJE POPRZEDNIA WERSJA", act["id"], e)
+            if act["id"] in prev: index.append(prev[act["id"]])
+            continue
         alive = [a for a in arts if a["t"] and not re.fullmatch(r"\(?\(?(uchylony|pominięty|skreślony|utracił moc|pominięte)\)?\.?.*", a["t"][:14] if len(a["t"]) < 40 else "x")]
         d = {"id": act["id"], "eli": act["eli"], "name": act["name"], "short": act["short"], "title": meta["title"],
              "stamp": r["stamp"], "basis": r["basis"], "asOf": today, "changeDate": meta["changeDate"][:10],
              "url": f"https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id={meta['address']}",
              "pdf": f"https://api.sejm.gov.pl/eli/acts/{act['eli']}/text/U/" + next(t["fileName"] for t in meta["texts"] if t["type"] == "U"),
              "arts": arts}
-        (OUT / f"{act['id']}.json").write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")))
+        f = OUT / f"{act['id']}.json"; old = json.loads(f.read_text()) if f.exists() else {}
+        if {**old, "asOf": 0} != {**d, "asOf": 0}: f.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")))
         index.append({k: d[k] for k in ("id", "eli", "name", "short", "title", "stamp", "basis", "asOf", "changeDate", "url", "pdf")} | {"area": act["area"], "count": len(arts), "alive": len(alive), "pending": sum("pending" in a for a in arts)})
         print(f"{act['id']:5} art={len(arts):5} żywe={len(alive):5} pend={index[-1]['pending']:4} {r['stats']} stan={r['stamp']} | {r['basis'][:90]}")
-    (ROOT / "data/acts-index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1))
+    IX.write_text(json.dumps(index, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":
