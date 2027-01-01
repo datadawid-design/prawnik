@@ -34,6 +34,11 @@ Ręczne uruchomienie: Actions → strona → Run workflow.
 
 Po zmianie odpowiedzi sprawdzonej z ustawą: `python pipeline/build_answers.py --strict --verify`.
 
+## Pytanie z terminala
+
+    node pipeline/ask.mjs "szef nie wypłacił pensji"
+    node pipeline/ask.mjs "art. 188 kodeksu pracy"
+
 ## Testy
 
     node --test tests/*.test.mjs
