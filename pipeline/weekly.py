@@ -59,7 +59,7 @@ for p in sorted(pr, key=lambda p: p["changeDate"], reverse=True):
     if p["documentType"] != "projekt ustawy" or not A <= p["changeDate"][:10] <= B or p.get("ELI"): continue
     t = p["title"]; z = areas(t)
     if not z or SKIP.search(t): continue
-    sejm.append({"t": short(t), "u": f"https://www.sejm.gov.pl/sejm10.nsf/PrzebiegProc.xsp?nr={p['number']}", "s": ("Uchwalony przez Sejm. " if p.get("passed") else "Projekt, druk nr "+p["number"]+". ")+cut(p.get("description"), 300)})
+    sejm.append({"t": short(t), "u": f"https://www.sejm.gov.pl/sejm{p.get('term', 10)}.nsf/PrzebiegProc.xsp?nr={p['number']}", "s": ("Uchwalony przez Sejm. " if p.get("passed") else "Projekt, druk nr "+p["number"]+". ")+cut(p.get("description"), 300)})
 # wiadomości urzędów
 def page(n, u):
     f = PG/f"{n}.html"
