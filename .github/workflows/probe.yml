@@ -1,5 +1,5 @@
 name: probe
-on: {workflow_dispatch: {}, push: {paths: ['.github/workflows/probe.yml']}}
+on: {workflow_dispatch: {}, push: {paths: ['.github/workflows/probe.yml','pipeline/acts.json']}}
 permissions: {contents: read}
 jobs:
   probe:
@@ -12,7 +12,6 @@ jobs:
       - run: |
           set +e; mkdir -p .cache/raw/pages
           i=0; for u in https://uokik.gov.pl/aktualnosci https://bip.brpo.gov.pl/rss.xml https://www.zus.pl/o-zus/aktualnosci https://www.podatki.gov.pl/aktualnosci/ https://www.biznes.gov.pl/pl/aktualnosci; do i=$((i+1)); curl -sS -L -m 30 -A "Mozilla/5.0 (X11; Linux x86_64) Chrome/131.0 Safari/537.36" -o .cache/raw/pages/$i.html "$u"; done; ls -la .cache/raw/pages
-          rm -f .cache/raw/??.pdf .cache/raw/???.pdf .cache/raw/????.pdf
           mkdir -p .cache/raw/out && cp data/unmerged.json .cache/raw/out/
       - uses: actions/upload-artifact@v4
         with: {name: raw2, path: .cache/raw, include-hidden-files: true, retention-days: 3}
