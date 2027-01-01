@@ -29,8 +29,10 @@ def short(t):
     t = re.sub(r",? oraz niektórych innych ustaw$", " i innych ustaw", t); return re.sub(r"\s+", " ", re.sub(r"\s+-\s+", " – ", t)).strip()
 def cut(t, n=420):
     t = re.sub(r"\s\?\s", " – ", re.sub(r"\s+", " ", t or "")).strip(); t = t[:1].upper()+t[1:]
+    t = re.sub(r"\s*Nowe przepisy realizują działania deregulacyjne rządu\.?", "", t)
     if len(t) <= n: return t
-    s = t[:n]; i = max(s.rfind(". "), s.rfind("; ")); return s[:i+1] if i > 120 else s.rsplit(" ", 1)[0]+"…"
+    s = t[:n]; i = max([m.start() for m in re.finditer(r"(?<!m\.in)(?<!\bnp)(?<!\btj)(?<!\btzw)(?<!\bart)(?<!\bust)(?<!\br)\. (?=[A-ZŁŚŻŹĆ])|; ", s)] or [0])
+    return s[:i]+"." if i > 120 else re.sub(r"[\s,;:(–-]+$", "", s.rsplit(" ", 1)[0])+"…"
 isap = lambda x: "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id="+x["address"]
 du = json.loads((RAW/"du.json").read_text()); du = du.get("items", du); pr = json.loads((RAW/"processes.json").read_text()); pr = pr.get("items", pr) if isinstance(pr, dict) else pr
 desc = {p["ELI"]: p for p in pr if p.get("ELI")}; bare = lambda t: re.sub(r"\W+", " ", re.sub(r"^.*?(?= o | zmieniając| - )", "", re.sub(r"^.*?(projekt ustawy|\d{4} r\.)", "", t))).strip().lower()
@@ -87,7 +89,9 @@ else:
         n = [ELI[r]["name"] for r in amended(x) if r in ELI]; p = about(x); i = item(x)
         if not n and not p: continue
         f = x.get("entryIntoForce"); D = dt.date.fromisoformat(f) if f else None
-        seen.add(x["displayAddress"]); top.append({"t": i["t"], "p": " ".join(filter(None, [re.sub("^Projekt dotyczy:?", "Ustawa dotyczy", cut(p.get("description"), 420)) if p and p.get("description") else ("Zmienia także: "+", ".join(n[:3])+"." if n else ""), f"Obowiązuje od {D.day} {MON[D.month-1]} {D.year} r." if D else ""])), "d": x.get("promulgation"), "area": (i["areas"] or [None])[0], "links": [{"t": x["displayAddress"], "u": isap(x)}], "rel": []})
+        seen.add(x["displayAddress"]); txt = re.sub("^Projekt dotyczy:?", "Ustawa dotyczy", cut(p.get("description"), 420)).strip() if p and p.get("description") else ("Zmienia także: "+", ".join(n[:3]) if n else "")
+        if txt and txt[-1] not in ".…!?": txt = re.sub(r"[,;:\s]+$", "", txt)+"."
+        top.append({"t": i["t"], "p": txt, "d": x.get("promulgation"), **({"from": D.isoformat()} if D else {}), "area": (i["areas"] or [None])[0], "links": [{"t": x["displayAddress"], "u": isap(x)}], "rel": []})
         if len(top) == 6: break
     title = f"Przegląd tygodnia: {a.day}{' '+MON[a.month-1] if a.month != b.month else ''} – {b.day} {MON[b.month-1]} {b.year}"; edited = False
     if not top: top = [{"t": "Spokojny tydzień", "p": "W Dzienniku Ustaw nie pojawiła się żadna ustawa, która zmienia akty z tej bazy. Niżej są nowe rozporządzenia i projekty w Sejmie.", "d": B, "links": []}]
