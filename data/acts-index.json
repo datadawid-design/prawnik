@@ -647,5 +647,217 @@
   "count": 132,
   "alive": 132,
   "pending": 0
+ },
+ {
+  "id": "uwyp",
+  "eli": "DU/2002/1673",
+  "name": "Ustawa o ubezpieczeniu wypadkowym",
+  "short": "u. wypadkowa",
+  "title": "Ustawa z dnia 30 października 2002 r. o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych.",
+  "stamp": "2026-04-17",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 1644, z 2026 r. poz. 26.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-29",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20021991673",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2002/1673/text/U/D20021673Lj.pdf",
+  "area": [
+   "praca"
+  ],
+  "count": 68,
+  "alive": 63,
+  "pending": 0
+ },
+ {
+  "id": "ufa",
+  "eli": "DU/2007/1378",
+  "name": "Ustawa o pomocy osobom uprawnionym do alimentów",
+  "short": "u.p.o.u.a.",
+  "title": "Ustawa z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów",
+  "stamp": "2026-02-03",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 79.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-02-03",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20071921378",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2007/1378/text/U/D20071378Lj.pdf",
+  "area": [
+   "rodzinne"
+  ],
+  "count": 50,
+  "alive": 47,
+  "pending": 0
+ },
+ {
+  "id": "kkom",
+  "eli": "DU/2018/770",
+  "name": "Ustawa o kosztach komorniczych",
+  "short": "u.k.k.",
+  "title": "Ustawa z dnia 28 lutego 2018 r. o kosztach komorniczych",
+  "stamp": "2024-03-21",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 377.",
+  "asOf": "2027-01-01",
+  "changeDate": "2024-03-21",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000770",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2018/770/text/U/D20180770Lj.pdf",
+  "area": [
+   "cywilne"
+  ],
+  "count": 51,
+  "alive": 51,
+  "pending": 0
+ },
+ {
+  "id": "kwh",
+  "eli": "DU/1982/147",
+  "name": "Ustawa o księgach wieczystych i hipotece",
+  "short": "u.k.w.h.",
+  "title": "Ustawa z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece.",
+  "stamp": "2026-12-15",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1066.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-15",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19820190147",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1982/147/text/U/D19820147Lj.pdf",
+  "area": [
+   "cywilne"
+  ],
+  "count": 132,
+  "alive": 117,
+  "pending": 2
+ },
+ {
+  "id": "pb",
+  "eli": "DU/1994/414",
+  "name": "Prawo budowlane",
+  "short": "pr. bud.",
+  "title": "Ustawa z dnia 7 lipca 1994 r. - Prawo budowlane.",
+  "stamp": "2026-12-01",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 524, 605, 646, 1161, 1347.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-16",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19940890414",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1994/414/text/U/D19940414Lj.pdf",
+  "area": [
+   "cywilne",
+   "administracyjne"
+  ],
+  "count": 239,
+  "alive": 220,
+  "pending": 1
+ },
+ {
+  "id": "ups",
+  "eli": "DU/2004/593",
+  "name": "Ustawa o pomocy społecznej",
+  "short": "u.p.s.",
+  "title": "Ustawa z dnia 12 marca 2004 r. o pomocy społecznej",
+  "stamp": "2026-07-29",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 639, 974, 986.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-09-04",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20040640593",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2004/593/text/U/D20040593Lj.pdf",
+  "area": [
+   "rodzinne",
+   "administracyjne"
+  ],
+  "count": 245,
+  "alive": 197,
+  "pending": 0
+ },
+ {
+  "id": "pgk",
+  "eli": "DU/1989/163",
+  "name": "Prawo geodezyjne i kartograficzne",
+  "short": "p.g.k.",
+  "title": "Ustawa z dnia 17 maja 1989 r. Prawo geodezyjne i kartograficzne.",
+  "stamp": "2026-12-16",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 1389.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-16",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19890300163",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1989/163/text/U/D19890163Lj.pdf",
+  "area": [
+   "cywilne"
+  ],
+  "count": 133,
+  "alive": 128,
+  "pending": 2
+ },
+ {
+  "id": "uel",
+  "eli": "DU/2010/1427",
+  "name": "Ustawa o ewidencji ludności",
+  "short": "u.e.l.",
+  "title": "Ustawa z dnia 24 września 2010 r. o ewidencji ludności",
+  "stamp": "2026-10-08",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2026 r. poz. 384, 1206.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-12-18",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20102171427",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2010/1427/text/U/D20101427Lj.pdf",
+  "area": [
+   "administracyjne",
+   "cywilne"
+  ],
+  "count": 102,
+  "alive": 89,
+  "pending": 8
+ },
+ {
+  "id": "pprz",
+  "eli": "DU/1984/272",
+  "name": "Prawo przewozowe",
+  "short": "pr. przew.",
+  "title": "Ustawa z dnia 15 listopada 1984 r. Prawo przewozowe.",
+  "stamp": "2026-08-03",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2024 r. poz. 1262, z 2026 r. poz. 912.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-08-03",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19840530272",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1984/272/text/U/D19840272Lj.pdf",
+  "area": [
+   "konsumenckie"
+  ],
+  "count": 101,
+  "alive": 91,
+  "pending": 0
+ },
+ {
+  "id": "udp",
+  "eli": "DU/1985/60",
+  "name": "Ustawa o drogach publicznych",
+  "short": "u.d.p.",
+  "title": "Ustawa z dnia 21 marca 1985 r. o drogach publicznych.",
+  "stamp": "2026-10-08",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2025 r. poz. 889, z 2026 r. poz. 815, 982.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-11-27",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19850140060",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/1985/60/text/U/D19850060Lj.pdf",
+  "area": [
+   "drogowe"
+  ],
+  "count": 182,
+  "alive": 165,
+  "pending": 0
+ },
+ {
+  "id": "pnar",
+  "eli": "DU/2005/1485",
+  "name": "Ustawa o przeciwdziałaniu narkomanii",
+  "short": "u.p.n.",
+  "title": "Ustawa z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii",
+  "stamp": "2026-08-19",
+  "basis": "Opracowano na podstawie: t.j. Dz. U. z 2023 r. poz. 1939, z 2026 r. poz. 1004.",
+  "asOf": "2027-01-01",
+  "changeDate": "2026-11-18",
+  "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20051791485",
+  "pdf": "https://api.sejm.gov.pl/eli/acts/DU/2005/1485/text/U/D20051485Lj.pdf",
+  "area": [
+   "karne"
+  ],
+  "count": 136,
+  "alive": 119,
+  "pending": 0
  }
 ]

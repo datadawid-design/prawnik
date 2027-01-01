@@ -123,3 +123,57 @@
 @ kro 128 | obciąża krewnych w linii prostej oraz rodzeństwo
 @ kro 133 | tylko ten, kto znajduje się w niedostatku
 @ kro 144_1 | jest sprzeczne z zasadami współżycia społecznego
+
+# opieka-naprzemienna | O | Czy sąd może ustalić opiekę naprzemienną?
+~ opieka naprzemienna; tydzień u mamy tydzień u taty; dziecko mieszka na zmianę u rodziców; plan wychowawczy; opieka 50 na 50; alimenty przy opiece naprzemiennej
+= Tak. Dziecko może mieszkać z każdym z rodziców w powtarzających się okresach. Decyduje dobro dziecka, a najłatwiej o to, gdy rodzice przedstawią zgodne pisemne porozumienie.
+- Bez porozumienia sąd rozstrzyga sam, biorąc pod uwagę prawo dziecka do wychowania przez oboje rodziców.
+- Za utrudnianie ustalonej opieki sąd może nakazać zapłatę, tak jak przy kontaktach.
+- Alimenty nie znikają automatycznie. Liczą się możliwości każdego z rodziców i podział kosztów.
+> Przygotuj plan: kalendarz, szkoła, lekarz, święta, koszty.
+? Sądy patrzą na odległość mieszkań, wiek dziecka i to, czy rodzice potrafią się porozumieć.
+@ kro 58 | pisemne porozumienie małżonków o sposobie wykonywania władzy rodzicielskiej
+@ kro 107 | prawo dziecka do wychowania przez oboje rodziców
+@ kpc 598_22 | dziecko będzie mieszkać z każdym z rodziców w powtarzających się okresach
+@ kro 135 | zarobkowych i majątkowych możliwości zobowiązanego
+
+# alimenty-pelnoletni | U | Do kiedy trzeba płacić alimenty na dorosłe dziecko?
+~ alimenty po 18 roku życia; alimenty na studenta; dziecko rzuciło studia a alimenty; do którego roku życia alimenty; alimenty do rąk pełnoletniego dziecka; uchylenie alimentów na dorosłe dziecko; alimenty do 25 roku życia
+= Nie ma granicy wieku. Obowiązek trwa, dopóki dziecko nie jest w stanie utrzymać się samodzielnie. Nie kończy się sam z 18. urodzinami ani z końcem szkoły.
+- Rodzic może się uchylić, gdy płacenie jest dla niego nadmiernym uszczerbkiem albo dziecko nie stara się o samodzielność, np. porzuca naukę.
+- Po uzyskaniu pełnoletności uprawnionym jest samo dziecko i ono odbiera pieniądze.
+- Dorosły, który już się usamodzielnił, może żądać alimentów tylko w niedostatku.
+> Nie przestawaj płacić samowolnie, gdy jest wyrok. Złóż pozew o uchylenie obowiązku albo zawrzyjcie ugodę.
+? Studia dzienne zwykle uzasadniają dalsze alimenty, jeśli dziecko uczy się systematycznie.
+@ kro 133 | nie jest jeszcze w stanie utrzymać się samodzielnie
+@ kro 133 | dziecko nie dokłada starań w celu uzyskania możności samodzielnego utrzymania się
+@ kro 133 | kto znajduje się w niedostatku
+@ kro 138 | W razie zmiany stosunków można żądać zmiany orzeczenia lub umowy
+
+# fundusz-alimentacyjny | P | Kiedy należą się pieniądze z funduszu alimentacyjnego?
+~ fundusz alimentacyjny; świadczenie gdy ojciec nie płaci; bezskuteczna egzekucja alimentów; kryterium dochodowe fundusz alimentacyjny; dług wobec funduszu alimentacyjnego; ile wynosi świadczenie z funduszu
+= Gdy komornik przez ostatnie 2 miesiące nie ściągnął pełnych alimentów, a dochód w rodzinie nie przekracza 1665 zł na osobę. Świadczenie równa się alimentom, ale najwyżej 1000 zł miesięcznie.
+- Przysługuje do 18 lat, a przy nauce do 25 lat. Przy znacznym stopniu niepełnosprawności bezterminowo.
+- Przy niewielkim przekroczeniu dochodu świadczenie jest pomniejszane o nadwyżkę.
+- Dłużnik musi zwrócić gminie wypłacone kwoty z odsetkami.
+> Weź od komornika zaświadczenie o bezskuteczności egzekucji i złóż wniosek w gminie lub ośrodku pomocy społecznej.
+? Próg 1665 zł obowiązuje od 1 października 2026 r.
+@ ufa 2 | w okresie ostatnich dwóch miesięcy nie wyegzekwowano pełnej należności
+@ ufa 9 | do ukończenia przez nią 25 roku życia
+@ ufa 10 | nie wyższej niż 1000 zł
+@ ufa 27 | jest obowiązany do zwrotu organowi właściwemu wierzyciela
+% Ministerstwo Rodziny: kryterium dochodowe | https://www.gov.pl/web/rodzina/kryteria-dochodowe
+
+# dps | P | Czy muszę płacić za pobyt rodzica lub dziadka w DPS?
+~ opłata za dom pomocy społecznej; gmina każe płacić za DPS matki; zwolnienie z opłaty za DPS; kto płaci za dom opieki; dps babcia wnuki; ojciec w DPS a nie miałem z nim kontaktu
+= Możliwe, ale dopiero po mieszkańcu domu i tylko przy odpowiednio wysokim dochodzie. Płaci najpierw on sam (do 70% dochodu), potem małżonek, dzieci i wnuki, a na końcu gmina.
+- Rodzina płaci, gdy dochód przekracza 300% kryterium dochodowego. Po zapłacie musi jej zostać co najmniej ta kwota.
+- Można prosić o częściowe lub całkowite zwolnienie, np. z powodu choroby, bezrobocia albo samotnego rodzicielstwa.
+- Całkowite zwolnienie należy się, gdy mieszkaniec był pozbawiony władzy rodzicielskiej nad Tobą lub skazany za umyślne przestępstwo na Twoją szkodę.
+> Złóż wniosek o zwolnienie i dołącz dowody: wyroki, zaświadczenia, rachunki. Od decyzji przysługuje odwołanie.
+? Rażące naruszanie obowiązków rodzinnych przez mieszkańca, np. brak alimentów czy przemoc, także może uzasadniać zwolnienie.
+@ ups 61 | małżonek, zstępni przed wstępnymi
+@ ups 61 | niewięcej jednak niż 70 % swojego dochodu
+@ ups 61 | 300 % kryterium dochodowego
+@ ups 64 | można zwolnić z tej opłaty częściowo lub całkowicie
+@ ups 64a | prawomocne orzeczenie sądu o pozbawieniu tego mieszkańca władzy rodzicielskiej

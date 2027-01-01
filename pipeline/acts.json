@@ -40,7 +40,6 @@
 {"id": "pb", "eli": "DU/1994/414", "short": "pr. bud.", "name": "Prawo budowlane", "area": ["cywilne", "administracyjne"]},
 {"id": "ups", "eli": "DU/2004/593", "short": "u.p.s.", "name": "Ustawa o pomocy społecznej", "area": ["rodzinne", "administracyjne"]},
 {"id": "pgk", "eli": "DU/1989/163", "short": "p.g.k.", "name": "Prawo geodezyjne i kartograficzne", "area": ["cywilne"]},
-{"id": "syg", "eli": "DU/2024/928", "short": "u.o.s.", "name": "Ustawa o ochronie sygnalistów", "area": ["praca"]},
 {"id": "uel", "eli": "DU/2010/1427", "short": "u.e.l.", "name": "Ustawa o ewidencji ludności", "area": ["administracyjne", "cywilne"]},
 {"id": "pprz", "eli": "DU/1984/272", "short": "pr. przew.", "name": "Prawo przewozowe", "area": ["konsumenckie"]},
 {"id": "udp", "eli": "DU/1985/60", "short": "u.d.p.", "name": "Ustawa o drogach publicznych", "area": ["drogowe"]},

@@ -191,3 +191,40 @@
 - Powtórka w ciągu 2 lat oznacza co najmniej podwójną dolną granicę grzywny.
 @ kw 97a | grzywny w wysokości nie niższej niż 2000 złotych
 @ prd 28 | upewnić się, czy nie zbliża się pojazd szynowy
+
+# zwrot-prawa-jazdy | P | Jak odzyskać prawo jazdy po zatrzymaniu lub zakazie?
+~ odzyskanie prawa jazdy; zwrot prawa jazdy po 3 miesiącach; egzamin kontrolny po zakazie; badania po jeździe po alkoholu; cofnięte uprawnienia; prawo jazdy po latach; przywrócenie uprawnień
+= Po upływie okresu zatrzymania lub zakazu prawo jazdy zwraca starosta. Jeśli byłeś go pozbawiony dłużej niż rok, musisz najpierw zdać egzamin państwowy.
+- Po jeździe po alkoholu potrzebne jest też badanie lekarskie.
+- W czasie obowiązywania zakazu prawo jazdy nie może być wydane.
+- Jazda mimo cofniętych uprawnień to przestępstwo, zagrożone karą do 2 lat więzienia.
+> Zapytaj w wydziale komunikacji, jakich dokumentów wymaga Twoja sprawa, i zapisz się na badania przed końcem zakazu.
+? Lista wymagań zależy od powodu utraty prawa jazdy: punkty, prędkość, alkohol lub zdrowie.
+@ ukp 49 | była pozbawiona na okres przekraczający rok
+@ ukp 75 | jeżeli kierował pojazdem w stanie nietrzeźwości
+@ ukp 12 | w okresie i zakresie obowiązywania tego zakazu
+@ kk 180a | nie stosując się do decyzji właściwego organu o cofnięciu uprawnienia
+
+# szkoda-calkowita | U | Ubezpieczyciel uznał szkodę całkowitą albo zaniżył wycenę. Co mogę zrobić?
+~ szkoda całkowita z OC sprawcy; zaniżona wycena wraku; auto zastępcze odszkodowanie; utrata wartości pojazdu; ubezpieczyciel mówi że naprawa się nie opłaca; kosztorys zaniżony; wrak po wypadku
+= Z OC sprawcy szkoda jest całkowita dopiero, gdy naprawa kosztuje więcej niż auto było warte przed wypadkiem. Dostajesz wtedy różnicę między wartością auta przed szkodą a wartością wraku.
+- Przy polisie AC granicę określa umowa. Często jest niższa niż wartość auta.
+- Z OC sprawcy należy się też zwrot celowych i uzasadnionych kosztów najmu auta zastępczego.
+- Wybór między naprawą a pieniędzmi należy do Ciebie, chyba że naprawa jest niemożliwa lub nadmiernie kosztowna.
+> Zamów niezależną wycenę, sprawdź ceny podobnych aut i wraku, złóż reklamację. Dalej jest Rzecznik Finansowy i sąd.
+? Utrata wartości handlowej auta bywa zasądzana, zwykle przy nowszych, bezwypadkowych wcześniej samochodach.
+@ kc 363 | według wyboru poszkodowanego
+@ kc 361 | straty, które poszkodowany poniósł
+@ uuo 14 | w terminie 30 dni licząc od dnia złożenia
+% Rzecznik Finansowy: szkoda całkowita z OC | https://mu.rf.gov.pl/65/art-2.html
+% Uchwała SN III CZP 5/11 o aucie zastępczym | https://rf.gov.pl/wp-content/uploads/2024/04/Uchwala-SN_auto_zastepcze_2010-1.pdf
+
+# oplata-parkingowa | P | Dostałem wezwanie za parkowanie bez opłaty. Czy to mandat?
+~ mandat za parkowanie; opłata dodatkowa strefa płatnego parkowania; brak biletu parkingowego; wezwanie na parkingu przy sklepie; kara za postój; nie zapłaciłem za parking
+= W miejskiej strefie to nie mandat, tylko opłata dodatkowa. Jej wysokość ustala rada gminy, najwyżej 10% płacy minimalnej, czyli 495 zł w 2027 r.
+- Nie dostaniesz za nią punktów karnych.
+- Parking prywatny, np. przy sklepie, działa na podstawie regulaminu. Tam opłata wynika z umowy, a spór rozstrzyga sąd cywilny.
+> Sprawdź, kto wystawił wezwanie, i złóż reklamację, jeśli masz dowód opłaty albo oznakowanie było niewidoczne.
+@ udp 13f | pobiera się opłatę dodatkową
+@ udp 13f | nie może przekroczyć 10 % minimalnego wynagrodzenia
+@ udp 13b | w strefie płatnego parkowania, w wyznaczonym miejscu

@@ -77,3 +77,59 @@
 > Opisz błąd, dołącz zrzuty ekranu, wersję systemu i wyznacz rozsądny termin naprawy.
 @ upk 43m | konsument może żądać doprowadzenia do ich zgodności z umową
 @ upk 43k | aktualizacj
+
+# gwarancja | P | Gwarancja czy reklamacja u sprzedawcy: co wybrać?
+~ gwarancja producenta; czy gwarancja biegnie od nowa po naprawie; karta gwarancyjna; odmowa gwarancji; wydłużenie gwarancji po naprawie; sklep odsyła do producenta; serwis odrzucił gwarancję
+= Masz obie drogi niezależnie od siebie i sam wybierasz. Reklamacja do sklepu zwykle daje więcej, bo wynika z ustawy. Gwarancja daje tylko to, co zapisano w jej warunkach.
+- Jeśli warunki nie mówią inaczej, gwarancja trwa 2 lata od wydania rzeczy.
+- Po wymianie na nową rzecz lub istotnej naprawie gwarancja biegnie od nowa. Po innej naprawie wydłuża się o czas, gdy rzecz była w serwisie.
+- Gdy korzystasz z gwarancji, termin na reklamację u sprzedawcy jest zawieszony.
+- Gdy gwarancja nie podaje terminu naprawy, serwis ma 14 dni od dostarczenia rzeczy.
+> Sklep nie może odmówić przyjęcia reklamacji, odsyłając Cię do producenta. Zaznacz na piśmie, że to reklamacja do sprzedawcy.
+@ kc 577 | termin gwarancji wynosi dwa lata
+@ kc 579 | niezależnie od uprawnień wynikających z gwarancji
+@ kc 580 | w terminie czternastu dni
+@ kc 581 | termin gwarancji biegnie na nowo
+@ kc 581 | termin gwarancji ulega przedłużeniu o czas
+
+# sprzedaz-prywatna | U | Sprzedałem coś prywatnie na OLX. Czy muszę przyjąć zwrot?
+~ kupujący żąda zwrotu olx; zwrot na allegro lokalnie; sprzedaż prywatna a zwrot; sprzedawca prywatny rękojmia; vinted zwrot; używana rzecz okazała się zepsuta; kupiłem używane od osoby prywatnej
+= Zwrotu „bo się rozmyśliłem” nie musisz przyjąć, bo prawo do 14 dni dotyczy tylko zakupów od przedsiębiorcy. Odpowiadasz jednak za wady, które rzecz miała przy sprzedaży.
+- Przy wadzie kupujący może żądać naprawy, obniżki ceny, a przy istotnej wadzie zwrotu.
+- Odpowiedzialność można ograniczyć lub wyłączyć w umowie, np. w wiadomości potwierdzonej przez kupującego. Nie działa to, gdy wadę zatajono podstępnie.
+- Uszkodzenie w transporcie to zwykle sprawa między kupującym a przewoźnikiem, jeśli rzecz wydano mu sprawną i dobrze zapakowaną.
+> Zachowaj zdjęcia, opis oferty i rozmowę. Poproś kupującego o dowód, że wada istniała wcześniej.
+? Regulamin serwisu (np. ochrona kupującego) może dawać kupującemu więcej niż ustawa.
+@ upk 27 | Konsument, który zawarł umowę na odległość lub poza lokalem przedsiębiorstwa
+@ kc 556 | Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz sprzedana ma wadę
+@ kc 558 | Strony mogą odpowiedzialność z tytułu rękojmi rozszerzyć, ograniczyć lub wyłączyć
+@ kc 559 | które istniały w chwili przejścia niebezpieczeństwa na kupującego
+@ kc 560 | obniżeniu ceny albo odstąpieniu od umowy
+
+# rezygnacja-usluga | U | Chcę zrezygnować z kursu, siłowni albo innej usługi. Co muszę zapłacić?
+~ rezygnacja z kursu prawa jazdy; rezygnacja z siłowni; zwrot pieniędzy za szkolenie; wypowiedzenie umowy o usługę; zerwanie umowy z kancelarią; zwrot za niewykorzystane zajęcia; odstąpienie od umowy z fotografem
+= Umowę o usługę możesz wypowiedzieć w każdej chwili. Płacisz za to, co już wykonano, i zwracasz poniesione wydatki. Gdy rezygnujesz bez ważnego powodu, możesz odpowiadać za szkodę.
+- Umowę zawartą przez internet lub poza firmą możesz zakończyć w 14 dni bez podania przyczyny. Jeśli usługa na Twoje żądanie już ruszyła, płacisz proporcjonalnie.
+- Prawa do wypowiedzenia z ważnych powodów nie da się z góry wyłączyć.
+- Przy zamówieniu konkretnego dzieła, np. mebli na wymiar, za rezygnację płaci się umówioną cenę pomniejszoną o oszczędności wykonawcy.
+> Wyślij wypowiedzenie e-mailem i poproś o rozliczenie: co wykonano, jakie były wydatki.
+! 14 dni na odstąpienie przy umowie przez internet lub poza lokalem firmy
+@ kc 746 | Dający zlecenie może je wypowiedzieć w każdym czasie
+@ kc 746 | Nie można zrzec się z góry uprawnienia do wypowiedzenia zlecenia z ważnych powodów
+@ kc 750 | stosuje się odpowiednio przepisy o zleceniu
+@ kc 644 | zamawiający może w każdej chwili od umowy odstąpić płacąc umówione wynagrodzenie
+@ upk 27 | może w terminie 14 dni odstąpić od niej bez podawania przyczyny
+@ upk 35 | ma obowiązek zapłaty za świadczenia spełnione do chwili odstąpienia
+
+# bilet | P | Dostałem karę za jazdę bez biletu. Co mogę zrobić?
+~ mandat za brak biletu; kontroler biletów; zapomniałem biletu miesięcznego; kara w autobusie; odwołanie od kary za bilet; jazda na gapę; wezwanie do zapłaty od przewoźnika
+= To opłata dodatkowa, a nie mandat. Jeśli miałeś ważny bilet lub ulgę, ale nie przy sobie, pokaż je przewoźnikowi w ciągu 7 dni. Wtedy zapłacisz tylko niewielką opłatę manipulacyjną.
+- Bez biletu płacisz cenę przejazdu i opłatę dodatkową. Niezapłacone wezwanie może trafić do sądu i komornika.
+- Wyłudzenie przejazdu po raz trzeci w ciągu roku, mimo dwóch niezapłaconych kar, to wykroczenie.
+- Roszczenia z umowy przewozu przedawniają się co do zasady po roku.
+> Złóż reklamację do przewoźnika i dołącz kopię biletu lub legitymacji.
+! 7 dni od przejazdu na pokazanie ważnego biletu lub ulgi
+@ pprz 33a | pobiera właściwą należność za przewóz i opłatę dodatkową
+@ pprz 33a | nie później niż w terminie 7 dni od dnia przewozu
+@ kw 121 | po raz trzeci w ciągu roku
+@ pprz 77 | przedawniają się z upływem roku

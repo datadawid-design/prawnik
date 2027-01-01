@@ -118,3 +118,32 @@
 @ kc 913 | na dożywotnią rentę
 @ kc 993 | dolicza się do spadku
 @ kc 158 | w formie aktu notarialnego
+
+# spadek-dziecko | P | Spadek przypadł mojemu dziecku. Czy potrzebna jest zgoda sądu?
+~ dziecko odziedziczyło długi; odrzucenie spadku w imieniu dziecka; małoletni spadkobierca; nieletni odziedziczył mieszkanie; sprzedaż mieszkania dziecka; spadek dla niepełnoletniego
+= Jeśli odrzuciłeś spadek i przeszedł on na dziecko, możesz odrzucić go także w jego imieniu bez zgody sądu, gdy robicie to oboje z drugim rodzicem. W innych sytuacjach potrzebna jest zgoda sądu.
+- Masz na to 6 miesięcy od chwili, gdy dziecko zostało powołane do spadku i się o tym dowiedziałeś.
+- Gdy trwa sprawa o zgodę sądu, termin jest zawieszony.
+- Brak oświadczenia oznacza przyjęcie z dobrodziejstwem inwentarza, czyli odpowiedzialność za długi tylko do wartości majątku.
+- Sprzedaż mieszkania należącego do dziecka zawsze wymaga zgody sądu.
+> Idźcie do notariusza razem, najlepiej od razu przy odrzucaniu spadku przez Ciebie.
+! 6 miesięcy na odrzucenie spadku w imieniu dziecka
+@ kro 101 | wskutek uprzedniego odrzucenia spadku przez rodzica
+@ kro 101 | Rodzice nie mogą bez zezwolenia sądu opiekuńczego
+@ kc 1015 | w ciągu sześciu miesięcy od dnia, w którym spadkobierca dowiedział się o tytule swego powołania
+@ kc 1015 | bieg terminu do złożenia oświadczenia ulega zawieszeniu
+@ kc 1015 | przyjęciem spadku z dobrodziejstwem inwentarza
+
+# podwazenie-testamentu | O | Jak podważyć testament?
+~ nieważny testament; babcia miała demencję przy testamencie; unieważnienie testamentu notarialnego; sfałszowany testament; testament pod wpływem choroby; kwestionowanie testamentu
+= Testament jest nieważny, gdy spadkodawca nie mógł świadomie lub swobodnie zdecydować, działał pod wpływem istotnego błędu lub groźby. Zarzut zgłasza się w sprawie o stwierdzenie nabycia spadku.
+- Masz na to 3 lata od poznania przyczyny nieważności, najdłużej 10 lat od śmierci.
+- Testament własnoręczny musi być w całości napisany ręcznie i podpisany. Wydruk z podpisem nie wystarczy.
+- Testament notarialny też można podważyć, ale jest to trudniejsze dowodowo.
+> Zbierz dokumentację medyczną, nazwiska świadków i próbki pisma. Sąd zwykle powołuje biegłego.
+! 3 lata od dowiedzenia się o przyczynie nieważności
+? Gdy testament jest ważny, a Cię pominięto, sprawdź prawo do zachowku.
+@ kc 945 | w stanie wyłączającym świadome albo swobodne powzięcie decyzji
+@ kc 945 | po upływie lat trzech od dnia
+@ kc 949 | napisze go w całości pismem ręcznym
+@ kc 958 | Testament sporządzony z naruszeniem przepisów rozdziału niniejszego jest nieważny

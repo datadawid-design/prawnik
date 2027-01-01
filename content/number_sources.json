@@ -105,5 +105,23 @@
  "administracyjne/rodo": {
   "2": "art. 12 ust. 3 RODO",
   "1": "art. 12 ust. 3 RODO"
+ },
+ "praca/sila-wyzsza": {
+  "188": "numer artykułu k.p."
+ },
+ "drogowe/oplata-parkingowa": {
+  "495": "10% × 4950"
+ },
+ "rodzinne/alimenty-pelnoletni": {
+  "18": "pełnoletność, art. 10 k.c."
+ },
+ "rodzinne/fundusz-alimentacyjny": {
+  "1665": "Ministerstwo Rodziny, kryterium od 1.10.2026 (link w odpowiedzi)"
+ },
+ "gospodarcze/nierejestrowana": {
+  "11137,50": "2,25 × 4950, potwierdza Ministerstwo Rozwoju (link w odpowiedzi)"
+ },
+ "karne/zdjecia-intymne": {
+  "18": "małoletni, art. 10 k.c. i art. 202 k.k."
  }
 }

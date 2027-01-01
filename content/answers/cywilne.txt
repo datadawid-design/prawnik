@@ -314,3 +314,111 @@
 @ kc 111 | nie uwzględnia się przy obliczaniu terminu dnia, w którym to zdarzenie nastąpiło
 @ kpc 168 | bez swojej winy
 @ kpc 169 | w ciągu tygodnia od czasu ustania przyczyny uchybienia
+
+# uzyczenie-lokator | O | Rodzina lub znajomy mieszka u mnie za darmo i nie chce się wyprowadzić. Co robić?
+~ użyczenie mieszkania; niechciany lokator; brat mieszka u mnie i nie chce wyjść; znajomy nie opuszcza mieszkania; bezumowne korzystanie z lokalu; zakończenie użyczenia; partner nie chce się wyprowadzić
+= Zakończ użyczenie na piśmie i wyznacz termin wyprowadzki. Po nim ta osoba zajmuje lokal bez tytułu, a Ty możesz żądać wydania lokalu w sądzie i zapłaty za każdy miesiąc.
+- Użyczenie to bezpłatne używanie rzeczy. Bez ustalonego terminu kończy się, gdy minął czas potrzebny na umówiony użytek albo gdy rzecz stała się Ci potrzebna z nieprzewidzianych powodów.
+- Opłata za zajmowanie lokalu bez tytułu odpowiada czynszowi rynkowemu.
+- Nie wolno samemu wymieniać zamków, gdy ktoś w lokalu mieszka.
+> Wyślij pismo listem poleconym z datą opuszczenia lokalu, a potem złóż pozew o eksmisję.
+? Gdy ta osoba jest współwłaścicielem, małżonkiem lub Twoim dzieckiem, zasady są inne i warto pójść do prawnika.
+@ kc 710 | na bezpłatne używanie oddanej mu w tym celu rzeczy
+@ kc 715 | upłynął czas, w którym mógł ten użytek uczynić
+@ kc 716 | rzecz stanie się potrzebna użyczającemu z powodów nieprzewidzianych
+@ kc 222 | ażeby rzecz została mu wydana
+@ opl 18 | Osoby zajmujące lokal bez tytułu prawnego są obowiązane do dnia opróżnienia lokalu co miesiąc uiszczać odszkodowanie
+@ kk 191 | istotnie utrudniający innej osobie korzystanie z zajmowanego lokalu mieszkalnego
+
+# zalanie | O | Sąsiad zalał mi mieszkanie. Kto zapłaci?
+~ zalane mieszkanie; cieknie z góry; pęknięta rura we wspólnocie; odszkodowanie za zalanie; sąsiad z góry nie chce zapłacić za szkodę; zalanie sufitu; protokół zalania
+= Zwykle sąsiad, ale tylko gdy zawinił, np. zaniedbał pralkę lub uszczelkę. Gdy zawiodła część wspólna, np. pion, odpowiada wspólnota lub spółdzielnia. Własna polisa mieszkaniowa jest najszybszą drogą.
+- Sąd Najwyższy przyjął, że za zalanie z góry odpowiada się na zasadzie winy, a nie ryzyka. Winę musi wykazać poszkodowany.
+- Odszkodowanie obejmuje koszt przywrócenia stanu sprzed szkody.
+> Wezwij administrację do spisania protokołu, zrób zdjęcia, zachowaj rachunki i zapytaj sąsiada o numer polisy OC w życiu prywatnym.
+! 3 lata na roszczenie od dowiedzenia się o szkodzie i o osobie odpowiedzialnej
+@ kc 415 | Kto z winy swej wyrządził drugiemu szkodę
+@ kc 361 | straty, które poszkodowany poniósł
+@ kc 363 | przez przywrócenie stanu poprzedniego, bądź przez zapłatę odpowiedniej sumy pieniężnej
+@ kc 442_1 | z upływem lat trzech od dnia
+% Uchwała 7 sędziów SN III CZP 63/12 | https://www.sn.pl/pl/sprawy/zagadnienia-prawne/iii-czp-63-12
+
+# najem-wady | P | W wynajmowanym mieszkaniu jest grzyb albo usterka. Co musi zrobić właściciel?
+~ grzyb w mieszkaniu; wilgoć i pleśń; zepsuty piec w wynajmowanym mieszkaniu; kto płaci za naprawy najemca czy właściciel; obniżenie czynszu za usterki; usterki w wynajmie; wynajmujący nie naprawia
+= Właściciel ma utrzymywać mieszkanie w stanie zdatnym do używania. Możesz żądać obniżenia czynszu za czas wad, a gdy wada zagraża zdrowiu, wypowiedzieć najem od razu.
+- Jeśli właściciel nie naprawi usterki w wyznaczonym terminie, możesz zrobić konieczną naprawę na jego koszt.
+- Instalacje, piec, okna i drzwi to co do zasady obowiązek właściciela. Drobne naprawy i malowanie obciążają najemcę.
+> Zgłoś usterkę na piśmie ze zdjęciami i wyznacz termin. Zachowaj dowód doręczenia.
+? Gdy pleśń wynika z braku wietrzenia przez najemcę, odpowiedzialność może być po jego stronie.
+@ kc 662 | utrzymywać ją w takim stanie przez czas trwania najmu
+@ kc 663 | na koszt wynajmującego
+@ kc 664 | odpowiedniego obniżenia czynszu za czas trwania wad
+@ kc 682 | zagrażają zdrowiu najemcy lub jego domowników
+@ kc 681 | drobne naprawy podłóg, drzwi i okien, malowanie ścian
+@ opl 6a | napraw i wymiany wewnętrznych instalacji
+
+# sluzebnosc | U | Czym jest służebność i kiedy można jej żądać?
+~ służebność przejazdu; brak dojazdu do działki; droga konieczna; słup energetyczny na działce; służebność przesyłu; linia energetyczna na mojej działce; wynagrodzenie za służebność
+= To prawo do korzystania z cudzej nieruchomości w ustalonym zakresie, np. przejazdu. Gdy działka nie ma dostępu do drogi publicznej, możesz żądać drogi koniecznej za wynagrodzeniem.
+- Za słupy, rury i linie na działce możesz żądać od przedsiębiorcy wynagrodzenia za ustanowienie służebności przesyłu.
+- Służebność gruntowa wygasa, gdy nikt z niej nie korzysta przez 10 lat.
+- Widoczne urządzenie, np. utwardzona droga, pozwala zasiedzieć służebność.
+> Sprawdź dział III księgi wieczystej. Tam są wpisane istniejące służebności.
+? Wysokość wynagrodzenia ustala biegły. Przy starych liniach firma może bronić się zasiedzeniem.
+@ kc 285 | może korzystać w oznaczonym zakresie z nieruchomości obciążonej
+@ kc 145 | ustanowienia za wynagrodzeniem potrzebnej służebności drogowej
+@ kc 305_2 | właściciel nieruchomości może żądać odpowiedniego wynagrodzenia w zamian za ustanowienie służebności przesyłu
+@ kc 293 | wskutek niewykonywania przez lat dziesięć
+@ kc 292 | trwałego i widocznego urządzenia
+
+# granica | U | Sąsiad zajął kawałek mojej działki albo spieramy się o granicę. Co robić?
+~ płot na mojej działce; rozgraniczenie nieruchomości; spór o granicę działki; sąsiad przesunął ogrodzenie; geodeta ustalenie granic; ogrodzenie nie w granicy
+= Gdy granica jest pewna, żądaj usunięcia ogrodzenia i wydania gruntu. Gdy jest sporna, złóż w gminie wniosek o rozgraniczenie. Geodeta może doprowadzić do ugody, która ma moc ugody sądowej.
+- Koszty rozgraniczenia sąsiedzi ponoszą po połowie.
+- Przy braku ugody gmina wydaje decyzję albo sprawa trafia do sądu.
+> Zamów wznowienie znaków granicznych u geodety i zbierz mapy oraz akty notarialne.
+! 14 dni od doręczenia decyzji na żądanie przekazania sprawy sądowi
+? Jeśli sąsiad włada pasem gruntu od dziesięcioleci, może powołać się na zasiedzenie.
+@ kc 222 | przysługuje właścicielowi roszczenie o przywrócenie stanu zgodnego z prawem
+@ kc 152 | ponoszą po połowie
+@ kc 153 | według ostatniego spokojnego stanu posiadania
+@ pgk 31 | Ugoda zawarta przed geodetą posiada moc ugody sądowej
+@ pgk 33 | w terminie 14 dni od dnia doręczenia jej decyzji
+
+# wspolwlasnosc | U | Jak wyjść ze współwłasności domu lub działki?
+~ zniesienie współwłasności; brat nie chce sprzedać domu; współwłaściciel nie zgadza się na sprzedaż; sprzedaż udziału w nieruchomości; spłata współwłaściciela; współwłaściciel nie płaci za remont
+= Każdy współwłaściciel może w dowolnym momencie żądać zniesienia współwłasności: u notariusza przy zgodzie albo w sądzie. Rzecz można podzielić, przyznać jednej osobie ze spłatą albo sprzedać.
+- Swój udział możesz sprzedać bez zgody pozostałych.
+- Sprzedaż całości wymaga zgody wszystkich. Przy co najmniej połowie udziałów można prosić sąd o rozstrzygnięcie.
+- Dochody i koszty dzieli się według udziałów.
+- Spłatę sąd może rozłożyć na raty do 10 lat.
+> Zacznij od propozycji na piśmie z wyceną. Ugoda u notariusza jest szybsza i tańsza niż proces.
+@ kc 210 | Każdy ze współwłaścicieli może żądać zniesienia współwłasności
+@ kc 212 | jednemu ze współwłaścicieli z obowiązkiem spłaty pozostałych albo sprzedana
+@ kc 198 | rozporządzać swoim udziałem bez zgody pozostałych współwłaścicieli
+@ kc 199 | współwłaściciele, których udziały wynoszą co najmniej połowę
+@ kc 207 | w stosunku do wielkości udziałów
+
+# koszty-komornika | P | Ile kosztuje komornik i kto za niego płaci?
+~ opłaty komornicze; opłata egzekucyjna 10 procent; ile bierze komornik; czy wierzyciel płaci komornikowi; umorzenie egzekucji koszty; zmniejszenie kosztów komorniczych
+= Płaci dłużnik: 10% wyegzekwowanej kwoty, a tylko 3%, jeśli wpłaci komornikowi dług w ciągu miesiąca od zawiadomienia o wszczęciu egzekucji.
+- Opłaty w sprawie wynoszą co najmniej 150 zł i najwyżej 50 000 zł.
+- Wierzyciel, który sam wycofa egzekucję, płaci co do zasady 5% pozostałego świadczenia.
+- Wierzyciel płaci 10%, gdy egzekucja była oczywiście niecelowa albo wskazał osobę, która nie jest dłużnikiem.
+> Gdy dostaniesz zawiadomienie, policz, czy możesz wpłacić całość w pierwszym miesiącu. Różnica to 7 punktów procentowych.
+! Miesiąc od doręczenia zawiadomienia na wpłatę z opłatą 3%
+@ kkom 27 | w wysokości 10 % wartości wyegzekwowanego świadczenia
+@ kkom 27 | w wysokości 3 % wartości
+@ kkom 25 | nie mogą być niższe niż 150 złotych i wyższe niż 50 000 złotych
+@ kkom 29 | 5 % wartości świadczenia pozostałego do wyegzekwowania
+@ kkom 30 | oczywiście niecelowego wszczęcia postępowania egzekucyjnego
+
+# meldunek | P | Czy meldunek daje prawo do mieszkania i jak kogoś wymeldować?
+~ wymeldowanie lokatora; czy zameldowany może wrócić do mieszkania; zameldowanie bez zgody właściciela; meldunek a prawo do lokalu; wymeldowanie byłego męża; obowiązek meldunkowy
+= Meldunek nie daje żadnych praw do lokalu, służy tylko ewidencji. Kogoś, kto się wyprowadził i sam się nie wymeldował, wymeldowuje gmina decyzją na wniosek właściciela.
+- Warunkiem wymeldowania jest faktyczne opuszczenie lokalu. Nie zastępuje ono eksmisji.
+- Zameldować trzeba się najpóźniej w 30. dniu od przybycia.
+> Złóż w urzędzie gminy wniosek o wymeldowanie i dołącz dowody wyprowadzki, np. zeznania sąsiadów.
+@ uel 28 | służy wyłącznie celom ewidencyjnym
+@ uel 35 | decyzję w sprawie wymeldowania obywatela polskiego, który opuścił miejsce pobytu stałego
+@ uel 27 | najpóźniej w 30 dniu

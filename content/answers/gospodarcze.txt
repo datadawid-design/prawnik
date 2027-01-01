@@ -154,3 +154,29 @@
 @ pu 51 | w terminie trzydziestu dni
 @ pu 252 | czynności już dokonane w postępowaniu upadłościowym są skuteczne wobec tego wierzyciela
 @ pu 146 | ulega zawieszeniu z mocy prawa z dniem ogłoszenia upadłości
+
+# nierejestrowana | P | Czy mogę dorabiać bez zakładania firmy?
+~ działalność nierejestrowana; sprzedaż rękodzieła bez firmy; limit działalności nierejestrowanej 2027; dorabianie na boku; kiedy trzeba założyć działalność; sprzedaję w internecie bez firmy
+= Tak, jeśli Twój przychód w żadnym kwartale nie przekracza 225% płacy minimalnej, czyli 11 137,50 zł w 2027 r., i przez ostatnie 60 miesięcy nie prowadziłeś działalności gospodarczej.
+- Liczy się przychód należny, także jeszcze niezapłacony, bez odejmowania kosztów.
+- Po przekroczeniu limitu masz 7 dni na wniosek o wpis do CEIDG.
+- Zasada nie działa w spółce cywilnej.
+> Prowadź prostą ewidencję sprzedaży i sumuj przychód kwartalnie.
+! 7 dni na wniosek do CEIDG po przekroczeniu limitu
+? Działalność wymagająca zezwolenia, koncesji lub wpisu do rejestru nie mieści się w tej zasadzie. Dochód i tak rozliczasz w PIT.
+@ pp 5 | nie przekracza w żadnym kwartale 225 % kwoty minimalnego wynagrodzenia
+@ pp 5 | w okresie ostatnich 60 miesięcy nie wykonywała działalności gospodarczej
+@ pp 5 | w terminie 7 dni od dnia
+% Ministerstwo Rozwoju: limity 2026 i 2027 | https://www.gov.pl/web/rozwoj-technologia/rok-zmian-dla-biznesu--mniej-formalnosci-wiecej-swobody
+
+# spolka-cywilna | P | Jak działa spółka cywilna i kto odpowiada za długi?
+~ umowa spółki cywilnej; wyjście ze spółki cywilnej; długi wspólnika; wspólnik mnie oszukał; rozwiązanie spółki cywilnej; firma ze znajomym
+= To umowa między przedsiębiorcami, nie odrębna firma. Za jej długi wszyscy wspólnicy odpowiadają solidarnie całym majątkiem, więc wierzyciel może żądać całości od jednego z nich.
+- Umowę zawartą na czas nieoznaczony można wypowiedzieć na 3 miesiące naprzód, na koniec roku obrachunkowego. Z ważnych powodów od razu.
+- W czasie trwania spółki wspólnik nie może żądać podziału majątku ani sprzedać w nim udziału.
+- Po rozwiązaniu najpierw spłaca się długi, a dopiero potem zwraca wkłady.
+> W umowie ustal podział pracy, prawo do reprezentacji, limity zobowiązań i zasady wyjścia.
+@ kc 864 | Za zobowiązania spółki wspólnicy odpowiedzialni są solidarnie
+@ kc 869 | na trzy miesiące naprzód na koniec roku obrachunkowego
+@ kc 863 | W czasie trwania spółki wspólnik nie może domagać się podziału wspólnego majątku
+@ kc 875 | Z majątku pozostałego po zapłaceniu długów spółki zwraca się wspólnikom ich wkłady

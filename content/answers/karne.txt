@@ -130,3 +130,74 @@
 @ kk 107 | z upływem 10 lat od wykonania lub darowania kary
 @ kk 106 | uważa się je za niebyłe
 @ kk 76 | z upływem roku od zakończenia okresu próby
+
+# znieslawienie | U | Kiedy pomówienie jest przestępstwem i jak je ścigać?
+~ zniesławienie art. 212 kk; pomówienie; ktoś mnie oczernia w pracy; fałszywe oskarżenia o mnie; skarga z nieprawdą o sąsiedzie; prywatny akt oskarżenia; kara za zniesławienie
+= Gdy ktoś przypisuje Ci postępowanie, które może poniżyć Cię w oczach innych lub odebrać potrzebne zaufanie. Ścigasz to sam, prywatnym aktem oskarżenia w sądzie rejonowym.
+- Grozi grzywna lub ograniczenie wolności, a przy pomówieniu w internecie lub mediach także więzienie do roku.
+- Prawdziwy zarzut postawiony niepublicznie nie jest przestępstwem. Publiczny musi dodatkowo służyć obronie społecznie uzasadnionego interesu lub dotyczyć osoby pełniącej funkcję publiczną.
+- Skarga do urzędu lub administracji w obronie własnych praw zwykle nie jest zniesławieniem, chyba że świadomie zawiera nieprawdę.
+> Zabezpiecz dowody: zrzuty z datą i adresem strony, świadków. Policja przyjmie skargę i zabezpieczy dowody.
+! 1 rok od dowiedzenia się o sprawcy, najdłużej 3 lata od czynu
+? Obok sprawy karnej możesz dochodzić przeprosin i pieniędzy w sądzie cywilnym.
+@ kk 212 | które mogą poniżyć ją w opinii publicznej
+@ kk 212 | z oskarżenia prywatnego
+@ kk 213 | jeżeli zarzut uczyniony niepublicznie jest prawdziwy
+@ kk 101 | z upływem roku od czasu, gdy pokrzywdzony dowiedział się o osobie sprawcy
+@ kpk 488 | Policja na żądanie pokrzywdzonego przyjmuje ustną lub pisemną skargę
+
+# swiadek | P | Jestem świadkiem. Jakie mam obowiązki i prawa?
+~ wezwanie na świadka; czy muszę zeznawać; odmowa zeznań przeciwko rodzinie; nie pamiętam co zeznawać; kara za niestawiennictwo świadka; zwrot kosztów dojazdu do sądu; fałszywe zeznania
+= Musisz się stawić i mówić prawdę. Możesz odmówić zeznań, gdy oskarżonym jest osoba najbliższa, a na pojedyncze pytanie nie odpowiadać, gdy odpowiedź naraziłaby Ciebie lub bliskich na karę.
+- Jeśli czegoś nie wiesz lub nie pamiętasz, powiedz to wprost. Niepewność nie jest fałszywym zeznaniem.
+- Za kłamstwo lub zatajenie prawdy grozi od 6 miesięcy do 8 lat więzienia, jeśli Cię o tym pouczono.
+- Za nieusprawiedliwioną nieobecność grozi kara do 3000 zł. Można ją uchylić, jeśli usprawiedliwisz się w ciągu tygodnia.
+- Przysługuje zwrot kosztów podróży i utraconego zarobku.
+> Gdy nie możesz przyjść, zawiadom sąd wcześniej. Chorobę usprawiedliwia zaświadczenie od lekarza sądowego.
+@ kpk 177 | ma obowiązek stawić się i złożyć zeznania
+@ kpk 182 | Osoba najbliższa dla oskarżonego może odmówić zeznań
+@ kpk 183 | Świadek może uchylić się od odpowiedzi na pytanie
+@ kpk 285 | do 3000 złotych
+@ kpk 286 | w ciągu tygodnia od daty doręczenia
+@ kpk 618b | zwrot zarobku lub dochodu utraconego
+@ kk 233 | od 6 miesięcy do lat 8
+
+# warunkowe-umorzenie | P | Czym jest warunkowe umorzenie i czy to jest karalność?
+~ warunkowe umorzenie postępowania; czy będę karany po warunkowym umorzeniu; okres próby; umorzenie za jazdę po alkoholu; brak skazania; warunki umorzenia
+= Sąd stwierdza winę, ale nie skazuje. Warunek: czyn zagrożony karą do 5 lat, niezbyt duża wina i brak wcześniejszej karalności za przestępstwo umyślne. Próba trwa od roku do 3 lat.
+- Formalnie nie jesteś osobą skazaną, ale wpis w Krajowym Rejestrze Karnym pozostaje do czasu usunięcia po próbie.
+- Sąd nakazuje naprawienie szkody lub nawiązkę. Może też zakazać prowadzenia pojazdów do 2 lat.
+- Nowe przestępstwo umyślne w okresie próby oznacza powrót sprawy do sądu.
+> Wniosek możesz złożyć sam lub przez obrońcę, najlepiej przed pierwszą rozprawą. Dołącz dowody naprawienia szkody.
+? Przy jeździe po alkoholu sądy stosują je ostrożnie, zwykle przy niskim stężeniu i nienagannej przeszłości.
+@ kk 66 | sprawcy niekaranego za przestępstwo umyślne
+@ kk 66 | przekraczającą 5 lat pozbawienia wolności
+@ kk 67 | od roku do 3 lat
+@ kk 67 | do lat 2
+@ kk 68 | popełnił przestępstwo umyślne, za które został prawomocnie skazany
+
+# zdjecia-intymne | P | Ktoś opublikował moje intymne zdjęcia. Co mogę zrobić?
+~ publikacja nagich zdjęć bez zgody; były chłopak wysłał moje zdjęcia; szantaż zdjęciami; rozpowszechnianie nagrania; deepfake nagie zdjęcie; usunięcie zdjęć z internetu
+= Rozpowszechnianie wizerunku nagiej osoby bez jej zgody to przestępstwo, za które grozi od 3 miesięcy do 5 lat więzienia. Ścigane jest na Twój wniosek, więc trzeba go złożyć.
+- Nie ma znaczenia, że zdjęcie powstało za Twoją zgodą. Liczy się zgoda na rozpowszechnianie.
+- Groźba publikacji, aby coś wymusić, może być osobnym przestępstwem.
+- Niezależnie od tego możesz żądać usunięcia zdjęć i zadośćuczynienia w sądzie cywilnym.
+> Zrób zrzuty z adresem strony i datą, zgłoś treść serwisowi, złóż wniosek o ściganie na Policji. Zdjęcia osób poniżej 18 lat zgłoś także na dyzurnet.pl.
+@ kk 191a | bez jej zgody rozpowszechnia
+@ kk 191a | Ściganie następuje na wniosek pokrzywdzonego
+@ kk 191 | w celu zmuszenia innej osoby do określonego działania
+@ kc 24 | na zasadach przewidzianych w kodeksie może on również żądać zadośćuczynienia pieniężnego
+
+# narkotyki | P | Co grozi za posiadanie narkotyków i jazdę po nich?
+~ posiadanie marihuany; złapali mnie z narkotykami; jazda pod wpływem narkotyków; narkotest; mała ilość na własny użytek; prowadzenie po marihuanie
+= Za posiadanie grozi do 3 lat więzienia, a w wypadku mniejszej wagi grzywna, ograniczenie wolności albo do roku więzienia. Jazda pod wpływem środka odurzającego to osobne przestępstwo, do 3 lat.
+- Przy nieznacznej ilości na własny użytek prokurator lub sąd może umorzyć sprawę.
+- Przy znacznej ilości kara wynosi od roku do 10 lat.
+- Za jazdę sąd orzeka też zakaz prowadzenia pojazdów.
+> Masz prawo milczeć i prawo do obrońcy. Skorzystaj z niego przed złożeniem wyjaśnień.
+? O tym, co jest ilością nieznaczną lub znaczną, decyduje sąd. Ustawa nie podaje gramów.
+@ pnar 62 | podlega karze pozbawienia wolności do lat 3
+@ pnar 62 | W wypadku mniejszej wagi
+@ pnar 62a | w ilości nieznacznej, przeznaczone na własny użytek sprawcy
+@ kk 178a | pod wpływem środka odurzającego
+@ kpk 175 | Oskarżony ma prawo składać wyjaśnienia; może jednak bez podania powodów odmówić

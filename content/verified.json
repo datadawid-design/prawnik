@@ -1,0 +1,1508 @@
+{
+"praca/wypowiedzenie-okres": {
+"date": "2027-01-01",
+"h": {
+"kp 36": "637a85eb17",
+"kp 34": "d23664f771",
+"kp 30": "5cf2a68f57"
+}
+},
+"praca/wypowiedzenie-odwolanie": {
+"date": "2027-01-01",
+"h": {
+"kp 264": "5b86d2867b",
+"kp 45": "bf300c77bf",
+"kp 47_1": "f45d790d50",
+"kp 265": "1e863cbc06"
+}
+},
+"praca/dyscyplinarka": {
+"date": "2027-01-01",
+"h": {
+"kp 52": "2a29077984",
+"kp 56": "6e966819e7",
+"kp 264": "5b86d2867b"
+}
+},
+"praca/b2b-etat": {
+"date": "2027-01-01",
+"h": {
+"kp 22": "37e5b6aedd",
+"pip 11": "799b1aa2e6",
+"pip 33a": "a41dc2caf3"
+}
+},
+"praca/urlop-wymiar": {
+"date": "2027-01-01",
+"h": {
+"kp 154": "2984459999",
+"kp 155": "12aceeaa95",
+"kp 302_1": "82465c4cef"
+}
+},
+"praca/staz-jdg": {
+"date": "2027-01-01",
+"h": {
+"kp 302_1": "82465c4cef",
+"kp 302_2": "ad6ff8c5a5"
+}
+},
+"praca/urlop-zalegly": {
+"date": "2027-01-01",
+"h": {
+"kp 168": "24648c6179",
+"kp 171": "cfe351bf1f",
+"kp 291": "1e74f172e1"
+}
+},
+"praca/urlop-zadanie": {
+"date": "2027-01-01",
+"h": {
+"kp 167_2": "8cd32a8445"
+}
+},
+"praca/nadgodziny": {
+"date": "2027-01-01",
+"h": {
+"kp 151_1": "886d8b3b14",
+"kp 151_2": "ce965573a1",
+"kp 291": "1e74f172e1"
+}
+},
+"praca/l4-praca": {
+"date": "2027-01-01",
+"h": {
+"zas 17": "dc04441339"
+}
+},
+"praca/l4-zwolnienie": {
+"date": "2027-01-01",
+"h": {
+"kp 41": "b0db944357",
+"kp 53": "22159871ab",
+"zas 8": "c357aec99e"
+}
+},
+"praca/zasilek-wysokosc": {
+"date": "2027-01-01",
+"h": {
+"zas 11": "ea9d8af940",
+"zas 8": "c357aec99e",
+"kp 92": "a222f1b3a6"
+}
+},
+"praca/ciaza-ochrona": {
+"date": "2027-01-01",
+"h": {
+"kp 177": "a1290d7082",
+"kp 264": "5b86d2867b"
+}
+},
+"praca/urlop-rodzicielski": {
+"date": "2027-01-01",
+"h": {
+"kp 180": "66d6844b1b",
+"kp 182_1a": "b356768f78",
+"kp 182_3": "9881c11bbd",
+"kp 182_1c": "ac59008db7",
+"zas 31": "5780d37178",
+"kp 182_1d": "e91e9866bd"
+}
+},
+"praca/mobbing": {
+"date": "2027-01-01",
+"h": {
+"kp 94_3": "d618d70400"
+}
+},
+"praca/placa-minimalna": {
+"date": "2027-01-01",
+"h": {
+"umw 8a": "4f6495b8bd",
+"umw 8d": "2d569906db"
+}
+},
+"praca/umowa-okreslony": {
+"date": "2027-01-01",
+"h": {
+"kp 25_1": "f0e599c66a"
+}
+},
+"praca/zakaz-konkurencji": {
+"date": "2027-01-01",
+"h": {
+"kp 101_2": "d198662329",
+"kp 101_3": "b87749a8b8"
+}
+},
+"praca/praca-zdalna": {
+"date": "2027-01-01",
+"h": {
+"kp 67_19": "717b9b7951",
+"kp 67_33": "97890a553c",
+"kp 67_24": "b9c65cb72c"
+}
+},
+"praca/swiadectwo-pracy": {
+"date": "2027-01-01",
+"h": {
+"kp 97": "8592249f54",
+"kp 99": "df9705724c"
+}
+},
+"praca/brak-wyplaty": {
+"date": "2027-01-01",
+"h": {
+"kp 85": "2c60b35318",
+"kp 55": "eb1e3acc6f",
+"kp 282": "37f84fab51",
+"ksc 96": "f174335b97",
+"kp 291": "1e74f172e1",
+"ksc 35": "eaad878a0a"
+}
+},
+"praca/odprawa": {
+"date": "2027-01-01",
+"h": {
+"zgr 8": "96354ad1f2",
+"zgr 10": "25bc850493"
+}
+},
+"praca/kara-porzadkowa": {
+"date": "2027-01-01",
+"h": {
+"kp 112": "95372d0e00",
+"kp 109": "98b38f891f",
+"kp 113": "877585344e"
+}
+},
+"praca/potracenia": {
+"date": "2027-01-01",
+"h": {
+"kp 87": "4b1aa644fd",
+"kp 87_1": "34b2023dce",
+"kp 91": "b23b2ed055"
+}
+},
+"praca/przedawnienie-pracownicze": {
+"date": "2027-01-01",
+"h": {
+"kp 291": "1e74f172e1",
+"kp 295": "9ea4f515dd"
+}
+},
+"praca/jawnosc-plac": {
+"date": "2027-01-01",
+"h": {
+"kp 18_3ca": "4a1cec0000",
+"kp 22_1": "7603998029"
+}
+},
+"praca/monitoring-pracy": {
+"date": "2027-01-01",
+"h": {
+"kp 22_2": "9f5aee4220",
+"kp 22_3": "4377b5aa03"
+}
+},
+"praca/sila-wyzsza": {
+"date": "2027-01-01",
+"h": {
+"kp 148_1": "a6139528f0"
+}
+},
+"praca/opieka-dziecko": {
+"date": "2027-01-01",
+"h": {
+"kp 188": "6a3049b81e",
+"kp 189_1": "16e2a7b8ef"
+}
+},
+"praca/wypadek": {
+"date": "2027-01-01",
+"h": {
+"uwyp 3": "5c3c810bde",
+"uwyp 9": "672ade0798",
+"uwyp 12": "97bd813ec0",
+"uwyp 21": "ca57142bd9",
+"uwyp 22": "946ca1d686",
+"kp 234": "cb7ad6bf31"
+}
+},
+"praca/porozumienie-stron": {
+"date": "2027-01-01",
+"h": {
+"kp 30": "5cf2a68f57",
+"kc 87": "2ccf2df222",
+"kc 84": "def581ff3a",
+"kp 264": "5b86d2867b"
+}
+},
+"praca/zmiana-warunkow": {
+"date": "2027-01-01",
+"h": {
+"kp 42": "498dad8088",
+"kp 264": "5b86d2867b"
+}
+},
+"praca/szkolenie-lojalka": {
+"date": "2027-01-01",
+"h": {
+"kp 103_4": "964c89de2b",
+"kp 103_5": "51c5b5ef90"
+}
+},
+"praca/szkoda-pracownika": {
+"date": "2027-01-01",
+"h": {
+"kp 119": "04fbdc2e36",
+"kp 116": "26d4f3bf34",
+"kp 122": "0f65439231",
+"kp 124": "44a0c1c9ed",
+"kp 117": "057d4f9910",
+"kp 120": "3749304f9c",
+"kp 91": "b23b2ed055"
+}
+},
+"praca/l4-urlop": {
+"date": "2027-01-01",
+"h": {
+"kp 165": "54dd785c91",
+"kp 166": "bd60d6fb49",
+"kp 167": "f415e38a07",
+"kp 167_1": "f41eef4a9e"
+}
+},
+"praca/przestoj": {
+"date": "2027-01-01",
+"h": {
+"kp 81": "e31e473a89",
+"kp 163": "b36410bbf0"
+}
+},
+"cywilne/przedawnienie": {
+"date": "2027-01-01",
+"h": {
+"kc 118": "eb2ab0f6ab",
+"kc 123": "80bfbc01cf",
+"kc 125": "343021f4fc"
+}
+},
+"cywilne/zadatek": {
+"date": "2027-01-01",
+"h": {
+"kc 394": "da7336180c",
+"kc 494": "0ef4da55e6"
+}
+},
+"cywilne/wykonawca-opoznienie": {
+"date": "2027-01-01",
+"h": {
+"kc 635": "ab9827395e",
+"kc 636": "a09101c293",
+"kc 494": "0ef4da55e6"
+}
+},
+"cywilne/zwloka-odstapienie": {
+"date": "2027-01-01",
+"h": {
+"kc 491": "d443f46fa8",
+"kc 494": "0ef4da55e6"
+}
+},
+"cywilne/wezwanie-pozew": {
+"date": "2027-01-01",
+"h": {
+"kpc 187": "2a4065fea9",
+"ksc 13": "fb804df90e",
+"kc 481": "3ed632b07e"
+}
+},
+"cywilne/nakaz-zaplaty": {
+"date": "2027-01-01",
+"h": {
+"kpc 480_2": "c5cb93b6c9",
+"kpc 505": "4009aaeabb",
+"kpc 480_3": "86cd5b9048"
+}
+},
+"cywilne/odsetki": {
+"date": "2027-01-01",
+"h": {
+"kc 481": "3ed632b07e",
+"kc 359": "f68a69d36a"
+}
+},
+"cywilne/kara-umowna": {
+"date": "2027-01-01",
+"h": {
+"kc 484": "a4a3a49f0a",
+"kc 483": "fa4208862c"
+}
+},
+"cywilne/pozyczka-prywatna": {
+"date": "2027-01-01",
+"h": {
+"kc 720": "7c386e6efe",
+"kc 77_2": "c7d8bba9f4",
+"kc 723": "6416865d21",
+"kc 74": "b9b443be6f"
+}
+},
+"cywilne/odszkodowanie": {
+"date": "2027-01-01",
+"h": {
+"kc 415": "951c0f6a92",
+"kc 361": "d2af79ffc9",
+"kc 442_1": "6b8bd6881b"
+}
+},
+"cywilne/zadoscuczynienie": {
+"date": "2027-01-01",
+"h": {
+"kc 445": "75c77f2ae3",
+"kc 444": "d06faffea6",
+"kc 446": "60f295c168"
+}
+},
+"cywilne/rekojmia-auto": {
+"date": "2027-01-01",
+"h": {
+"kc 556": "3d9fedefdb",
+"kc 568": "e13b994809",
+"kc 558": "829edf1098",
+"kc 560": "e12d946671"
+}
+},
+"cywilne/blad-grozba": {
+"date": "2027-01-01",
+"h": {
+"kc 84": "def581ff3a",
+"kc 86": "3ee1a1aaef",
+"kc 88": "f790f44869"
+}
+},
+"cywilne/najem-wypowiedzenie": {
+"date": "2027-01-01",
+"h": {
+"kc 688": "80598d1bf0",
+"opl 11": "c6e3d6625f",
+"kc 673": "3b89426dec"
+}
+},
+"cywilne/kaucja": {
+"date": "2027-01-01",
+"h": {
+"opl 6": "e067c748a9",
+"kc 675": "dbbd5c8e2a",
+"opl 19a": "7cce3454ae"
+}
+},
+"cywilne/podwyzka-czynszu": {
+"date": "2027-01-01",
+"h": {
+"opl 8a": "7864715da1",
+"opl 9": "df2084de27"
+}
+},
+"cywilne/eksmisja": {
+"date": "2027-01-01",
+"h": {
+"opl 14": "f75b4acb6b",
+"opl 16": "191bf3ec50",
+"opl 18": "61a87a286b",
+"kk 191": "b05a4b35f7"
+}
+},
+"cywilne/zasiedzenie": {
+"date": "2027-01-01",
+"h": {
+"kc 172": "861d55799c",
+"kc 176": "566eedb117"
+}
+},
+"cywilne/sasiad-immisje": {
+"date": "2027-01-01",
+"h": {
+"kc 144": "05645390d2",
+"kc 222": "a83b04487c",
+"kw 51": "d132826b10",
+"kc 150": "46a6e3389d"
+}
+},
+"cywilne/cesja": {
+"date": "2027-01-01",
+"h": {
+"kc 509": "ede9f86f93",
+"kc 512": "55f82ea709",
+"kc 513": "a766542a59"
+}
+},
+"cywilne/skarga-paulianska": {
+"date": "2027-01-01",
+"h": {
+"kc 527": "c55960c5d0",
+"kc 528": "33236d5cdf",
+"kc 534": "9b6f750232",
+"kk 300": "bee7962027"
+}
+},
+"cywilne/dobra-osobiste": {
+"date": "2027-01-01",
+"h": {
+"kc 24": "a86c9767d7",
+"kc 448": "ad75de394c",
+"kk 212": "154e6c8324",
+"kk 101": "fc022db665"
+}
+},
+"cywilne/oplata-pozew": {
+"date": "2027-01-01",
+"h": {
+"ksc 13": "fb804df90e",
+"ksc 26": "ff47d6136e",
+"ksc 102": "7962916481",
+"ksc 96": "f174335b97",
+"ksc 38": "d23aaf4f35"
+}
+},
+"cywilne/apelacja": {
+"date": "2027-01-01",
+"h": {
+"kpc 328": "0f8a316713",
+"kpc 369": "1df405efd4",
+"ksc 25b": "1be9668546"
+}
+},
+"cywilne/komornik": {
+"date": "2027-01-01",
+"h": {
+"kpc 767": "62021faf36",
+"kpc 840": "65f0e41098",
+"kpc 829": "f6def50653"
+}
+},
+"cywilne/terminy-liczenie": {
+"date": "2027-01-01",
+"h": {
+"kc 115": "d958726d24",
+"kc 111": "758853ceaa",
+"kpc 168": "5111581785",
+"kpc 169": "458871aaff"
+}
+},
+"cywilne/uzyczenie-lokator": {
+"date": "2027-01-01",
+"h": {
+"kc 710": "ee373d212d",
+"kc 715": "d96a10771f",
+"kc 716": "c4fe9ca66f",
+"kc 222": "a83b04487c",
+"opl 18": "61a87a286b",
+"kk 191": "b05a4b35f7"
+}
+},
+"cywilne/zalanie": {
+"date": "2027-01-01",
+"h": {
+"kc 415": "951c0f6a92",
+"kc 361": "d2af79ffc9",
+"kc 363": "a69fbe91b6",
+"kc 442_1": "6b8bd6881b"
+}
+},
+"cywilne/najem-wady": {
+"date": "2027-01-01",
+"h": {
+"kc 662": "e80924016b",
+"kc 663": "0f1acee797",
+"kc 664": "cc424f2dcb",
+"kc 682": "2573580917",
+"kc 681": "cdeb800e70",
+"opl 6a": "5d53abe92a"
+}
+},
+"cywilne/sluzebnosc": {
+"date": "2027-01-01",
+"h": {
+"kc 285": "c541be15bf",
+"kc 145": "550d314041",
+"kc 305_2": "75d3af8aa5",
+"kc 293": "e4b15e3628",
+"kc 292": "b69d25dfb9"
+}
+},
+"cywilne/granica": {
+"date": "2027-01-01",
+"h": {
+"kc 222": "a83b04487c",
+"kc 152": "3caa6fe450",
+"kc 153": "f3b5e58d74",
+"pgk 31": "0114f95bfd",
+"pgk 33": "9f73a5026a"
+}
+},
+"cywilne/wspolwlasnosc": {
+"date": "2027-01-01",
+"h": {
+"kc 210": "0e8e1b4178",
+"kc 212": "a937acc26f",
+"kc 198": "29532bbb93",
+"kc 199": "9f29360c7a",
+"kc 207": "64ffc797b0"
+}
+},
+"cywilne/koszty-komornika": {
+"date": "2027-01-01",
+"h": {
+"kkom 27": "7c573c62ff",
+"kkom 25": "62a6b0cade",
+"kkom 29": "405e7c9e76",
+"kkom 30": "26482e9710"
+}
+},
+"cywilne/meldunek": {
+"date": "2027-01-01",
+"h": {
+"uel 28": "1a04529330",
+"uel 35": "8a0813b3d7",
+"uel 27": "a060aad03c"
+}
+},
+"drogowe/predkosc-50": {
+"date": "2027-01-01",
+"h": {
+"ukp 102": "a39bdb791e",
+"ukp 103": "7600989f67",
+"kpa 129": "69d7128f30"
+}
+},
+"drogowe/mandat-predkosc": {
+"date": "2027-01-01",
+"h": {
+"kw 92a": "fd4e475bda",
+"kw 38": "9ffff2736e",
+"kw 24": "6f8698b0ad"
+}
+},
+"drogowe/mandat-odmowa": {
+"date": "2027-01-01",
+"h": {
+"kpw 97": "95bc613d03",
+"kpw 99": "796c25eade",
+"kw 45": "50345c3577"
+}
+},
+"drogowe/mandat-uchylenie": {
+"date": "2027-01-01",
+"h": {
+"kpw 101": "077479d504"
+}
+},
+"drogowe/fotoradar": {
+"date": "2027-01-01",
+"h": {
+"prd 78": "3338045643",
+"kw 96": "ef74609641",
+"kpw 97": "95bc613d03",
+"kw 24": "6f8698b0ad"
+}
+},
+"drogowe/punkty": {
+"date": "2027-01-01",
+"h": {
+"ukp 98": "51e82cb265",
+"ukp 103": "7600989f67"
+}
+},
+"drogowe/alkohol": {
+"date": "2027-01-01",
+"h": {
+"kw 87": "70c38616f1",
+"kk 178a": "19b99201a7",
+"kk 115": "c88010d686",
+"kk 42": "2420e3091e",
+"kk 44b": "b20617bc29"
+}
+},
+"drogowe/konfiskata": {
+"date": "2027-01-01",
+"h": {
+"kk 44b": "b20617bc29"
+}
+},
+"drogowe/kolizja": {
+"date": "2027-01-01",
+"h": {
+"prd 44": "67993a9124",
+"kk 177": "84062cf971",
+"kk 157": "916d5d3edb"
+}
+},
+"drogowe/oc-szkoda": {
+"date": "2027-01-01",
+"h": {
+"uuo 14": "cc8c5286e9",
+"kc 361": "d2af79ffc9"
+}
+},
+"drogowe/oc-brak": {
+"date": "2027-01-01",
+"h": {
+"uuo 88": "2b39e6ae58",
+"uuo 28": "7b6e86d2c1",
+"uuo 31": "eac61900ef"
+}
+},
+"drogowe/rejestracja-auta": {
+"date": "2027-01-01",
+"h": {
+"prd 73aa": "7ecd8fc12b",
+"prd 140mb": "3a7fbc5e7f",
+"prd 78": "3338045643",
+"uuo 32": "76001daa89"
+}
+},
+"drogowe/okres-probny": {
+"date": "2027-01-01",
+"h": {
+"ukp 91": "629fec923f",
+"ukp 8a": "ff299d0729"
+}
+},
+"drogowe/bez-prawka": {
+"date": "2027-01-01",
+"h": {
+"kw 94": "3866528f60",
+"kk 180a": "f3761b326c",
+"kk 42": "2420e3091e",
+"kw 96": "ef74609641"
+}
+},
+"drogowe/hulajnoga": {
+"date": "2027-01-01",
+"h": {
+"ukp 8": "ae0ae8f788",
+"prd 33": "31a6e39955",
+"prd 33a": "401498154d",
+"prd 33d": "56f6834c82"
+}
+},
+"drogowe/pieszy-telefon": {
+"date": "2027-01-01",
+"h": {
+"prd 13": "906897f52b",
+"kw 86b": "3d5cac1230",
+"prd 45": "c8dc3df87a",
+"prd 14": "5d35811b1f"
+}
+},
+"drogowe/przejazd-kolejowy": {
+"date": "2027-01-01",
+"h": {
+"kw 97a": "acd137970f",
+"prd 28": "a5619c4504"
+}
+},
+"drogowe/zwrot-prawa-jazdy": {
+"date": "2027-01-01",
+"h": {
+"ukp 49": "9870edf88d",
+"ukp 75": "7de225ecf6",
+"ukp 12": "2449aa3666",
+"kk 180a": "f3761b326c"
+}
+},
+"drogowe/szkoda-calkowita": {
+"date": "2027-01-01",
+"h": {
+"kc 363": "a69fbe91b6",
+"kc 361": "d2af79ffc9",
+"uuo 14": "cc8c5286e9"
+}
+},
+"drogowe/oplata-parkingowa": {
+"date": "2027-01-01",
+"h": {
+"udp 13f": "8a9238fb47",
+"udp 13b": "c623b49466"
+}
+},
+"majatek/intercyza": {
+"date": "2027-01-01",
+"h": {
+"kro 47": "3ee0d4ad36",
+"kro 47_1": "d7b92fd331",
+"kro 51": "e3d22b8791"
+}
+},
+"majatek/rozdzielnosc-sad": {
+"date": "2027-01-01",
+"h": {
+"kro 52": "a086647e9b",
+"ksc 27": "1aedacfacf"
+}
+},
+"majatek/majatek-wspolny": {
+"date": "2027-01-01",
+"h": {
+"kro 31": "a3dc3580eb",
+"kro 33": "24b9f29512"
+}
+},
+"majatek/dlugi-malzonka": {
+"date": "2027-01-01",
+"h": {
+"kro 41": "733b3828fc",
+"kro 30": "914b74eb93",
+"kpc 841": "9cff149eb1"
+}
+},
+"majatek/zgoda-malzonka": {
+"date": "2027-01-01",
+"h": {
+"kro 37": "a0975126bb",
+"kro 36_1": "b127068d05"
+}
+},
+"majatek/podzial-majatku": {
+"date": "2027-01-01",
+"h": {
+"kro 43": "067d694a15",
+"kro 45": "74bf98d102",
+"ksc 38": "d23aaf4f35",
+"kpc 567": "e8165dc60c"
+}
+},
+"majatek/rozdzielnosc-a-firma": {
+"date": "2027-01-01",
+"h": {
+"pu 126": "b5a83fe2c7",
+"op 29": "15eba556ed",
+"kro 47_1": "d7b92fd331",
+"kc 534": "9b6f750232"
+}
+},
+"majatek/wyrownanie-dorobkow": {
+"date": "2027-01-01",
+"h": {
+"kro 51_3": "ea2a776089",
+"kro 51_4": "8e0b11e192"
+}
+},
+"rodzinne/rozwod": {
+"date": "2027-01-01",
+"h": {
+"kro 56": "e571656f7c",
+"kro 57": "4aac295ff8",
+"kro 58": "1335ba7f27",
+"ksc 26": "ff47d6136e"
+}
+},
+"rodzinne/rozwod-usc": {
+"date": "2027-01-01",
+"h": {
+"kro 56": "e571656f7c"
+}
+},
+"rodzinne/separacja": {
+"date": "2027-01-01",
+"h": {
+"kro 61_1": "5e9d0fdf35",
+"kro 61_4": "91634c18bc",
+"kro 54": "faea04334a"
+}
+},
+"rodzinne/alimenty-dziecko": {
+"date": "2027-01-01",
+"h": {
+"kro 133": "7eac0496a2",
+"kro 135": "a1db0b3c4f",
+"kpc 753": "8d74cef838",
+"ksc 96": "f174335b97"
+}
+},
+"rodzinne/alimenty-zmiana": {
+"date": "2027-01-01",
+"h": {
+"kro 138": "8663336eae",
+"kro 133": "7eac0496a2"
+}
+},
+"rodzinne/alimenty-brak": {
+"date": "2027-01-01",
+"h": {
+"kk 209": "39df8ff990",
+"kpc 1081": "3f24436289",
+"kro 137": "8eb9b6dde7"
+}
+},
+"rodzinne/alimenty-malzonek": {
+"date": "2027-01-01",
+"h": {
+"kro 60": "fc1e326074"
+}
+},
+"rodzinne/kontakty": {
+"date": "2027-01-01",
+"h": {
+"kro 113": "132e63b7d5",
+"kpc 598_15": "3fde53ee45",
+"kpc 598_17": "8162c74a0a",
+"kro 113_6": "17e35fb37a"
+}
+},
+"rodzinne/wladza-rodzicielska": {
+"date": "2027-01-01",
+"h": {
+"kro 97": "fb0bc79435",
+"kro 107": "20514f9fa1"
+}
+},
+"rodzinne/ojcostwo": {
+"date": "2027-01-01",
+"h": {
+"kro 73": "4e5fb22751",
+"kro 63": "a6049ba26e",
+"kro 84": "1ba4581986",
+"kro 78": "9953f83ba8"
+}
+},
+"rodzinne/przemoc": {
+"date": "2027-01-01",
+"h": {
+"ppd 11a": "cd47725615",
+"kk 207": "af982529b3",
+"kpc 755_2": "f4d86685f6"
+}
+},
+"rodzinne/alimenty-rodzic": {
+"date": "2027-01-01",
+"h": {
+"kro 128": "62558b291f",
+"kro 133": "7eac0496a2",
+"kro 144_1": "66c7525cd9"
+}
+},
+"rodzinne/opieka-naprzemienna": {
+"date": "2027-01-01",
+"h": {
+"kro 58": "1335ba7f27",
+"kro 107": "20514f9fa1",
+"kpc 598_22": "83ff8d4ea8",
+"kro 135": "a1db0b3c4f"
+}
+},
+"rodzinne/alimenty-pelnoletni": {
+"date": "2027-01-01",
+"h": {
+"kro 133": "7eac0496a2",
+"kro 138": "8663336eae"
+}
+},
+"rodzinne/fundusz-alimentacyjny": {
+"date": "2027-01-01",
+"h": {
+"ufa 2": "3351bcaaeb",
+"ufa 9": "ef05dc0a87",
+"ufa 10": "dd5c7856ac",
+"ufa 27": "1550350fdf"
+}
+},
+"rodzinne/dps": {
+"date": "2027-01-01",
+"h": {
+"ups 61": "9dfe7eeff3",
+"ups 64": "d475dad73a",
+"ups 64a": "af283191c8"
+}
+},
+"spadkowe/dlugi-spadkowe": {
+"date": "2027-01-01",
+"h": {
+"kc 1015": "2640b0dbf7",
+"kc 1031": "0c069c1107",
+"kc 1020": "667ba54ca6",
+"kro 101": "573704987f"
+}
+},
+"spadkowe/dziedziczenie-ustawowe": {
+"date": "2027-01-01",
+"h": {
+"kc 931": "c486cd6f9d",
+"kc 932": "99e3a6c440",
+"kc 933": "639fdcd8f2"
+}
+},
+"spadkowe/testament": {
+"date": "2027-01-01",
+"h": {
+"kc 949": "8edb8cd516",
+"kc 942": "6d42959444",
+"kc 952": "e6e4b89776",
+"kc 945": "c95b5993f6"
+}
+},
+"spadkowe/zachowek": {
+"date": "2027-01-01",
+"h": {
+"kc 991": "f2405ff2c6",
+"kc 994": "a8ae9618cc",
+"kc 1007": "cbbdcb9c81",
+"kc 997_1": "ebe4ee148c"
+}
+},
+"spadkowe/wydziedziczenie": {
+"date": "2027-01-01",
+"h": {
+"kc 1008": "4913c96c33",
+"kc 1009": "318f394a66",
+"kc 1010": "59f133d2ff",
+"kc 1011": "5d5107fb18"
+}
+},
+"spadkowe/nabycie-spadku": {
+"date": "2027-01-01",
+"h": {
+"kc 1025": "986d2c61d6",
+"kc 1026": "f838f04ba2",
+"kpc 628": "9c36d69b6b",
+"ksc 49": "0a134d8122"
+}
+},
+"spadkowe/dzial-spadku": {
+"date": "2027-01-01",
+"h": {
+"kc 1037": "49036e15e7",
+"ksc 51": "718702169b",
+"kc 1039": "9bbb6ace56",
+"kc 1034": "31693a0d19"
+}
+},
+"spadkowe/podatek-spadek": {
+"date": "2027-01-01",
+"h": {
+"psd 4a": "007c99c5c4",
+"psd 9": "2936065641"
+}
+},
+"spadkowe/odwolanie-darowizny": {
+"date": "2027-01-01",
+"h": {
+"kc 898": "97c42e68d4",
+"kc 899": "fb6c66e8d1",
+"kc 900": "7427deab04"
+}
+},
+"spadkowe/dozywocie": {
+"date": "2027-01-01",
+"h": {
+"kc 908": "e73db8cea2",
+"kc 913": "51f1906c1b",
+"kc 993": "e6e81e97cb",
+"kc 158": "7a1678a68f"
+}
+},
+"spadkowe/spadek-dziecko": {
+"date": "2027-01-01",
+"h": {
+"kro 101": "573704987f",
+"kc 1015": "2640b0dbf7"
+}
+},
+"spadkowe/podwazenie-testamentu": {
+"date": "2027-01-01",
+"h": {
+"kc 945": "c95b5993f6",
+"kc 949": "8edb8cd516",
+"kc 958": "cb94865a41"
+}
+},
+"gospodarcze/ksef": {
+"date": "2027-01-01",
+"h": {}
+},
+"gospodarcze/termin-platnosci": {
+"date": "2027-01-01",
+"h": {
+"tzt 7": "d1c2e4a20c",
+"tzt 10": "dacf393e49",
+"kc 118": "eb2ab0f6ab",
+"kc 751": "8515f615f5"
+}
+},
+"gospodarcze/zakaz-b2b": {
+"date": "2027-01-01",
+"h": {
+"kc 353_1": "6119762188",
+"kc 58": "5b98971cf1",
+"kc 484": "a4a3a49f0a",
+"kp 101_2": "d198662329"
+}
+},
+"gospodarcze/b2b-wypowiedzenie": {
+"date": "2027-01-01",
+"h": {
+"kc 750": "bc7d3f8eb2",
+"kc 746": "8a7effd79a",
+"kc 644": "bbc5dffb8b"
+}
+},
+"gospodarcze/zarzad-odpowiedzialnosc": {
+"date": "2027-01-01",
+"h": {
+"ksh 299": "89ee76be27",
+"ksh 151": "d1ba1971f0",
+"pu 21": "7b3a1130c6",
+"op 116": "5e6fe2a2fb",
+"pu 11": "502b31e5b4"
+}
+},
+"gospodarcze/forma-dzialalnosci": {
+"date": "2027-01-01",
+"h": {
+"ksh 154": "77362c94ea",
+"kc 864": "27a3cce99d",
+"ksh 157_1": "1faa323e93",
+"ksh 299": "89ee76be27"
+}
+},
+"gospodarcze/start-zus": {
+"date": "2027-01-01",
+"h": {
+"pp 18": "f0d8c04073",
+"sus 18a": "ce8d336526",
+"pp 5": "6f2123ab89",
+"sus 18c": "f81f691c8b"
+}
+},
+"gospodarcze/zawieszenie": {
+"date": "2027-01-01",
+"h": {
+"pp 22": "de59b5397c",
+"pp 23": "e297aaebe4",
+"pp 25": "babd3dceb5"
+}
+},
+"gospodarcze/kontrola-firmy": {
+"date": "2027-01-01",
+"h": {
+"pp 48": "661e9f6b2e",
+"pp 55": "fc4ee39417",
+"pp 59": "5af70ae9dc",
+"pp 58": "1d51f252a2"
+}
+},
+"gospodarcze/tajemnica-firmy": {
+"date": "2027-01-01",
+"h": {
+"znk 11": "8a45a50ad5",
+"znk 18": "6fe44a1a1a",
+"znk 12": "3dda85a595"
+}
+},
+"gospodarcze/upadlosc-konsumencka": {
+"date": "2027-01-01",
+"h": {
+"pu 491_2": "3955c350e4",
+"pu 491_15": "57c024674d",
+"pu 491_16": "24c1b47d2e"
+}
+},
+"gospodarcze/upadlosc-kontrahenta": {
+"date": "2027-01-01",
+"h": {
+"pu 51": "cac8c38a2f",
+"pu 252": "49b974bc8c",
+"pu 146": "390dff8a4e"
+}
+},
+"gospodarcze/nierejestrowana": {
+"date": "2027-01-01",
+"h": {
+"pp 5": "6f2123ab89"
+}
+},
+"gospodarcze/spolka-cywilna": {
+"date": "2027-01-01",
+"h": {
+"kc 864": "27a3cce99d",
+"kc 869": "75ef6eebf9",
+"kc 863": "a97b4fa1eb",
+"kc 875": "42aa79ad5c"
+}
+},
+"medyczne/dokumentacja": {
+"date": "2027-01-01",
+"h": {
+"upp 23": "222079877f",
+"upp 28": "72b3b252f6",
+"upp 29": "ee48518f2a",
+"upp 26": "57b78eedc3"
+}
+},
+"medyczne/zgoda-zabieg": {
+"date": "2027-01-01",
+"h": {
+"upp 16": "6e88fb188c",
+"upp 17": "d9815cb004",
+"uzl 34": "5e3d4b6ffa",
+"kk 192": "dc690f9b0e"
+}
+},
+"medyczne/informacja-tajemnica": {
+"date": "2027-01-01",
+"h": {
+"upp 9": "6b336536bf",
+"upp 13": "0b4439fea3",
+"upp 4": "3596dc8db4"
+}
+},
+"medyczne/blad-medyczny": {
+"date": "2027-01-01",
+"h": {
+"upp 67t": "ab3d3483c0",
+"upp 67q": "1d9e0c3132",
+"upp 67v": "c99194863c",
+"upp 67zc": "87bc719d79",
+"kc 442_1": "6b8bd6881b"
+}
+},
+"medyczne/odmowa-pomocy": {
+"date": "2027-01-01",
+"h": {
+"udl 15": "0d81fc5a64",
+"uzl 30": "9fa905d78e",
+"uzl 38": "2ab5db1c43",
+"upp 6": "d246bc34cf"
+}
+},
+"medyczne/bliska-osoba": {
+"date": "2027-01-01",
+"h": {
+"upp 21": "cf9e97771e",
+"upp 20": "ee12925808",
+"upp 34": "77739a37ac"
+}
+},
+"medyczne/sprzeciw-orzeczenie": {
+"date": "2027-01-01",
+"h": {
+"upp 31": "1a651fbbf0"
+}
+},
+"konsumenckie/zwrot-14": {
+"date": "2027-01-01",
+"h": {
+"upk 27": "bfffbff8d2",
+"upk 28": "d3f822611f",
+"upk 32": "e543c46e44",
+"upk 29": "b83e1c90ea"
+}
+},
+"konsumenckie/zwrot-wyjatki": {
+"date": "2027-01-01",
+"h": {
+"upk 38": "fb4d04c6a2"
+}
+},
+"konsumenckie/reklamacja": {
+"date": "2027-01-01",
+"h": {
+"upk 43c": "3a0cb0eda4",
+"upk 43d": "defba24439",
+"upk 43e": "7318fb4a56",
+"upk 7a": "73a6d8120e"
+}
+},
+"konsumenckie/dostawa-opozniona": {
+"date": "2027-01-01",
+"h": {
+"kc 543_1": "84c314406f",
+"kc 548": "0916bce695"
+}
+},
+"konsumenckie/klauzule": {
+"date": "2027-01-01",
+"h": {
+"kc 385_1": "68f8f9f8d1",
+"kc 385_3": "35577b01c3",
+"kc 385_5": "ca7f68eed5"
+}
+},
+"konsumenckie/jdg-konsument": {
+"date": "2027-01-01",
+"h": {
+"upk 7aa": "64a069ac65",
+"kc 385_5": "ca7f68eed5",
+"upk 27": "bfffbff8d2"
+}
+},
+"konsumenckie/tresci-cyfrowe": {
+"date": "2027-01-01",
+"h": {
+"upk 43m": "a33807ca1c",
+"upk 43k": "232fd00d7d"
+}
+},
+"konsumenckie/gwarancja": {
+"date": "2027-01-01",
+"h": {
+"kc 577": "d73871de4c",
+"kc 579": "ab8df309fd",
+"kc 580": "c464bedbfa",
+"kc 581": "c510c6a66c"
+}
+},
+"konsumenckie/sprzedaz-prywatna": {
+"date": "2027-01-01",
+"h": {
+"upk 27": "bfffbff8d2",
+"kc 556": "3d9fedefdb",
+"kc 558": "829edf1098",
+"kc 559": "b80e1ab400",
+"kc 560": "e12d946671"
+}
+},
+"konsumenckie/rezygnacja-usluga": {
+"date": "2027-01-01",
+"h": {
+"kc 746": "8a7effd79a",
+"kc 750": "bc7d3f8eb2",
+"kc 644": "bbc5dffb8b",
+"upk 27": "bfffbff8d2",
+"upk 35": "0fb72cd74a"
+}
+},
+"konsumenckie/bilet": {
+"date": "2027-01-01",
+"h": {
+"pprz 33a": "e4f6eb04a1",
+"kw 121": "1fa4c80cb8",
+"pprz 77": "9cdfa243d3"
+}
+},
+"karne/zawiadomienie": {
+"date": "2027-01-01",
+"h": {
+"kpk 304": "4a696e4e7d",
+"kpk 305": "84947686f9",
+"kpk 307": "345397977b"
+}
+},
+"karne/umorzenie-zazalenie": {
+"date": "2027-01-01",
+"h": {
+"kpk 306": "fc168a8576",
+"kpk 460": "73a9cf5894",
+"kpk 55": "af1c3365d1"
+}
+},
+"karne/przesluchanie": {
+"date": "2027-01-01",
+"h": {
+"kpk 175": "146aaa9821",
+"kpk 183": "f4c04d6d72",
+"kpk 182": "74da534a09",
+"kpk 78": "ce0796f0af",
+"kk 233": "976074ef7e"
+}
+},
+"karne/zatrzymanie": {
+"date": "2027-01-01",
+"h": {
+"kpk 248": "8fba7fcabf",
+"kpk 245": "2df6c2c3a0",
+"kpk 246": "caf2861ee0",
+"kpk 460": "73a9cf5894"
+}
+},
+"karne/obrona-konieczna": {
+"date": "2027-01-01",
+"h": {
+"kk 25": "6d0e61979c"
+}
+},
+"karne/oszustwo": {
+"date": "2027-01-01",
+"h": {
+"kk 286": "0ce3f39ad3",
+"kk 46": "e88aa208fa"
+}
+},
+"karne/grozby-stalking": {
+"date": "2027-01-01",
+"h": {
+"kk 190": "ff0d8a8116",
+"kk 190a": "8829529380"
+}
+},
+"karne/pobicie": {
+"date": "2027-01-01",
+"h": {
+"kk 157": "916d5d3edb",
+"kk 217": "30869cd3f3",
+"kpk 488": "7efb3c23e2",
+"kk 101": "fc022db665"
+}
+},
+"karne/kradziez": {
+"date": "2027-01-01",
+"h": {
+"kw 119": "58a76f1c09",
+"kk 278": "8d456fd16b",
+"kk 279": "2d8db90011",
+"kk 66": "b20e105a3a"
+}
+},
+"karne/wyrok-nakazowy": {
+"date": "2027-01-01",
+"h": {
+"kpk 506": "f008d73868"
+}
+},
+"karne/apelacja-karna": {
+"date": "2027-01-01",
+"h": {
+"kpk 422": "b05061d91c",
+"kpk 445": "b79953c042",
+"kpk 54": "5946987ee8"
+}
+},
+"karne/zatarcie": {
+"date": "2027-01-01",
+"h": {
+"kk 107": "d86a5ec29b",
+"kk 106": "aee9f16205",
+"kk 76": "de399ee3e8"
+}
+},
+"karne/znieslawienie": {
+"date": "2027-01-01",
+"h": {
+"kk 212": "154e6c8324",
+"kk 213": "19ad17eb9c",
+"kk 101": "fc022db665",
+"kpk 488": "7efb3c23e2"
+}
+},
+"karne/swiadek": {
+"date": "2027-01-01",
+"h": {
+"kpk 177": "bfefe1c14e",
+"kpk 182": "74da534a09",
+"kpk 183": "f4c04d6d72",
+"kpk 285": "987674edae",
+"kpk 286": "e7bec553b9",
+"kpk 618b": "2a86839eea",
+"kk 233": "976074ef7e"
+}
+},
+"karne/warunkowe-umorzenie": {
+"date": "2027-01-01",
+"h": {
+"kk 66": "b20e105a3a",
+"kk 67": "90e8c527c2",
+"kk 68": "1cc51ae6b2"
+}
+},
+"karne/zdjecia-intymne": {
+"date": "2027-01-01",
+"h": {
+"kk 191a": "e60166a6e1",
+"kk 191": "b05a4b35f7",
+"kc 24": "a86c9767d7"
+}
+},
+"karne/narkotyki": {
+"date": "2027-01-01",
+"h": {
+"pnar 62": "c49ff35e48",
+"pnar 62a": "7165b7528b",
+"kk 178a": "19b99201a7",
+"kpk 175": "146aaa9821"
+}
+},
+"administracyjne/odwolanie": {
+"date": "2027-01-01",
+"h": {
+"kpa 129": "69d7128f30",
+"kpa 128": "424aaa541c",
+"kpa 130": "a676ed7bfc"
+}
+},
+"administracyjne/bezczynnosc": {
+"date": "2027-01-01",
+"h": {
+"kpa 35": "4be7249ec2",
+"kpa 37": "1bea3579a4",
+"kpa 36": "78d1dbecb8"
+}
+},
+"administracyjne/doreczenie": {
+"date": "2027-01-01",
+"h": {
+"kpa 44": "d769a082c4",
+"kpa 43": "9f7a071b0d",
+"kpa 58": "ffb1105dd0"
+}
+},
+"administracyjne/wznowienie": {
+"date": "2027-01-01",
+"h": {
+"kpa 145": "847cf579aa",
+"kpa 148": "22a69f9b80",
+"kpa 156": "c878441d78",
+"kpa 155": "812004f558"
+}
+},
+"administracyjne/kara-administracyjna": {
+"date": "2027-01-01",
+"h": {
+"kpa 189f": "7fa5ea7e4e",
+"kpa 189g": "0ce0900419",
+"kpa 189k": "0fb0316ea7",
+"kpa 129": "69d7128f30"
+}
+},
+"administracyjne/podatek-zaleglosc": {
+"date": "2027-01-01",
+"h": {
+"op 67a": "cf7fd72fc7",
+"op 70": "9c748d7e61",
+"op 223": "8fb191a638",
+"op 81": "d9c9bea750"
+}
+},
+"administracyjne/zus-decyzja": {
+"date": "2027-01-01",
+"h": {
+"kpc 477_9": "5b1d6eed8b",
+"sus 83": "b114cab662",
+"sus 24": "2887eff18d",
+"ksc 96": "f174335b97"
+}
+},
+"administracyjne/rodo": {
+"date": "2027-01-01",
+"h": {
+"uodo 60": "669d9e2ee9",
+"uodo 92": "751e82b9c3"
+}
+},
+"administracyjne/wspolnota": {
+"date": "2027-01-01",
+"h": {
+"wl 25": "fed7b26f1d",
+"wl 14": "24f559c4bc"
+}
+},
+"administracyjne/darmowa-pomoc": {
+"date": "2027-01-01",
+"h": {
+"npp 4": "0129a114c5",
+"npp 3": "a746ffd126",
+"kpc 117": "81910e6299"
+}
+}
+}

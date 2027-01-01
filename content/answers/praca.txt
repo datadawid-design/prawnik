@@ -312,3 +312,121 @@
 > Poproś o regulamin i klauzulę informacyjną. Przy naruszeniu możesz złożyć skargę do UODO lub zawiadomić PIP.
 @ kp 22_2 | niepóźniej niż 2 tygodnie przed jego uruchomieniem
 @ kp 22_3 | tajemnicy korespondencji
+
+# sila-wyzsza | P | Jak działa zwolnienie z powodu siły wyższej?
+~ urlop siła wyższa; dziecko nagle zachorowało a mam pracę; wolne z powodu wypadku w rodzinie; zwolnienie na pilną sprawę rodzinną; 2 dni siły wyższej; nagła choroba rodzica
+= Masz w roku 2 dni albo 16 godzin wolnego, gdy choroba lub wypadek w rodzinie wymaga Twojej natychmiastowej obecności. Za ten czas dostajesz połowę wynagrodzenia.
+- Pracodawca musi udzielić zwolnienia na wniosek złożony najpóźniej w dniu, w którym z niego korzystasz.
+- O tym, czy liczysz dni czy godziny, decydujesz w pierwszym wniosku w danym roku.
+> Wyślij wniosek e-mailem lub SMS-em jeszcze tego samego dnia i napisz krótko, co się stało.
+? Zaplanowana wizyta lekarska zwykle nie spełnia warunku nagłości. Wtedy lepsze jest zwolnienie na dziecko (art. 188) albo urlop na żądanie.
+@ kp 148_1 | w wymiarze 2 dni albo 16 godzin
+@ kp 148_1 | w wysokości połowy wynagrodzenia
+@ kp 148_1 | najpóźniej w dniu korzystania z tego zwolnienia
+
+# opieka-dziecko | P | Ile dni wolnego mam na dziecko do 14 lat?
+~ dwa dni opieki na dziecko; art. 188 kodeksu pracy; opieka nad dzieckiem 16 godzin; dzień wolny na dziecko; wolne na dziecko do 14 lat; czy oboje rodzice mają opiekę
+= Rodzicowi dziecka do 14 lat przysługuje w roku 16 godzin albo 2 dni wolnego z pełnym wynagrodzeniem. Nie musisz podawać powodu.
+- Wymiar jest jeden na rok, niezależnie od liczby dzieci.
+- Wybór między dniami a godzinami robisz w pierwszym wniosku w roku.
+- Przy niepełnym etacie pula godzin jest proporcjonalna i zaokrąglana w górę do pełnej godziny.
+? Jeśli oboje rodzice pracują na etacie, z tej puli może korzystać jedno z nich. Ustalcie to i złóżcie oświadczenie u pracodawcy.
+@ kp 188 | w wymiarze 16 godzin albo 2 dni, z zachowaniem prawa do wynagrodzenia
+@ kp 189_1 | może korzystać jedno z nich
+
+# wypadek | P | Miałem wypadek w pracy. Co mi przysługuje?
+~ wypadek przy pracy; złamałem rękę w pracy; pracodawca nie chce zgłosić wypadku; protokół powypadkowy; odszkodowanie z ZUS za wypadek; wypadek w delegacji; upadek w pracy
+= Przysługuje zasiłek w wysokości 100% podstawy, a przy trwałym lub długotrwałym uszczerbku także jednorazowe odszkodowanie z ZUS. Podstawą jest protokół powypadkowy, który musi sporządzić pracodawca.
+- Wypadek to nagłe zdarzenie z przyczyny zewnętrznej, w związku z pracą, które spowodowało uraz. Podróż służbowa jest traktowana podobnie.
+- Odszkodowanie to 20% przeciętnego wynagrodzenia za każdy procent uszczerbku.
+- ZUS odmówi świadczeń bez protokołu powypadkowego.
+> Zgłoś wypadek od razu i na piśmie, zbierz świadków, zdjęcia i dokumentację z pierwszej wizyty. Zgłoś uwagi do protokołu, jeśli opis jest nieprawdziwy.
+! 14 dni od zawiadomienia o wypadku na sporządzenie protokołu przez zespół powypadkowy
+? Świadczenia przepadają, gdy wyłączną przyczyną było Twoje umyślne lub rażąco niedbałe naruszenie zasad bezpieczeństwa albo gdy nietrzeźwość znacznie przyczyniła się do wypadku.
+? Od pracodawcy można dodatkowo dochodzić zadośćuczynienia, jeśli odpowiada za wypadek.
+@ uwyp 3 | nagłe zdarzenie wywołane przyczyną zewnętrzną powodujące uraz lub śmierć
+@ uwyp 9 | w wysokości 100 % podstawy wymiaru
+@ uwyp 12 | w wysokości 20 % przeciętnego wynagrodzenia za każdy procent
+@ uwyp 21 | spowodowane przez niego umyślnie lub wskutek rażącego niedbalstwa
+@ uwyp 22 | nieprzedstawienia protokołu powypadkowego
+@ kp 234 | ustalenie w przewidzianym trybie okoliczności i przyczyn wypadku
+% PIP: jak zgłosić wypadek | https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/jak-zglosic-wypadek
+
+# porozumienie-stron | U | Pracodawca naciska na porozumienie stron. Czy muszę podpisać?
+~ rozwiązanie umowy za porozumieniem stron; zmuszają mnie do podpisania porozumienia; czy warto podpisać porozumienie stron; wycofanie porozumienia stron; naciski na odejście z pracy
+= Nie musisz. Porozumienie wymaga zgody obu stron, a brak podpisu oznacza, że pracodawca może najwyżej wypowiedzieć umowę, od czego przysługuje odwołanie.
+- Od porozumienia nie ma zwykłego odwołania do sądu pracy. Cofnąć zgodę można praktycznie tylko przy błędzie, podstępie lub bezprawnej groźbie.
+- Porozumienie może zawierać korzystne warunki: dodatkową odprawę, datę odejścia, zwolnienie z pracy do końca umowy, treść referencji.
+> Poproś o projekt na piśmie i czas do namysłu. Nie podpisuj na spotkaniu.
+? Przy odejściu z przyczyn pracodawcy dopisz tę przyczynę w treści. Ma to znaczenie dla odprawy i zasiłku dla bezrobotnych.
+@ kp 30 | na mocy porozumienia stron
+@ kc 87 | pod wpływem bezprawnej groźby
+@ kc 84 | W razie błędu co do treści czynności prawnej można uchylić się od skutków prawnych swego oświadczenia woli
+@ kp 264 | w ciągu 21 dni od dnia doręczenia pisma wypowiadającego umowę o pracę
+
+# zmiana-warunkow | P | Czy pracodawca może zmienić mi pensję, stanowisko lub miejsce pracy?
+~ wypowiedzenie zmieniające; obniżenie wynagrodzenia bez zgody; przeniesienie do innego oddziału; zmniejszenie etatu; aneks do umowy o pracę; zmiana stanowiska; dodatkowe obowiązki
+= Trwale tylko za Twoją zgodą (aneks) albo przez wypowiedzenie zmieniające na piśmie. Jeśli odmówisz nowych warunków, umowa rozwiąże się z końcem okresu wypowiedzenia.
+- Brak odmowy przed upływem połowy okresu wypowiedzenia oznacza zgodę na nowe warunki.
+- Bez wypowiedzenia można powierzyć inną pracę najwyżej na 3 miesiące w roku, bez obniżania pensji i zgodnie z kwalifikacjami.
+- Od wypowiedzenia zmieniającego przysługuje odwołanie do sądu pracy.
+> Sprawdź, czy pismo zawiera pouczenie o prawie odmowy. Jeśli nie, możesz odmówić aż do końca okresu wypowiedzenia.
+! Połowa okresu wypowiedzenia na złożenie odmowy
+! 21 dni na odwołanie do sądu pracy
+@ kp 42 | przed upływem połowy okresu wypowiedzenia nie złoży oświadczenia o odmowie
+@ kp 42 | na okres nieprzekraczający 3 miesięcy w roku kalendarzowym
+@ kp 264 | w ciągu 21 dni od dnia doręczenia pisma wypowiadającego umowę o pracę
+
+# szkolenie-lojalka | P | Kiedy muszę oddać pracodawcy koszty szkolenia?
+~ lojalka; umowa szkoleniowa; zwrot kosztów kursu po odejściu; pracodawca żąda pieniędzy za szkolenie; umowa lojalnościowa a wypowiedzenie; studia opłacone przez firmę
+= Gdy podpisałeś umowę szkoleniową i odchodzisz przed uzgodnionym terminem (najwyżej 3 lata), oddajesz koszty proporcjonalnie do brakującego czasu. Bez takiej umowy nie ma obowiązku zwrotu.
+- Zwrot dotyczy też przerwania nauki bez ważnego powodu i zwolnienia dyscyplinarnego.
+- Nie oddajesz, gdy odchodzisz z powodu mobbingu.
+- Umowa musi być zawarta na piśmie i nie może być mniej korzystna niż Kodeks pracy.
+> Policz proporcję: ile miesięcy z okresu lojalki już przepracowałeś. Żądaj rozliczenia na tej podstawie.
+? Szkolenia, które pracodawca musi zapewnić, np. wstępne i okresowe BHP, to inna sytuacja. Za nie nie powinien żądać zwrotu.
+@ kp 103_4 | Umowę zawiera się na piśmie
+@ kp 103_5 | niedłuższym niż 3 lata
+@ kp 103_5 | w wysokości proporcjonalnej do okresu zatrudnienia
+
+# szkoda-pracownika | P | Zniszczyłem coś w pracy. Ile mogę zapłacić?
+~ rozbiłem auto służbowe; odpowiedzialność materialna pracownika; pracodawca każe zapłacić za szkodę; manko; braki w kasie; kara umowna w umowie o pracę; uszkodzony sprzęt firmowy
+= Za szkodę nieumyślną odpowiadasz najwyżej do 3 miesięcznych pensji. Winę i wysokość szkody musi udowodnić pracodawca. Przy winie umyślnej płacisz całość.
+- Nie ponosisz ryzyka działalności pracodawcy.
+- Za mienie powierzone z obowiązkiem zwrotu, np. laptop, kasę lub narzędzia, odpowiadasz w pełnej wysokości, chyba że szkoda powstała z przyczyn od Ciebie niezależnych.
+- Za szkodę wyrządzoną osobie trzeciej przy pracy odpowiada wobec niej pracodawca.
+- Pracodawca nie może bez Twojej pisemnej zgody potrącić tej kwoty z pensji.
+> Nie podpisuj uznania długu na miejscu. Poproś o dowody szkody i jej wyceny.
+? Kary umowne za szkodę wpisane do umowy o pracę są w orzecznictwie uznawane za nieważne.
+@ kp 119 | nie może ono przewyższać kwoty trzymiesięcznego wynagrodzenia
+@ kp 116 | Pracodawca jest obowiązany wykazać okoliczności uzasadniające odpowiedzialność pracownika
+@ kp 122 | jest obowiązany do jej naprawienia w pełnej wysokości
+@ kp 124 | powierzonym mu z obowiązkiem zwrotu albo do wyliczenia się
+@ kp 117 | Pracownik nie ponosi ryzyka związanego z działalnością pracodawcy
+@ kp 120 | zobowiązany do naprawienia szkody jest wyłącznie pracodawca
+@ kp 91 | tylko za jego zgodą wyrażoną na piśmie
+% PIP: niedozwolone weksle i kary umowne | https://www.pip.gov.pl/aktualnosci/zakazane-weksle-kary-umowne-czy-zrzeczenie-urlopu-niedozwolone-klauzule
+
+# l4-urlop | P | Zachorowałem przed urlopem lub w jego trakcie. Co z dniami urlopu?
+~ choroba w trakcie urlopu; l4 na urlopie; przesunięcie urlopu; odwołanie z urlopu; pracodawca cofnął mi urlop; zmiana terminu urlopu; zwolnienie lekarskie a urlop
+= Dni choroby nie przepadają jako urlop. Gdy zachorujesz przed urlopem, pracodawca musi go przesunąć, a gdy w trakcie, oddać niewykorzystaną część później.
+- Warunkiem jest zwolnienie lekarskie.
+- Pracodawca może odwołać Cię z urlopu tylko z powodu okoliczności nieprzewidzianych przy jego rozpoczęciu i musi pokryć koszty, np. przepadniętej rezerwacji.
+- W okresie wypowiedzenia pracodawca może wysłać Cię na urlop bez Twojej zgody.
+> Po zakończeniu choroby ustal nowy termin. Nie przedłużaj urlopu samowolnie o dni zwolnienia.
+@ kp 165 | pracodawca jest obowiązany przesunąć urlop na termin późniejszy
+@ kp 166 | pracodawca jest obowiązany udzielić w terminie późniejszym
+@ kp 167 | okoliczności nieprzewidziane w chwili rozpoczynania urlopu
+@ kp 167_1 | pracownik jest obowiązany wykorzystać przysługujący mu urlop
+
+# przestoj | U | Nie ma pracy i odsyłają mnie do domu. Czy mi zapłacą?
+~ przestój w pracy; przymusowy urlop; firma stoi i każą brać urlop; awaria w zakładzie a wynagrodzenie; pracodawca odsyła do domu; wynagrodzenie za gotowość do pracy
+= Tak. Za przestój bez Twojej winy, gdy jesteś gotów do pracy, należy się wynagrodzenie ze stawki osobistego zaszeregowania, nie niższe niż płaca minimalna.
+- Jeśli nie masz wyodrębnionej stawki, przysługuje 60% wynagrodzenia, ale także nie mniej niż minimalna.
+- Pracodawca może na ten czas dać Ci inną odpowiednią pracę.
+- Urlop bieżący ustala się z uwzględnieniem wniosków pracowników, więc nie powinien służyć do pokrywania przestoju.
+> Potwierdź na piśmie, że jesteś gotów do pracy i kto odesłał Cię do domu.
+? Zasady są inne, gdy przestój spowodowały warunki atmosferyczne albo gdy ogłoszono przestój ekonomiczny na podstawie odrębnych ustaw.
+@ kp 81 | był gotów do jej wykonywania, a doznał przeszkód z przyczyn dotyczących pracodawcy
+@ kp 81 | nie może być jednak niższe od wysokości minimalnego wynagrodzenia
+@ kp 163 | biorąc pod uwagę wnioski pracowników
