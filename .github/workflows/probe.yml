@@ -6,22 +6,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: pip install -q pymupdf && python pipeline/fetch.py && python pipeline/parse_acts.py && python pipeline/unmerged.py && git diff --stat
       - run: |
-          set +e; mkdir -p raw; 
-          for row in $(jq -r '.[]|[.id,.eli]|join(",")' pipeline/acts.json); do id=${row%%,*}; eli=${row##*,}; b=https://api.sejm.gov.pl/eli/acts/$eli
-            curl -sS --retry 3 -m 60 -o raw/$id.json $b; curl -sS --retry 3 -m 60 -o raw/$id.refs.json $b/references
-            f=$(jq -r '[.texts[]?|select(.type=="U")][0].fileName // empty' raw/$id.json); echo "$id $(jq -r '.title' raw/$id.json | cut -c1-90) :: U=$f :: $(jq -r '.inForce' raw/$id.json)"
-            [ -n "$f" ] && curl -sS --retry 3 -m 120 -o raw/$id.pdf $b/text/U/$f; sleep 0.4; done; ls -la raw/*.pdf | awk '{print $5,$9}'
-          curl -sS -m 60 -o raw/du2026.json "https://api.sejm.gov.pl/eli/acts/search?publisher=DU&dateFrom=2026-06-01&limit=1500"; curl -sS -m 60 -o raw/du2027.json "https://api.sejm.gov.pl/eli/acts/DU/2027"
-          curl -sS -m 60 -o raw/processes.json "https://api.sejm.gov.pl/sejm/term10/processes?limit=500&modifiedSince=2026-11-15T00:00:00"
-          ls -la raw/*.json | awk '{print $5,$9}' | tail -5
+          set +e; mkdir -p .cache/raw/pages
+          i=0; for u in https://uokik.gov.pl/aktualnosci https://bip.brpo.gov.pl/rss.xml https://www.zus.pl/o-zus/aktualnosci https://www.podatki.gov.pl/aktualnosci/ https://www.biznes.gov.pl/pl/aktualnosci; do i=$((i+1)); curl -sS -L -m 30 -A "Mozilla/5.0 (X11; Linux x86_64) Chrome/131.0 Safari/537.36" -o .cache/raw/pages/$i.html "$u"; done; ls -la .cache/raw/pages
+          rm -f .cache/raw/??.pdf .cache/raw/???.pdf .cache/raw/????.pdf
+          mkdir -p .cache/raw/out && cp data/unmerged.json .cache/raw/out/
       - uses: actions/upload-artifact@v4
-        with: {name: raw, path: raw, retention-days: 3}
-      - run: |
-          set +e
-          for u in \
-           "https://dziennikustaw.gov.pl/DU/rok/2026" "https://eli.gov.pl/eli/DU/1974/141/ogl/pol" "https://www.pip.gov.pl/aktualnosci" "https://www.pip.gov.pl/feed" "https://uokik.gov.pl/aktualnosci" "https://uokik.gov.pl/rss" \
-           "https://www.sn.pl/aktualnosci/SitePages/Wydarzenia.aspx" "https://trybunal.gov.pl/rss" "https://uodo.gov.pl/pl/rss" "https://uodo.gov.pl/pl/138" "https://bip.brpo.gov.pl/pl/rss.xml" "https://bip.brpo.gov.pl/rss.xml" \
-           "https://www.zus.pl/o-zus/aktualnosci" "https://www.zus.pl/rss" "https://www.podatki.gov.pl/aktualnosci/" "https://www.gov.pl/web/rodzina/wiadomosci" "https://www.gov.pl/web/sprawiedliwosc/wiadomosci" "https://www.gov.pl/web/zdrowie/wiadomosci" \
-           "https://www.gov.pl/web/infrastruktura/wiadomosci" "https://www.gov.pl/web/rpp/aktualnosci" "https://www.prawo.pl/rss.xml" "https://www.saos.org.pl/api/search/judgments?pageSize=1" "https://legislacja.rcl.gov.pl/lista" "https://www.biznes.gov.pl/pl/aktualnosci" "https://curia.europa.eu/site/rss.jsp?lang=pl&secondLang=en" ; do
-            : > o; c=$(curl -sS -L -m 25 -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36" -o o -w '%{http_code} %{size_download} %{content_type}' "$u" 2>&1); echo "== $u :: $c :: $(head -c 400 o | tr '\n\r' '  ' | grep -oP '<title>[^<]*' | head -1)"; done
+        with: {name: raw2, path: .cache/raw, include-hidden-files: true, retention-days: 3}
