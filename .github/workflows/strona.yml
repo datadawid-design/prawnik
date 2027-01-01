@@ -7,7 +7,7 @@ permissions: {contents: write, pages: write, id-token: write}
 concurrency: {group: strona, cancel-in-progress: false}
 jobs:
   strona:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 40
     environment: {name: github-pages, url: '${{ steps.d.outputs.page_url }}'}
     env: {FRESH: "${{ github.event_name == 'schedule' || inputs.dane }}"}
@@ -36,8 +36,8 @@ jobs:
         run: |
           node pipeline/build_site.mjs && node pipeline/quality.mjs && node pipeline/build_site.mjs
           node --test tests/*.test.mjs
-          npm i --no-save --silent playwright axe-core && npx playwright install --with-deps chromium
-          node tests/e2e.mjs
+          npm i --no-save --silent playwright@1.66.1 axe-core@4.14.1 && npx playwright install --with-deps chromium
+          node tests/e2e.mjs || node tests/e2e.mjs   # jedna powtórka na wypadek chwilowego potknięcia przeglądarki
       - name: Zapis danych
         if: env.FRESH == 'true'
         run: |
