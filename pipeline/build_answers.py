@@ -6,6 +6,8 @@ Pewność (%) liczona jest jawną regułą, nie na wyczucie:
   -4  cytowany przepis ma ogłoszoną zmianę, która wejdzie w życie w ciągu 180 dni
   -2  ogłoszona zmiana późniejsza
   -8  ustawa ma nowelizację nienaniesioną jeszcze przez ISAP na tekst, a już obowiązującą
+  -6  artykuł zmieniono po weryfikacji, ale cytowany fragment pozostał bez zmian
+  -12 zmieniono artykuł przywołany bez cytatu -> status "do przeglądu"
   -25 cytat przestał zgadzać się z ustawą (przepis zmieniono po weryfikacji) -> status "do przeglądu"
 """
 import json, re, sys, datetime as dt, hashlib
@@ -60,10 +62,12 @@ for area in AREAS:
         if u: conf -= 8; why.append("nowelizacja " + u[0]["ref"] + " nie jest jeszcze naniesiona na tekst w ISAP")
         changed = [s for s in r["src"] if not s["ok"]]
         known = ver.get(r["id"])
-        moved = known and any(known["h"].get(f"{s['act']} {s['k']}") not in (None, s["h"]) for s in r["src"])
+        diff = [s for s in r["src"] if known and known["h"].get(f"{s['act']} {s['k']}") not in (None, s["h"])]
+        quoted = {(s["act"], s["k"]) for s in r["src"] if s["quote"]}; moved = [s for s in diff if (s["act"], s["k"]) not in quoted]
         r["status"] = "ok"
         if changed: conf -= 25; r["status"] = "przeglad"; why.append("cytat nie zgadza się już z ustawą")
         elif moved: conf -= 12; r["status"] = "przeglad"; why.append("przepis zmieniono po weryfikacji odpowiedzi")
+        elif diff: conf -= 6; why.append("artykuł zmieniono po sprawdzeniu, ale cytowany fragment jest bez zmian")
         r["conf"] = max(conf, 20); r["why"] = why; r["checked"] = known["date"] if known else today
         if not r["src"] and not r["ext"]: errs.append(f"{r['id']}: brak źródeł")
         if not r["a"]: errs.append(f"{r['id']}: brak odpowiedzi")

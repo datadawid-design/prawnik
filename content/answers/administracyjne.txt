@@ -71,7 +71,7 @@
 - Bieg przedawnienia bywa zawieszany lub przerywany, np. przez egzekucję.
 > Złóż wniosek z opisem sytuacji i dokumentami, zanim ruszy egzekucja.
 ! 14 dni na odwołanie od decyzji
-? Raty to co do zasady opłata prolongacyjna, a dla firm pomoc może być pomocą publiczną.
+? Za raty urząd co do zasady nalicza opłatę prolongacyjną. Dla firmy taka ulga może być pomocą publiczną.
 @ op 67a | w przypadkach uzasadnionych ważnym interesem podatnika lub interesem publicznym
 @ op 70 | z upływem 5 lat, licząc od końca roku kalendarzowego
 @ op 223 | w terminie 14 dni
@@ -83,6 +83,7 @@
 - Gdy ZUS nie wyda decyzji w 2 miesiące od wniosku o świadczenie, też możesz iść do sądu.
 - Składki przedawniają się po 5 latach od wymagalności, z wyjątkami.
 - O raty lub odroczenie składek możesz wnioskować bez sporu z ZUS.
+- W odwołaniach wniesionych od 3 stycznia 2027 r. sąd może w szerszym zakresie uchylić decyzję wydaną z rażącym naruszeniem procedury i odesłać sprawę do ZUS. Ten przepis nie obejmuje decyzji, która po raz pierwszy rozstrzyga o prawie do świadczenia.
 > W odwołaniu wskaż numer decyzji, czego się domagasz i dowody, np. dokumentację medyczną.
 ! 1 miesiąc od doręczenia decyzji
 ? Przy orzeczeniu o niezdolności do pracy najpierw trzeba skorzystać ze sprzeciwu lub innej drogi z pouczenia, bo inaczej sąd może odrzucić odwołanie. Zasady orzecznictwa ZUS zmieniają się od 2027 r.
@@ -90,6 +91,7 @@
 @ sus 83 | Od decyzji Zakładu przysługuje odwołanie do właściwego sądu
 @ sus 24 | ulegają przedawnieniu po upływie 5 lat
 @ ksc 96 | odwołanie do sądu pracy i ubezpieczeń społecznych
+% Zmiana od 3 stycznia 2027 r. (Dz.U. 2026 poz. 1608) | https://api.sejm.gov.pl/eli/acts/DU/2026/1608/text.pdf
 
 # rodo | U | Ktoś bezprawnie używa moich danych. Jakie mam prawa?
 ~ skarga do uodo; wyciek danych osobowych; usunięcie danych; prawo do bycia zapomnianym; firma nie chce usunąć moich danych; marketing bez zgody; odszkodowanie rodo
